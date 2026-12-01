@@ -2,7 +2,7 @@
 
 Canal: **LogiDatos**, curiosidades de TODO tipo en español latino neutro.
 Es la ÚNICA marca: YouTube, Facebook, Instagram y TikTok son todas cuentas de LogiDatos.
-MedLogicos se cerró el 23-nov-2026: nunca uses ese nombre, su estilo "Neón" ni su carpeta de Drive.
+MedLogicos volvió el 1-dic-2026 con un proceso propio (ver `MEDLOGICOS.md`); no mezcles ese proceso con este. LogiDatos queda en pausa desde el 1-dic-2026.
 Todo vive en este repositorio (rama `videos`). Nada se sube a Google Drive.
 
 Objetivo: 1 video por día (hasta el 30-nov-2026), temas que nunca se repiten (ver `topics.md`), aptos para monetizar y pensados para que el algoritmo los empuje.
