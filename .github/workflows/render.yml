@@ -1,0 +1,61 @@
+name: Render videos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "videos/queue.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.q.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: q
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view videos >/dev/null 2>&1 || gh release create videos --title "Videos" --notes "Rendered LogiDatos videos"
+          have=$(gh release view videos --json assets --jq '.assets[].name' | tr '\n' ' ')
+          ids=$(python3 -c "
+          import json,sys
+          have=set('$have'.split())
+          q=json.load(open('videos/queue.json'))
+          print(json.dumps([i for i in q if i+'.mp4' not in have]))
+          ")
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+          echo "To render: $ids"
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 >/dev/null
+      - name: Blender (bpy)
+        run: pip install -q bpy==5.3.0
+      - name: Render ${{ matrix.id }}
+        run: python render/render_video.py "${{ matrix.id }}" --samples 3
+      - name: Upload to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload videos "out/${{ matrix.id }}.mp4" --clobber

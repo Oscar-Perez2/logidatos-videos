@@ -1,0 +1,132 @@
+{
+ "id": "00-test",
+ "title": "Gliptodonte",
+ "env": "grass",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.3,
+   0.22,
+   0.17
+  ],
+  "torso": [
+   0.95,
+   1.4,
+   0.5
+  ],
+  "leg_len": 0.45,
+  "leg_r": 0.26,
+  "neck_len": 0.1,
+  "head": [
+   0.42,
+   0.48,
+   0.4
+  ],
+  "snout_len": 0.35,
+  "snout_r": 0.27,
+  "ears": "small",
+  "tail_len": 1.4,
+  "tail_r": 0.26,
+  "tail_end": "club",
+  "real_len": 3.3,
+  "parts": [
+   {
+    "kind": "shell",
+    "color": [
+     0.42,
+     0.27,
+     0.13
+    ]
+   },
+   {
+    "kind": "blob",
+    "on": "head",
+    "pos": [
+     0,
+     0.02,
+     0.22
+    ],
+    "scale": [
+     0.42,
+     0.4,
+     0.25
+    ],
+    "mat": "accent"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el gliptodonte, un armadillo gigante de la Edad de Hielo.",
+   "shot": "walk",
+   "label": {
+    "pill": "GLIPTODONTE"
+   }
+  },
+  {
+   "text": "Los más grandes eran del tamaño de un auto pequeño y pesaban hasta dos toneladas.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "PESO",
+     "2 TONELADAS"
+    ]
+   }
+  },
+  {
+   "text": "Su caparazón estaba formado por cientos de placas de hueso unidas, como una armadura.",
+   "shot": "body",
+   "label": {
+    "pill": "CIENTOS DE PLACAS DE HUESO"
+   }
+  },
+  {
+   "text": "Hasta la parte de arriba de su cabeza estaba blindada,",
+   "shot": "head",
+   "label": {
+    "pill": "CABEZA BLINDADA"
+   }
+  },
+  {
+   "text": "y su cola tenía anillos de hueso que le permitían moverla.",
+   "shot": "tail",
+   "label": {
+    "pill": "COLA CON ANILLOS"
+   }
+  },
+  {
+   "text": "Comía pastos y plantas,",
+   "shot": "eat",
+   "label": {
+    "pill": "HERBÍVORO"
+   }
+  },
+  {
+   "text": "y gracias al ADN antiguo sabemos que era pariente de los armadillos actuales.",
+   "shot": "orbit",
+   "label": {
+    "data": [
+     "PARIENTE DEL",
+     "ARMADILLO"
+    ]
+   }
+  },
+  {
+   "text": "Vivió junto a los primeros humanos de América, que lo cazaban. Desapareció hace unos doce mil años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "12.000 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Te gustaría ver uno en persona? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE GUSTARÍA VERLO?"
+   }
+  }
+ ]
+}
