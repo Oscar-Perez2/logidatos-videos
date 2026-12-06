@@ -1,0 +1,124 @@
+{
+ "id": "anquilosaurio",
+ "title": "Anquilosaurio",
+ "env": "forest",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.42,
+   0.38,
+   0.28
+  ],
+  "accent": [
+   0.75,
+   0.7,
+   0.55
+  ],
+  "torso": [
+   1.1,
+   1.5,
+   0.6
+  ],
+  "leg_len": 0.55,
+  "leg_r": 0.3,
+  "neck_len": 0.2,
+  "neck_r": 0.45,
+  "head": [
+   0.5,
+   0.5,
+   0.38
+  ],
+  "snout_len": 0.2,
+  "snout_r": 0.3,
+  "ears": "none",
+  "tail_len": 1.8,
+  "tail_r": 0.25,
+  "tail_end": "club",
+  "real_len": 7,
+  "parts": [
+   {
+    "kind": "shell",
+    "color": [
+     0.4,
+     0.33,
+     0.22
+    ],
+    "pscale": 6
+   },
+   {
+    "kind": "spikes",
+    "rows": [
+     -0.9,
+     0.9
+    ],
+    "n": 7,
+    "size": 0.35
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el anquilosaurio, un dinosaurio con armadura.",
+   "shot": "walk",
+   "label": {
+    "pill": "ANQUILOSAURIO"
+   }
+  },
+  {
+   "text": "Medía entre seis y ocho metros de largo.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "6-8 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Su cuerpo estaba cubierto de placas de hueso incrustadas en la piel.",
+   "shot": "body",
+   "label": {
+    "pill": "ARMADURA DE HUESO"
+   }
+  },
+  {
+   "text": "En la punta de la cola tenía un mazo de hueso capaz de romper huesos.",
+   "shot": "tail",
+   "label": {
+    "pill": "COLA CON MAZO"
+   }
+  },
+  {
+   "text": "Hasta sus párpados tenían placas de hueso.",
+   "shot": "head",
+   "label": {
+    "pill": "PÁRPADOS BLINDADOS"
+   }
+  },
+  {
+   "text": "Era herbívoro y comía plantas bajas.",
+   "shot": "eat",
+   "label": {
+    "pill": "HERBÍVORO"
+   }
+  },
+  {
+   "text": "Vivió al final de la era de los dinosaurios, hace unos sesenta y ocho millones de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "VIVIÓ HACE",
+     "~68 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "Era como un tanque viviente. Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "UN TANQUE VIVIENTE"
+   }
+  }
+ ],
+ "caption": "Un dinosaurio tanque 🛡️ El anquilosaurio. #dinosaurios #anquilosaurio #curiosidades"
+}

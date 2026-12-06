@@ -1,0 +1,113 @@
+{
+ "id": "equidna",
+ "title": "Equidna",
+ "env": "forest",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.3,
+   0.2,
+   0.13
+  ],
+  "fur": true,
+  "accent": [
+   0.92,
+   0.86,
+   0.7
+  ],
+  "torso": [
+   0.6,
+   0.9,
+   0.5
+  ],
+  "leg_len": 0.25,
+  "leg_r": 0.15,
+  "neck_len": 0.05,
+  "head": [
+   0.25,
+   0.3,
+   0.25
+  ],
+  "snout_len": 0.5,
+  "snout_r": 0.1,
+  "ears": "none",
+  "tail_len": 0.0,
+  "real_len": 0.45,
+  "parts": [
+   {
+    "kind": "spikes",
+    "rows": [
+     -0.6,
+     -0.3,
+     0.0,
+     0.3,
+     0.6
+    ],
+    "n": 9,
+    "size": 0.3
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el equidna, un mamífero que pone huevos.",
+   "shot": "walk",
+   "label": {
+    "pill": "EQUIDNA"
+   }
+  },
+  {
+   "text": "Está cubierto de púas, como un erizo, pero no son parientes.",
+   "shot": "body",
+   "label": {
+    "pill": "PÚAS"
+   }
+  },
+  {
+   "text": "No tiene dientes y atrapa hormigas con su lengua pegajosa.",
+   "shot": "head",
+   "label": {
+    "pill": "SIN DIENTES"
+   }
+  },
+  {
+   "text": "Junto al ornitorrinco, son los únicos mamíferos que ponen huevos.",
+   "shot": "side",
+   "label": {
+    "pill": "PONE HUEVOS"
+   }
+  },
+  {
+   "text": "Usa su hocico para detectar las señales eléctricas de sus presas.",
+   "shot": "eat",
+   "label": {
+    "pill": "SENSOR ELÉCTRICO"
+   }
+  },
+  {
+   "text": "Su cría se llama puggle y crece dentro de una bolsa.",
+   "shot": "orbit",
+   "label": {
+    "pill": "SU CRÍA: PUGGLE"
+   }
+  },
+  {
+   "text": "Puede vivir más de cuarenta y cinco años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "VIVE",
+     "+45 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "Vive en Australia y Nueva Guinea. Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "AUSTRALIA"
+   }
+  }
+ ],
+ "caption": "Un mamífero con púas que pone huevos 🦔 #equidna #australia #animales #curiosidades"
+}

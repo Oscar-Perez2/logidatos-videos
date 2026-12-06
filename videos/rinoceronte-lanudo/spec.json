@@ -1,0 +1,133 @@
+{
+ "id": "rinoceronte-lanudo",
+ "title": "Rinoceronte lanudo",
+ "env": "snow",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.5,
+   0.36,
+   0.22
+  ],
+  "fur": true,
+  "torso": [
+   0.9,
+   1.5,
+   0.85
+  ],
+  "leg_len": 0.7,
+  "leg_r": 0.3,
+  "neck_len": 0.2,
+  "neck_up": 10,
+  "neck_r": 0.5,
+  "head": [
+   0.45,
+   0.65,
+   0.45
+  ],
+  "snout_len": 0.5,
+  "snout_r": 0.32,
+  "tail_len": 0.5,
+  "tail_r": 0.1,
+  "tail_end": "tuft",
+  "real_len": 3.8,
+  "parts": [
+   {
+    "kind": "horn",
+    "pos": [
+     0,
+     -1.0,
+     0.25
+    ],
+    "size": 1.1,
+    "tilt": 30,
+    "pair": false,
+    "splay": 0
+   },
+   {
+    "kind": "horn",
+    "pos": [
+     0,
+     -0.55,
+     0.4
+    ],
+    "size": 0.45,
+    "tilt": 15,
+    "pair": false,
+    "splay": 0
+   },
+   {
+    "kind": "hump",
+    "y": -0.6
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el rinoceronte lanudo, un gigante de la Edad de Hielo.",
+   "shot": "walk",
+   "label": {
+    "pill": "RINOCERONTE LANUDO"
+   }
+  },
+  {
+   "text": "Medía casi cuatro metros de largo y pesaba unas dos toneladas.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "PESO",
+     "~2 TONELADAS"
+    ]
+   }
+  },
+  {
+   "text": "Su cuerno delantero podía medir cerca de un metro, y era aplanado de los lados.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "CUERNO",
+     "~1 METRO"
+    ]
+   }
+  },
+  {
+   "text": "Se cree que lo movía de lado a lado para apartar la nieve y encontrar pasto.",
+   "shot": "eat",
+   "label": {
+    "pill": "BARRÍA LA NIEVE"
+   }
+  },
+  {
+   "text": "Su pelaje grueso y su capa de grasa lo protegían del frío extremo.",
+   "shot": "body",
+   "label": {
+    "pill": "PELAJE + GRASA"
+   }
+  },
+  {
+   "text": "Los humanos de la prehistoria lo pintaron en cuevas, como la de Chauvet en Francia.",
+   "shot": "orbit",
+   "label": {
+    "pill": "PINTADO EN CUEVAS"
+   }
+  },
+  {
+   "text": "Se extinguió hace unos catorce mil años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "14.000 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Sabías que se han encontrado crías congeladas en Siberia? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO SABÍAS?"
+   }
+  }
+ ],
+ "caption": "El rinoceronte lanudo barría la nieve con su cuerno ❄️ #animales #edaddehielo #curiosidades #prehistoria"
+}

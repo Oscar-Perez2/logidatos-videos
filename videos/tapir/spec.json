@@ -1,0 +1,105 @@
+{
+ "id": "tapir",
+ "title": "Tapir",
+ "env": "jungle",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.18,
+   0.16,
+   0.16
+  ],
+  "belly": [
+   0.35,
+   0.32,
+   0.32
+  ],
+  "torso": [
+   0.65,
+   1.2,
+   0.65
+  ],
+  "leg_len": 0.7,
+  "leg_r": 0.2,
+  "neck_len": 0.3,
+  "neck_up": 10,
+  "neck_r": 0.4,
+  "head": [
+   0.32,
+   0.5,
+   0.35
+  ],
+  "snout_len": 0.3,
+  "snout_r": 0.22,
+  "ears": "round",
+  "tail_len": 0.15,
+  "tail_r": 0.08,
+  "real_len": 2,
+  "parts": [
+   {
+    "kind": "trunk",
+    "len": 0.55,
+    "r": 0.12
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el tapir, un animal que parece un cerdo con trompa.",
+   "shot": "walk",
+   "label": {
+    "pill": "TAPIR"
+   }
+  },
+  {
+   "text": "Su trompa corta le sirve para agarrar hojas y frutos.",
+   "shot": "head",
+   "label": {
+    "pill": "TROMPA CORTA"
+   }
+  },
+  {
+   "text": "Aunque no lo parezca, es pariente de los caballos y los rinocerontes.",
+   "shot": "side",
+   "label": {
+    "pill": "PARIENTE DEL CABALLO"
+   }
+  },
+  {
+   "text": "Sus crías nacen con rayas y manchas, como una sandía.",
+   "shot": "body",
+   "label": {
+    "pill": "CRÍAS COMO SANDÍA"
+   }
+  },
+  {
+   "text": "Es herbívoro y ayuda a esparcir semillas por la selva.",
+   "shot": "eat",
+   "label": {
+    "pill": "JARDINERO DE LA SELVA"
+   }
+  },
+  {
+   "text": "Le encanta el agua y es un excelente nadador.",
+   "shot": "tail",
+   "label": {
+    "pill": "GRAN NADADOR"
+   }
+  },
+  {
+   "text": "Vive en Centro y Sudamérica, y una especie en el sureste de Asia.",
+   "shot": "orbit",
+   "label": {
+    "pill": "AMÉRICA Y ASIA"
+   }
+  },
+  {
+   "text": "Su forma casi no ha cambiado en millones de años. Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "FÓSIL VIVIENTE"
+   }
+  }
+ ],
+ "caption": "Un cerdo con trompa que es pariente del caballo 🐴 #tapir #animales #curiosidades #selva"
+}

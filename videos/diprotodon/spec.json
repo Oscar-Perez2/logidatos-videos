@@ -1,0 +1,97 @@
+{
+ "id": "diprotodon",
+ "title": "Diprotodon",
+ "env": "desert",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.45,
+   0.38,
+   0.3
+  ],
+  "fur": true,
+  "torso": [
+   0.95,
+   1.45,
+   0.85
+  ],
+  "leg_len": 0.7,
+  "leg_r": 0.32,
+  "neck_len": 0.2,
+  "neck_r": 0.55,
+  "head": [
+   0.55,
+   0.6,
+   0.5
+  ],
+  "snout_len": 0.35,
+  "snout_r": 0.35,
+  "tail_len": 0.1,
+  "real_len": 3
+ },
+ "segments": [
+  {
+   "text": "Este es el diprotodon, el marsupial más grande que ha existido.",
+   "shot": "walk",
+   "label": {
+    "pill": "DIPROTODON"
+   }
+  },
+  {
+   "text": "Era del tamaño de un hipopótamo y pesaba casi tres toneladas.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "PESO",
+     "~2,7 TONELADAS"
+    ]
+   }
+  },
+  {
+   "text": "Era pariente de los wombats y los koalas actuales.",
+   "shot": "side",
+   "label": {
+    "pill": "PARIENTE DEL WOMBAT"
+   }
+  },
+  {
+   "text": "Las hembras cargaban a sus crías en una bolsa, como los canguros.",
+   "shot": "body",
+   "label": {
+    "pill": "TENÍA BOLSA"
+   }
+  },
+  {
+   "text": "Era herbívoro y recorría Australia comiendo arbustos.",
+   "shot": "eat",
+   "label": {
+    "pill": "HERBÍVORO"
+   }
+  },
+  {
+   "text": "Se han encontrado sus huellas fosilizadas en varias partes de Australia.",
+   "shot": "orbit",
+   "label": {
+    "pill": "HUELLAS FÓSILES"
+   }
+  },
+  {
+   "text": "Se extinguió hace unos cuarenta mil años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "~40.000 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Te imaginas un wombat del tamaño de un auto? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE LO IMAGINAS?"
+   }
+  }
+ ],
+ "caption": "El marsupial más grande de la historia 🦘 #diprotodon #australia #prehistoria #curiosidades"
+}

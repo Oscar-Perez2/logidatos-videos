@@ -1,0 +1,128 @@
+{
+ "id": "moa",
+ "title": "Moa",
+ "env": "forest",
+ "creature": {
+  "type": "biped",
+  "parts": [
+   {
+    "kind": "beak",
+    "len": 0.4,
+    "r": 0.1,
+    "color": [
+     0.55,
+     0.5,
+     0.4
+    ],
+    "down": 20
+   }
+  ],
+  "color": [
+   0.45,
+   0.33,
+   0.22
+  ],
+  "fur": true,
+  "pcolor": [
+   0.3,
+   0.22,
+   0.14
+  ],
+  "torso": [
+   0.75,
+   0.95,
+   0.8
+  ],
+  "pitch": -10,
+  "leg_len": 1.4,
+  "leg_r": 0.2,
+  "leg_color": [
+   0.5,
+   0.45,
+   0.35
+  ],
+  "neck_len": 1.3,
+  "neck_up": 70,
+  "neck_r": 0.2,
+  "head": [
+   0.22,
+   0.3,
+   0.22
+  ],
+  "tail_len": 0.3,
+  "tail_r": 0.15,
+  "tail_end": "feathers",
+  "real_len": 2.0,
+  "ears": "none",
+  "nose": false,
+  "snout_len": 0.0
+ },
+ "segments": [
+  {
+   "text": "Este es el moa, un ave gigante de Nueva Zelanda.",
+   "shot": "walk",
+   "label": {
+    "pill": "MOA"
+   }
+  },
+  {
+   "text": "Las especies más grandes alcanzaban unos tres metros y medio con el cuello estirado.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "ALTURA",
+     "3,6 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Pesaba hasta unos doscientos treinta kilos.",
+   "shot": "body",
+   "label": {
+    "data": [
+     "PESO",
+     "~230 KG"
+    ]
+   }
+  },
+  {
+   "text": "Lo más curioso es que no tenía alas, ni siquiera huesos de alas.",
+   "shot": "side",
+   "label": {
+    "pill": "SIN ALAS"
+   }
+  },
+  {
+   "text": "Comía hojas, ramas y frutos.",
+   "shot": "eat",
+   "label": {
+    "pill": "HERBÍVORO"
+   }
+  },
+  {
+   "text": "Su único depredador era el águila de Haast, la más grande que ha existido.",
+   "shot": "head",
+   "label": {
+    "pill": "ÁGUILA DE HAAST"
+   }
+  },
+  {
+   "text": "Desapareció hace unos seiscientos años, poco después de la llegada de los humanos.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "~600 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Te imaginas un ave más alta que una puerta? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE LO IMAGINAS?"
+   }
+  }
+ ],
+ "caption": "Un ave de 3,6 metros y sin alas 😮 El moa. #animales #aves #curiosidades #nuevazelanda"
+}

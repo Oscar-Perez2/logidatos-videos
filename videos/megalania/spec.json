@@ -1,0 +1,111 @@
+{
+ "id": "megalania",
+ "title": "Megalania",
+ "env": "desert",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.4,
+   0.42,
+   0.3
+  ],
+  "belly": [
+   0.7,
+   0.66,
+   0.52
+  ],
+  "pattern": "spots",
+  "pcolor": [
+   0.2,
+   0.2,
+   0.14
+  ],
+  "pscale": 5,
+  "torso": [
+   0.6,
+   1.3,
+   0.45
+  ],
+  "leg_len": 0.35,
+  "leg_r": 0.16,
+  "neck_len": 0.5,
+  "neck_up": 5,
+  "neck_r": 0.3,
+  "head": [
+   0.3,
+   0.5,
+   0.25
+  ],
+  "snout_len": 0.45,
+  "snout_r": 0.2,
+  "ears": "none",
+  "tail_len": 2.6,
+  "tail_r": 0.3,
+  "real_len": 5
+ },
+ "segments": [
+  {
+   "text": "Esta es la megalania, un lagarto gigante de Australia.",
+   "shot": "walk",
+   "label": {
+    "pill": "MEGALANIA"
+   }
+  },
+  {
+   "text": "Pudo medir más de cinco metros de largo.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "+5 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Era pariente del dragón de Komodo, pero mucho más grande.",
+   "shot": "side",
+   "label": {
+    "pill": "PARIENTE DEL KOMODO"
+   }
+  },
+  {
+   "text": "Algunos científicos creen que, como su pariente, tenía glándulas venenosas.",
+   "shot": "head",
+   "label": {
+    "pill": "¿VENENOSA?"
+   }
+  },
+  {
+   "text": "Fue uno de los depredadores más grandes de Australia.",
+   "shot": "roar",
+   "label": {
+    "pill": "SUPERDEPREDADOR"
+   }
+  },
+  {
+   "text": "Usaba su cola larga y fuerte para equilibrarse.",
+   "shot": "tail",
+   "label": {
+    "pill": "COLA FUERTE"
+   }
+  },
+  {
+   "text": "Desapareció hace unos cuarenta mil años, cuando ya habían llegado los humanos.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTA HACE",
+     "~40.000 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Te acercarías a una? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE ACERCARÍAS?"
+   }
+  }
+ ],
+ "caption": "Un dragón de Komodo gigante 🦎 #megalania #australia #prehistoria #curiosidades"
+}

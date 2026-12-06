@@ -16,8 +16,8 @@ class Ctx:
         self.W, self.L, self.H = x1 - x0, y1 - y0, z1 - z0
         self.fz = envs.FISH_Z if fish else 0.0
         self.cy = (y0 + y1) / 2
-        self.tz = z0 + self.H * 0.24 + self.fz
-        self.cz = z0 + self.H * 0.6 + self.fz
+        self.tz = z0 + self.H * 0.4 + self.fz
+        self.cz = z0 + self.H * 0.55 + self.fz
         self.fish = fish
         self.head = cr.head_pos() + Vector((0, 0, self.fz))
         self.tailp = cr.tail_pos() + Vector((0, 0, self.fz))
@@ -25,11 +25,14 @@ class Ctx:
         self.hsize = max(hw, hl, hh) * 2 + cr.p["snout_len"]
 
     def d_front(self, extra_w=0.0):
-        return max((self.W + extra_w) / (0.74 * 2 * TAN_H), 1.3 * self.H, 3.0)
+        # distance from the front-most point, chosen so the body (at its centre) fills ~80% of the frame width
+        off = self.cy - self.y0
+        D = max(2.1 * (self.W + extra_w), 1.55 * self.H, off + 1.6)
+        return max(D - off, 1.0)
 
     def d_34(self):
         wa = self.L * 0.78 + self.W * 0.62
-        return max(wa / (0.9 * 2 * TAN_H), 1.3 * self.H, 3.2)
+        return max(wa * 1.4, 1.45 * self.H, self.L * 0.5 + 1.6, 3.0)
 
 
 def idle(t, seed=0.0):
@@ -47,7 +50,7 @@ def walk_cycle(cr, t, speed=1.0):
 def shot_walk(cr, ctx, T, cam, tgt):
     v = ctx.L * 0.16
     d = ctx.d_front()
-    pts = [(0.5, ctx.cy - d + v * T * 0.5), (0.5, ctx.cy - d - v * T * 0.5)]
+    pts = [(0.5, ctx.y0 - d + v * T * 0.5), (0.5, ctx.y0 - d - v * T * 0.5)]
 
     def k(f, t):
         y = v * (T / 2 - t)
@@ -58,7 +61,7 @@ def shot_walk(cr, ctx, T, cam, tgt):
         else:
             cr.key(f, (0, y, 0), 0, ph, head=(0.04 * math.sin(2 * ph), 0, 0.07 * math.sin(ph)), tail=0.3 * math.sin(ph),
                    trunk=0.3 + 0.2 * math.sin(ph), blink=blink_at(t, (T * 0.6,)), bob=0.025 * math.sin(2 * ph))
-        key_cam(cam, tgt, f, (0.55 - 0.1 * t / T, y + ctx.cy - d, ctx.cz), (0, y + ctx.cy - ctx.L * 0.15, ctx.tz))
+        key_cam(cam, tgt, f, (0.55 - 0.1 * t / T, y + ctx.y0 - d, ctx.cz), (0, y + ctx.cy - ctx.L * 0.15, ctx.tz))
     return pts, k
 
 
@@ -73,14 +76,14 @@ def shot_size(cr, ctx, T, cam, tgt, M):
     mid_x = (ctx.x0 + cx + cw / 2) / 2
     d = max(total_w / (0.72 * 2 * TAN_H), 1.3 * max(ctx.H, 1.5 * k_car), 3.5)
     tz = min(ctx.tz, max(1.0 * k_car, ctx.tz * 0.6)) if ctx.H > 3 * 1.5 * k_car else ctx.tz
-    pts = [(mid_x, ctx.cy - d)]
+    pts = [(mid_x, ctx.y0 - d)]
 
     def k(f, t):
         turn = 0.35 * ease((t - 0.8) / 0.6)
         cr.key(f, (0, 0, ctx.fz), 0, None, head=(0, 0, turn), tail=0.25 * math.sin(t * 2.2) * (2 if ctx.fish else 1),
                blink=blink_at(t, (T * 0.7,)), bob=0.01 * math.sin(t * 1.6), trunk=0.4)
         kk = ease(t / T)
-        key_cam(cam, tgt, f, (mid_x - 0.2 * kk, ctx.cy - d + 0.6 * kk, ctx.cz), (mid_x, ctx.cy, tz))
+        key_cam(cam, tgt, f, (mid_x - 0.2 * kk, ctx.y0 - d + 0.4 * kk, ctx.cz), (mid_x, ctx.cy, tz))
     return pts, k
 
 
@@ -167,26 +170,26 @@ def shot_eat(cr, ctx, T, cam, tgt, M):
 
 
 def shot_bite(cr, ctx, T, cam, tgt):
-    d = ctx.d_front() * 0.9
-    pts = [(0.8, ctx.cy - d)]
+    d = ctx.d_front() * 1.1
+    pts = [(0.8, ctx.y0 - d)]
 
     def k(f, t):
         lunge = ease((t - 0.3) / 0.4) * (1 - ease((t - 1.3) / 0.6))
         cr.key(f, (0, ctx.L * 0.25 * (0.5 - lunge), ctx.fz), 0, None, head=(-0.15 * lunge, 0, 0), mouth=2.5 * lunge,
                tail=1.1 * math.sin(t * 9), blink=0)
-        key_cam(cam, tgt, f, (0.8, ctx.cy - d, ctx.tz + 0.2), (0, ctx.cy - ctx.L * 0.2, ctx.tz))
+        key_cam(cam, tgt, f, (0.8, ctx.y0 - d, ctx.cz), (0, ctx.cy - ctx.L * 0.2, ctx.tz))
     return pts, k
 
 
 def shot_roar(cr, ctx, T, cam, tgt):
-    d = ctx.d_front() * 0.85
-    pts = [(-0.6, ctx.cy - d)]
+    d = ctx.d_front() * 1.05
+    pts = [(-0.6, ctx.y0 - d)]
 
     def k(f, t):
         up = ease((t - 0.4) / 0.5) * (1 - ease((t - T + 0.5) / 0.5))
         cr.key(f, (0, 0, ctx.fz), 0, None, neck=-0.35 * up, head=(-0.3 * up, 0, 0.05 * math.sin(t * 9) * up), mouth=2.2 * up,
                trunk=-1.5 * up, blink=0.85 * up, tail=0.4 * math.sin(t * 3), bob=0.02 * up)
-        key_cam(cam, tgt, f, (-0.6 + 0.2 * t / T, ctx.cy - d + 0.4 * t / T, max(0.35, ctx.tz * 0.45)), (0, ctx.cy, ctx.tz + ctx.H * 0.15))
+        key_cam(cam, tgt, f, (-0.6 + 0.2 * t / T, ctx.y0 - d + 0.3 * t / T, max(0.35, ctx.tz * 0.6)), (0, ctx.cy, ctx.tz + ctx.H * 0.2))
     return pts, k
 
 
@@ -204,8 +207,8 @@ def shot_orbit(cr, ctx, T, cam, tgt):
 
 
 def shot_sunset(cr, ctx, T, cam, tgt):
-    d = ctx.d_front() * 1.05
-    pts = [(-1.0, ctx.cy - d)]
+    d = ctx.d_front() * 1.1
+    pts = [(-1.0, ctx.y0 - d)]
     tturn = T * 0.45
 
     def k(f, t):
@@ -216,7 +219,7 @@ def shot_sunset(cr, ctx, T, cam, tgt):
         ph = walk_cycle(cr, t) if moving and not ctx.fish else None
         cr.key(f, (0, y, ctx.fz), turn, ph, head=(-0.08, 0, 0.5 * look), tail=(0.9 * math.sin(t * 6) if ctx.fish else 0.3 * math.sin(t * 3)),
                blink=blink_at(t, (0.8,)), bob=(0.02 * math.sin(2 * ph) if ph else 0), trunk=0.4)
-        key_cam(cam, tgt, f, (-1.0 + 0.3 * t / T, ctx.cy - d + 0.4 * t / T, max(0.45, ctx.cz * 0.8)), (0, ctx.cy + 0.5 * y, ctx.tz))
+        key_cam(cam, tgt, f, (-1.0 + 0.3 * t / T, ctx.y0 - d + 0.4 * t / T, max(0.45, ctx.cz * 0.8)), (0, ctx.cy + 0.5 * y, ctx.tz))
     return pts, k
 
 

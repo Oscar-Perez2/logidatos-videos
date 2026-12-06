@@ -1,0 +1,124 @@
+{
+ "id": "cuaga",
+ "title": "Cuaga",
+ "env": "savanna",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.55,
+   0.4,
+   0.25
+  ],
+  "belly": [
+   0.88,
+   0.82,
+   0.7
+  ],
+  "pattern": "stripes",
+  "pcolor": [
+   0.15,
+   0.1,
+   0.07
+  ],
+  "pscale": 7,
+  "leg_color": [
+   0.85,
+   0.8,
+   0.7
+  ],
+  "torso": [
+   0.55,
+   1.2,
+   0.6
+  ],
+  "leg_len": 1.2,
+  "leg_r": 0.14,
+  "neck_len": 0.9,
+  "neck_up": 50,
+  "neck_r": 0.25,
+  "head": [
+   0.25,
+   0.5,
+   0.3
+  ],
+  "snout_len": 0.5,
+  "snout_r": 0.2,
+  "ears": "pointy",
+  "tail_len": 0.9,
+  "tail_r": 0.08,
+  "tail_end": "tuft",
+  "real_len": 2.5,
+  "parts": [
+   {
+    "kind": "mane",
+    "scale": [
+     0.15,
+     0.55,
+     0.5
+    ]
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el cuaga, un tipo de cebra con rayas solo en parte del cuerpo.",
+   "shot": "walk",
+   "label": {
+    "pill": "CUAGA"
+   }
+  },
+  {
+   "text": "Tenía rayas en la cabeza y el cuello, y el resto del cuerpo era café.",
+   "shot": "body",
+   "label": {
+    "pill": "MEDIO CEBRA"
+   }
+  },
+  {
+   "text": "Vivía en las praderas de Sudáfrica.",
+   "shot": "side",
+   "label": {
+    "pill": "SUDÁFRICA"
+   }
+  },
+  {
+   "text": "Comía pastos, como las demás cebras.",
+   "shot": "eat",
+   "label": {
+    "pill": "HERBÍVORO"
+   }
+  },
+  {
+   "text": "Por mucho tiempo se creyó que era una especie distinta, pero el ADN mostró que era una cebra.",
+   "shot": "head",
+   "label": {
+    "pill": "ERA UNA CEBRA"
+   }
+  },
+  {
+   "text": "Fue cazado sin control por su carne y su piel.",
+   "shot": "orbit",
+   "label": {
+    "pill": "CAZA SIN CONTROL"
+   }
+  },
+  {
+   "text": "El último murió en un zoológico de Ámsterdam en mil ochocientos ochenta y tres.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EL ÚLTIMO MURIÓ EN",
+     "1883"
+    ]
+   }
+  },
+  {
+   "text": "Hoy un proyecto cría cebras para recuperar su aspecto. Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿VOLVERÁ?"
+   }
+  }
+ ],
+ "caption": "La cebra con rayas a medias 🦓 #cuaga #extincion #animales #curiosidades"
+}

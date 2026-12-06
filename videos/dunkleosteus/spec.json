@@ -1,0 +1,126 @@
+{
+ "id": "dunkleosteus",
+ "title": "Dunkleosteus",
+ "env": "ocean",
+ "creature": {
+  "type": "fish",
+  "color": [
+   0.35,
+   0.37,
+   0.4
+  ],
+  "belly": [
+   0.7,
+   0.7,
+   0.68
+  ],
+  "accent": [
+   0.5,
+   0.45,
+   0.4
+  ],
+  "torso": [
+   0.65,
+   1.6,
+   0.75
+  ],
+  "head": [
+   0.7,
+   0.75,
+   0.68
+  ],
+  "snout_len": 0.2,
+  "snout_r": 0.45,
+  "eye": 0.7,
+  "tail_len": 1.6,
+  "tail_r": 0.35,
+  "fins": 0.7,
+  "real_len": 4,
+  "parts": [
+   {
+    "kind": "blob",
+    "on": "head",
+    "pos": [
+     0,
+     -0.05,
+     0.1
+    ],
+    "scale": [
+     0.75,
+     0.8,
+     0.72
+    ],
+    "mat": "accent",
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "ears": "none",
+  "nose": false
+ },
+ "segments": [
+  {
+   "text": "Este es el dunkleosteus, un pez acorazado de hace más de trescientos sesenta millones de años.",
+   "shot": "walk",
+   "label": {
+    "pill": "DUNKLEOSTEUS"
+   }
+  },
+  {
+   "text": "Su cabeza estaba cubierta por placas de hueso, como un casco.",
+   "shot": "head",
+   "label": {
+    "pill": "CABEZA BLINDADA"
+   }
+  },
+  {
+   "text": "No tenía dientes, sino placas filosas que se afilaban solas al morder.",
+   "shot": "eat",
+   "label": {
+    "pill": "MANDÍBULA AUTOAFILABLE"
+   }
+  },
+  {
+   "text": "Su mordida era de las más fuertes de su época.",
+   "shot": "body",
+   "label": {
+    "pill": "MORDIDA FUERTE"
+   }
+  },
+  {
+   "text": "Se calcula que medía unos cuatro metros, aunque antes se creía que era mucho más grande.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "~4 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Era uno de los grandes depredadores de los mares del Devónico.",
+   "shot": "tail",
+   "label": {
+    "pill": "DEPREDADOR DEL DEVÓNICO"
+   }
+  },
+  {
+   "text": "Desapareció junto con muchos otros peces en una gran extinción.",
+   "shot": "sunset",
+   "label": {
+    "pill": "GRAN EXTINCIÓN"
+   }
+  },
+  {
+   "text": "¿Te imaginas un pez con casco? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿PEZ CON CASCO?"
+   }
+  }
+ ],
+ "caption": "Un pez con casco y mandíbulas autoafilables 🐟 #dunkleosteus #prehistoria #oceano #curiosidades"
+}

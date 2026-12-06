@@ -1,0 +1,128 @@
+{
+ "id": "arsinoiterio",
+ "title": "Arsinoiterio",
+ "env": "desert",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.45,
+   0.4,
+   0.36
+  ],
+  "accent": [
+   0.6,
+   0.55,
+   0.48
+  ],
+  "torso": [
+   0.8,
+   1.35,
+   0.8
+  ],
+  "leg_len": 0.75,
+  "leg_r": 0.28,
+  "neck_len": 0.2,
+  "neck_r": 0.5,
+  "head": [
+   0.4,
+   0.6,
+   0.42
+  ],
+  "snout_len": 0.45,
+  "snout_r": 0.3,
+  "tail_len": 0.3,
+  "tail_r": 0.1,
+  "real_len": 3,
+  "parts": [
+   {
+    "kind": "horn",
+    "pos": [
+     0.18,
+     -0.95,
+     0.3
+    ],
+    "size": 1.1,
+    "tilt": 30,
+    "pair": true,
+    "splay": 8
+   },
+   {
+    "kind": "horn",
+    "pos": [
+     0.15,
+     -0.25,
+     0.4
+    ],
+    "size": 0.3,
+    "tilt": 0,
+    "pair": true,
+    "splay": 0
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el arsinoiterio, un animal con dos enormes cuernos en la nariz.",
+   "shot": "walk",
+   "label": {
+    "pill": "ARSINOITERIO"
+   }
+  },
+  {
+   "text": "Sus cuernos crecían uno al lado del otro y eran huecos por dentro.",
+   "shot": "head",
+   "label": {
+    "pill": "CUERNOS HUECOS"
+   }
+  },
+  {
+   "text": "Era del tamaño de un rinoceronte grande, de unos tres metros de largo.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "~3 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Aunque parece un rinoceronte, era pariente lejano de los elefantes.",
+   "shot": "side",
+   "label": {
+    "pill": "PARIENTE DEL ELEFANTE"
+   }
+  },
+  {
+   "text": "Comía hojas y plantas duras.",
+   "shot": "eat",
+   "label": {
+    "pill": "HERBÍVORO"
+   }
+  },
+  {
+   "text": "Vivió en lo que hoy es Egipto, cuando ahí había selvas y pantanos.",
+   "shot": "orbit",
+   "label": {
+    "pill": "EGIPTO"
+   }
+  },
+  {
+   "text": "Vivió hace unos treinta millones de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "VIVIÓ HACE",
+     "~30 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "Su nombre viene de Arsínoe, una reina de Egipto. Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "NOMBRE DE REINA"
+   }
+  }
+ ],
+ "caption": "Dos cuernos gigantes en la nariz 🦏 #arsinoitherium #prehistoria #egipto #curiosidades"
+}

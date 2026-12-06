@@ -1,0 +1,107 @@
+{
+ "id": "hipopotamo",
+ "title": "Hipopótamo",
+ "env": "river",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.45,
+   0.38,
+   0.38
+  ],
+  "belly": [
+   0.7,
+   0.5,
+   0.5
+  ],
+  "torso": [
+   0.95,
+   1.5,
+   0.85
+  ],
+  "leg_len": 0.45,
+  "leg_r": 0.3,
+  "neck_len": 0.2,
+  "neck_r": 0.6,
+  "head": [
+   0.55,
+   0.6,
+   0.45
+  ],
+  "snout_len": 0.55,
+  "snout_r": 0.45,
+  "snout_drop": 0.15,
+  "eye": 0.7,
+  "tail_len": 0.3,
+  "tail_r": 0.08,
+  "real_len": 4.5
+ },
+ "segments": [
+  {
+   "text": "Este es el hipopótamo, y aunque parece tranquilo, es uno de los animales más peligrosos de África.",
+   "shot": "walk",
+   "label": {
+    "pill": "HIPOPÓTAMO"
+   }
+  },
+  {
+   "text": "Puede pesar más de tres toneladas.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "PESO",
+     "+3 TONELADAS"
+    ]
+   }
+  },
+  {
+   "text": "Sus colmillos pueden medir unos cincuenta centímetros.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "COLMILLOS",
+     "~50 CM"
+    ]
+   }
+  },
+  {
+   "text": "Puede abrir la boca muchísimo para mostrar quién manda.",
+   "shot": "roar",
+   "label": {
+    "pill": "¡QUÉ BOCA!"
+   }
+  },
+  {
+   "text": "Su piel produce un líquido rojizo que funciona como protector solar.",
+   "shot": "body",
+   "label": {
+    "pill": "PROTECTOR SOLAR NATURAL"
+   }
+  },
+  {
+   "text": "No sabe nadar: camina o rebota por el fondo del río.",
+   "shot": "side",
+   "label": {
+    "pill": "NO NADA, CAMINA"
+   }
+  },
+  {
+   "text": "De noche sale a comer pasto, hasta unos cuarenta kilos.",
+   "shot": "eat",
+   "label": {
+    "data": [
+     "COME",
+     "~40 KG DE PASTO"
+    ]
+   }
+  },
+  {
+   "text": "Sus parientes vivos más cercanos son las ballenas. Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "PARIENTE DE LA BALLENA"
+   }
+  }
+ ],
+ "caption": "El hipopótamo no sabe nadar 🦛 #hipopotamo #africa #animales #curiosidades"
+}

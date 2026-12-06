@@ -1,0 +1,106 @@
+{
+ "id": "megalodon",
+ "title": "Megalodón",
+ "env": "ocean",
+ "creature": {
+  "type": "fish",
+  "color": [
+   0.42,
+   0.47,
+   0.52
+  ],
+  "belly": [
+   0.9,
+   0.9,
+   0.88
+  ],
+  "torso": [
+   0.75,
+   2.0,
+   0.8
+  ],
+  "head": [
+   0.62,
+   0.7,
+   0.62
+  ],
+  "snout_len": 0.5,
+  "snout_r": 0.4,
+  "snout_drop": 0.1,
+  "eye": 0.6,
+  "tail_len": 1.6,
+  "tail_r": 0.4,
+  "fins": 0.9,
+  "real_len": 15,
+  "ears": "none",
+  "nose": false
+ },
+ "segments": [
+  {
+   "text": "Este es el megalodón, el tiburón más grande que ha existido.",
+   "shot": "walk",
+   "label": {
+    "pill": "MEGALODÓN"
+   }
+  },
+  {
+   "text": "Podía medir más de quince metros, casi tres veces un tiburón blanco.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "+15 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Sus dientes eran del tamaño de una mano humana, de hasta dieciocho centímetros.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "DIENTES",
+     "18 CM"
+    ]
+   }
+  },
+  {
+   "text": "Cazaba ballenas y otros animales marinos grandes.",
+   "shot": "eat",
+   "label": {
+    "pill": "CAZABA BALLENAS"
+   }
+  },
+  {
+   "text": "Como era un tiburón, su esqueleto era de cartílago, por eso casi solo encontramos sus dientes.",
+   "shot": "body",
+   "label": {
+    "pill": "ESQUELETO DE CARTÍLAGO"
+   }
+  },
+  {
+   "text": "Vivió en casi todos los océanos del mundo.",
+   "shot": "tail",
+   "label": {
+    "pill": "EN TODOS LOS OCÉANOS"
+   }
+  },
+  {
+   "text": "Se extinguió hace unos tres millones y medio de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "3,6 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Te meterías al mar con uno así? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE METERÍAS AL MAR?"
+   }
+  }
+ ],
+ "caption": "El tiburón más grande de la historia 🦈 #megalodon #tiburones #curiosidades #oceano"
+}

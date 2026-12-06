@@ -1,0 +1,125 @@
+{
+ "id": "gran-alca",
+ "title": "Alca gigante",
+ "env": "coast",
+ "creature": {
+  "type": "biped",
+  "parts": [
+   {
+    "kind": "beak",
+    "len": 0.45,
+    "r": 0.16,
+    "color": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "down": 10,
+    "wide": 0.8
+   }
+  ],
+  "color": [
+   0.05,
+   0.05,
+   0.07
+  ],
+  "belly": [
+   0.95,
+   0.95,
+   0.93
+  ],
+  "torso": [
+   0.5,
+   0.6,
+   0.75
+  ],
+  "pitch": -55,
+  "leg_len": 0.3,
+  "leg_r": 0.15,
+  "leg_color": [
+   0.08,
+   0.08,
+   0.08
+  ],
+  "neck_len": 0.15,
+  "neck_up": 80,
+  "neck_r": 0.3,
+  "head": [
+   0.28,
+   0.35,
+   0.3
+  ],
+  "wings": 0.5,
+  "tail_len": 0.15,
+  "tail_r": 0.1,
+  "real_len": 0.8,
+  "ears": "none",
+  "nose": false,
+  "snout_len": 0.0
+ },
+ "segments": [
+  {
+   "text": "Este es el alca gigante, un ave marina que ya no existe.",
+   "shot": "walk",
+   "label": {
+    "pill": "ALCA GIGANTE"
+   }
+  },
+  {
+   "text": "Medía unos ochenta centímetros y no podía volar.",
+   "shot": "side",
+   "label": {
+    "data": [
+     "ALTURA",
+     "~80 CM"
+    ]
+   }
+  },
+  {
+   "text": "Era una excelente nadadora y buceaba para atrapar peces.",
+   "shot": "body",
+   "label": {
+    "pill": "GRAN BUCEADORA"
+   }
+  },
+  {
+   "text": "Fue la primera ave a la que llamaron pingüino; los pingüinos del sur heredaron ese nombre.",
+   "shot": "head",
+   "label": {
+    "pill": "EL PRIMER PINGÜINO"
+   }
+  },
+  {
+   "text": "Vivía en el Atlántico Norte y solo salía a tierra para poner su huevo.",
+   "shot": "orbit",
+   "label": {
+    "pill": "UN HUEVO AL AÑO"
+   }
+  },
+  {
+   "text": "La cazaron sin control por sus plumas, su carne y su grasa.",
+   "shot": "eat",
+   "label": {
+    "pill": "CAZADA SIN CONTROL"
+   }
+  },
+  {
+   "text": "Las dos últimas fueron cazadas en Islandia en mil ochocientos cuarenta y cuatro.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTA EN",
+     "1844"
+    ]
+   }
+  },
+  {
+   "text": "¿Sabías que el primer pingüino vivía en el norte? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO SABÍAS?"
+   }
+  }
+ ],
+ "caption": "El primer 'pingüino' vivía en el norte 🐧 #alcagigante #extincion #aves #curiosidades"
+}

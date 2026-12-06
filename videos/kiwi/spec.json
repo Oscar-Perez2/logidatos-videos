@@ -1,0 +1,115 @@
+{
+ "id": "kiwi",
+ "title": "Kiwi",
+ "env": "forest",
+ "creature": {
+  "type": "biped",
+  "parts": [
+   {
+    "kind": "beak",
+    "len": 1.0,
+    "r": 0.07,
+    "color": [
+     0.85,
+     0.75,
+     0.6
+    ],
+    "down": 25
+   }
+  ],
+  "color": [
+   0.42,
+   0.3,
+   0.18
+  ],
+  "fur": true,
+  "torso": [
+   0.6,
+   0.75,
+   0.6
+  ],
+  "pitch": -5,
+  "leg_len": 0.35,
+  "leg_r": 0.13,
+  "leg_color": [
+   0.75,
+   0.65,
+   0.5
+  ],
+  "neck_len": 0.1,
+  "neck_up": 30,
+  "neck_r": 0.35,
+  "head": [
+   0.25,
+   0.3,
+   0.25
+  ],
+  "tail_len": 0.0,
+  "real_len": 0.45,
+  "ears": "none",
+  "nose": false,
+  "snout_len": 0.0
+ },
+ "segments": [
+  {
+   "text": "Este es el kiwi, el ave nacional de Nueva Zelanda.",
+   "shot": "walk",
+   "label": {
+    "pill": "KIWI"
+   }
+  },
+  {
+   "text": "No puede volar, y sus alas miden apenas unos centímetros.",
+   "shot": "side",
+   "label": {
+    "pill": "NO PUEDE VOLAR"
+   }
+  },
+  {
+   "text": "Su huevo es enorme: pesa cerca de una quinta parte del cuerpo de la madre.",
+   "shot": "body",
+   "label": {
+    "data": [
+     "HUEVO",
+     "20% DE SU PESO"
+    ]
+   }
+  },
+  {
+   "text": "Es la única ave con las fosas nasales en la punta del pico.",
+   "shot": "head",
+   "label": {
+    "pill": "NARIZ EN LA PUNTA"
+   }
+  },
+  {
+   "text": "Usa su olfato para encontrar gusanos e insectos bajo la tierra.",
+   "shot": "eat",
+   "label": {
+    "pill": "CAZA CON EL OLFATO"
+   }
+  },
+  {
+   "text": "Sus plumas parecen pelo.",
+   "shot": "orbit",
+   "label": {
+    "pill": "PLUMAS COMO PELO"
+   }
+  },
+  {
+   "text": "Es nocturno, así que sale a buscar comida de noche.",
+   "shot": "sunset",
+   "label": {
+    "pill": "NOCTURNO"
+   }
+  },
+  {
+   "text": "¿Sabías que la fruta se llama así por esta ave? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO SABÍAS?"
+   }
+  }
+ ],
+ "caption": "El ave con nariz en la punta del pico 🥝 #kiwi #nuevazelanda #aves #curiosidades"
+}

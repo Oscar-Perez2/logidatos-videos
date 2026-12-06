@@ -1,0 +1,114 @@
+{
+ "id": "ballena-azul",
+ "title": "Ballena azul",
+ "env": "ocean",
+ "creature": {
+  "type": "fish",
+  "color": [
+   0.3,
+   0.4,
+   0.55
+  ],
+  "belly": [
+   0.75,
+   0.8,
+   0.85
+  ],
+  "pattern": "spots",
+  "pcolor": [
+   0.45,
+   0.55,
+   0.65
+  ],
+  "pscale": 6,
+  "torso": [
+   0.7,
+   2.6,
+   0.65
+  ],
+  "head": [
+   0.6,
+   0.8,
+   0.5
+  ],
+  "snout_len": 0.3,
+  "snout_r": 0.4,
+  "snout_drop": 0.05,
+  "eye": 0.35,
+  "tail_len": 1.8,
+  "tail_r": 0.35,
+  "tail_fin": "fluke",
+  "fins": 0.7,
+  "real_len": 30,
+  "ears": "none",
+  "nose": false
+ },
+ "segments": [
+  {
+   "text": "Esta es la ballena azul, el animal más grande que ha existido.",
+   "shot": "walk",
+   "label": {
+    "pill": "BALLENA AZUL"
+   }
+  },
+  {
+   "text": "Puede medir unos treinta metros de largo.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "~30 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Puede pesar más de ciento cincuenta toneladas.",
+   "shot": "body",
+   "label": {
+    "data": [
+     "PESO",
+     "+150 TONELADAS"
+    ]
+   }
+  },
+  {
+   "text": "Su corazón pesa unos ciento ochenta kilos.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "CORAZÓN",
+     "~180 KG"
+    ]
+   }
+  },
+  {
+   "text": "Aun así, come diminutos camarones llamados kril, varias toneladas al día.",
+   "shot": "eat",
+   "label": {
+    "pill": "COME KRIL"
+   }
+  },
+  {
+   "text": "Sus llamadas pueden escucharse a cientos de kilómetros.",
+   "shot": "tail",
+   "label": {
+    "pill": "SE ESCUCHA A KILÓMETROS"
+   }
+  },
+  {
+   "text": "Estuvo a punto de desaparecer por la caza, pero hoy está protegida.",
+   "shot": "orbit",
+   "label": {
+    "pill": "PROTEGIDA"
+   }
+  },
+  {
+   "text": "¿Te imaginas nadar junto a ella? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE LO IMAGINAS?"
+   }
+  }
+ ],
+ "caption": "El animal más grande que ha existido 🐋 #ballenaazul #oceano #animales #curiosidades"
+}

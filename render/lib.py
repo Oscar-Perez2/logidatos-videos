@@ -161,14 +161,18 @@ def principled(name, color, rough=0.6, sheen=0.0, emission=None, estr=0.0, var=N
 
 def skin_mat(name, color, belly=None, pattern=None, pcolor=(0.05, 0.04, 0.03), pscale=3.0, fur=False, scales=False):
     """Creature skin: base colour, optional lighter belly (by object Z), stripes/spots/plates pattern."""
+    import colorsys
+    h_, s_, v_ = colorsys.rgb_to_hsv(*color)
+    color = colorsys.hsv_to_rgb(h_, min(1.0, s_ * 1.3), v_)
     m = bpy.data.materials.new(name)
     m.use_nodes = True
     nt = m.node_tree
     b = nt.nodes["Principled BSDF"]
     b.inputs["Roughness"].default_value = 0.8 if fur else 0.6
     if fur:
-        b.inputs["Sheen Weight"].default_value = 0.7
-        b.inputs["Sheen Roughness"].default_value = 0.35
+        b.inputs["Sheen Weight"].default_value = 0.35
+        b.inputs["Sheen Roughness"].default_value = 0.4
+        b.inputs["Sheen Tint"].default_value = (*[min(1.0, c * 1.6 + 0.1) for c in color], 1)
     tc = nt.nodes.new("ShaderNodeTexCoord")
     noise = nt.nodes.new("ShaderNodeTexNoise"); noise.inputs["Scale"].default_value = 5
     nt.links.new(tc.outputs["Object"], noise.inputs["Vector"])

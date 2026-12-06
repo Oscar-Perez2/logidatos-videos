@@ -1,0 +1,127 @@
+{
+ "id": "dodo",
+ "title": "Dodo",
+ "env": "jungle",
+ "creature": {
+  "type": "biped",
+  "parts": [
+   {
+    "kind": "beak",
+    "len": 0.7,
+    "r": 0.2,
+    "hook": true,
+    "color": [
+     0.75,
+     0.75,
+     0.4
+    ],
+    "down": 15
+   }
+  ],
+  "color": [
+   0.5,
+   0.52,
+   0.55
+  ],
+  "fur": true,
+  "pcolor": [
+   0.9,
+   0.9,
+   0.85
+  ],
+  "torso": [
+   0.75,
+   0.85,
+   0.75
+  ],
+  "pitch": -15,
+  "leg_len": 0.45,
+  "leg_r": 0.18,
+  "leg_color": [
+   0.85,
+   0.7,
+   0.3
+  ],
+  "neck_len": 0.3,
+  "neck_up": 70,
+  "neck_r": 0.3,
+  "head": [
+   0.32,
+   0.4,
+   0.34
+  ],
+  "tail_len": 0.3,
+  "tail_r": 0.15,
+  "tail_end": "feathers",
+  "wings": 0.5,
+  "real_len": 1.0,
+  "ears": "none",
+  "nose": false,
+  "snout_len": 0.0
+ },
+ "segments": [
+  {
+   "text": "Este es el dodo, un ave que vivía solo en la isla Mauricio.",
+   "shot": "walk",
+   "label": {
+    "pill": "DODO"
+   }
+  },
+  {
+   "text": "Medía casi un metro de alto y no podía volar.",
+   "shot": "side",
+   "label": {
+    "data": [
+     "ALTURA",
+     "~1 METRO"
+    ]
+   }
+  },
+  {
+   "text": "Era pariente de las palomas, aunque pesaba mucho más.",
+   "shot": "head",
+   "label": {
+    "pill": "PARIENTE DE LAS PALOMAS"
+   }
+  },
+  {
+   "text": "Como en su isla no tenía depredadores, no necesitaba huir ni volar.",
+   "shot": "body",
+   "label": {
+    "pill": "SIN DEPREDADORES"
+   }
+  },
+  {
+   "text": "Comía frutos que caían al suelo.",
+   "shot": "eat",
+   "label": {
+    "pill": "COMÍA FRUTOS"
+   }
+  },
+  {
+   "text": "Cuando llegaron los humanos con perros, cerdos y ratas, empezó a desaparecer.",
+   "shot": "orbit",
+   "label": {
+    "pill": "LLEGARON LOS HUMANOS"
+   }
+  },
+  {
+   "text": "En menos de cien años se extinguió. Lo vieron por última vez en el siglo diecisiete.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO EN",
+     "SIGLO XVII"
+    ]
+   }
+  },
+  {
+   "text": "Hoy es un símbolo de las especies que perdimos. Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "NO LO OLVIDEMOS"
+   }
+  }
+ ],
+ "caption": "El dodo desapareció en menos de 100 años 🕊️ #dodo #extincion #animales #curiosidades"
+}

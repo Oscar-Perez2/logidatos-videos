@@ -1,0 +1,124 @@
+{
+ "id": "pez-luna",
+ "title": "Pez luna",
+ "env": "ocean",
+ "creature": {
+  "type": "fish",
+  "color": [
+   0.62,
+   0.65,
+   0.68
+  ],
+  "belly": [
+   0.85,
+   0.86,
+   0.88
+  ],
+  "torso": [
+   0.4,
+   1.1,
+   1.25
+  ],
+  "head": [
+   0.45,
+   0.5,
+   0.6
+  ],
+  "snout_len": 0.05,
+  "snout_r": 0.3,
+  "eye": 0.5,
+  "fins": 1.4,
+  "tail_len": 0.2,
+  "tail_r": 0.5,
+  "real_len": 3,
+  "parts": [
+   {
+    "kind": "blob",
+    "on": "torso",
+    "pos": [
+     0,
+     0.05,
+     -1.4
+    ],
+    "scale": [
+     0.08,
+     0.35,
+     0.6
+    ],
+    "mat": "skin",
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "ears": "none",
+  "nose": false
+ },
+ "segments": [
+  {
+   "text": "Este es el pez luna, uno de los peces óseos más pesados del mundo.",
+   "shot": "walk",
+   "label": {
+    "pill": "PEZ LUNA"
+   }
+  },
+  {
+   "text": "Puede pesar más de dos toneladas.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "PESO",
+     "+2 TONELADAS"
+    ]
+   }
+  },
+  {
+   "text": "Parece que no tiene cola: su cuerpo termina en una especie de timón.",
+   "shot": "side",
+   "label": {
+    "pill": "SIN COLA"
+   }
+  },
+  {
+   "text": "Una hembra puede poner hasta trescientos millones de huevos, más que cualquier otro vertebrado.",
+   "shot": "body",
+   "label": {
+    "data": [
+     "HUEVOS",
+     "300 MILLONES"
+    ]
+   }
+  },
+  {
+   "text": "Le gusta flotar de lado en la superficie para calentarse al sol.",
+   "shot": "head",
+   "label": {
+    "pill": "TOMA SOL"
+   }
+  },
+  {
+   "text": "Come sobre todo medusas.",
+   "shot": "eat",
+   "label": {
+    "pill": "COME MEDUSAS"
+   }
+  },
+  {
+   "text": "Nada moviendo sus dos aletas grandes, una arriba y otra abajo.",
+   "shot": "orbit",
+   "label": {
+    "pill": "NADA CON 2 ALETAS"
+   }
+  },
+  {
+   "text": "¿Habías visto un pez tan raro? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿HABÍAS VISTO UNO?"
+   }
+  }
+ ],
+ "caption": "300 millones de huevos 🐟 El pez luna. #pezluna #molamola #oceano #curiosidades"
+}

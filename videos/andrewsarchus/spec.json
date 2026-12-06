@@ -1,0 +1,99 @@
+{
+ "id": "andrewsarchus",
+ "title": "Andrewsarchus",
+ "env": "desert",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.35,
+   0.28,
+   0.22
+  ],
+  "fur": true,
+  "torso": [
+   0.7,
+   1.3,
+   0.7
+  ],
+  "leg_len": 0.9,
+  "leg_r": 0.2,
+  "neck_len": 0.4,
+  "neck_up": 15,
+  "neck_r": 0.4,
+  "head": [
+   0.45,
+   0.9,
+   0.45
+  ],
+  "snout_len": 0.7,
+  "snout_r": 0.3,
+  "tail_len": 1.0,
+  "tail_r": 0.15,
+  "real_len": 3.5
+ },
+ "segments": [
+  {
+   "text": "Este es el andrewsarchus, un misterioso mamífero de hace unos cuarenta millones de años.",
+   "shot": "walk",
+   "label": {
+    "pill": "ANDREWSARCHUS"
+   }
+  },
+  {
+   "text": "Solo conocemos su cráneo, que mide unos ochenta y tres centímetros.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "CRÁNEO",
+     "83 CM"
+    ]
+   }
+  },
+  {
+   "text": "Por eso muchos lo imaginan como un enorme depredador.",
+   "shot": "roar",
+   "label": {
+    "pill": "¿DEPREDADOR?"
+   }
+  },
+  {
+   "text": "Pero probablemente era omnívoro, como un jabalí gigante.",
+   "shot": "side",
+   "label": {
+    "pill": "¿OMNÍVORO?"
+   }
+  },
+  {
+   "text": "Su cráneo se encontró en Mongolia en mil novecientos veintitrés.",
+   "shot": "body",
+   "label": {
+    "data": [
+     "HALLADO EN",
+     "1923"
+    ]
+   }
+  },
+  {
+   "text": "Estudios recientes lo relacionan con los antiguos parientes de hipopótamos y ballenas.",
+   "shot": "orbit",
+   "label": {
+    "pill": "PARIENTE LEJANO"
+   }
+  },
+  {
+   "text": "Su cuerpo sigue siendo un misterio para la ciencia.",
+   "shot": "sunset",
+   "label": {
+    "pill": "UN MISTERIO"
+   }
+  },
+  {
+   "text": "¿Cómo te lo imaginas tú? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿CÓMO TE LO IMAGINAS?"
+   }
+  }
+ ],
+ "caption": "Solo conocemos su cráneo 💀 #andrewsarchus #prehistoria #misterio #curiosidades"
+}

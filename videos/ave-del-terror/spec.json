@@ -1,0 +1,127 @@
+{
+ "id": "ave-del-terror",
+ "title": "Ave del terror",
+ "env": "savanna",
+ "creature": {
+  "type": "biped",
+  "parts": [
+   {
+    "kind": "beak",
+    "len": 0.75,
+    "r": 0.28,
+    "hook": true,
+    "color": [
+     0.8,
+     0.65,
+     0.3
+    ],
+    "down": 25
+   }
+  ],
+  "color": [
+   0.4,
+   0.36,
+   0.3
+  ],
+  "fur": true,
+  "pcolor": [
+   0.25,
+   0.22,
+   0.18
+  ],
+  "torso": [
+   0.6,
+   0.9,
+   0.7
+  ],
+  "pitch": -10,
+  "leg_len": 1.3,
+  "leg_r": 0.2,
+  "leg_color": [
+   0.7,
+   0.6,
+   0.35
+  ],
+  "neck_len": 0.8,
+  "neck_up": 60,
+  "neck_r": 0.25,
+  "head": [
+   0.32,
+   0.45,
+   0.38
+  ],
+  "tail_len": 0.5,
+  "tail_r": 0.15,
+  "tail_end": "feathers",
+  "wings": 0.45,
+  "real_len": 2.5,
+  "ears": "none",
+  "nose": false,
+  "snout_len": 0.0
+ },
+ "segments": [
+  {
+   "text": "Conoce al ave del terror, un depredador gigante que no podía volar.",
+   "shot": "walk",
+   "label": {
+    "pill": "AVE DEL TERROR"
+   }
+  },
+  {
+   "text": "Algunas especies medían hasta tres metros de alto.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "ALTURA",
+     "~3 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Su enorme pico curvo funcionaba como un hacha.",
+   "shot": "head",
+   "label": {
+    "pill": "PICO COMO HACHA"
+   }
+  },
+  {
+   "text": "Se cree que golpeaba a sus presas con el pico, como un martillo.",
+   "shot": "roar",
+   "label": {
+    "pill": "GOLPES DE PICO"
+   }
+  },
+  {
+   "text": "Tenía patas largas y era un corredor muy rápido.",
+   "shot": "side",
+   "label": {
+    "pill": "CORREDOR VELOZ"
+   }
+  },
+  {
+   "text": "Vivió en Sudamérica, y algunas especies llegaron a Norteamérica.",
+   "shot": "orbit",
+   "label": {
+    "pill": "DE SUDAMÉRICA"
+   }
+  },
+  {
+   "text": "Los últimos desaparecieron hace casi dos millones de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTA HACE",
+     "~2 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Saldrías corriendo si vieras una? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿SALDRÍAS CORRIENDO?"
+   }
+  }
+ ],
+ "caption": "Un ave depredadora de 3 metros 😱 #avedelterror #prehistoria #animales #curiosidades"
+}

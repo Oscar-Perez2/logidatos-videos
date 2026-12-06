@@ -1,0 +1,146 @@
+{
+ "id": "entelodonte",
+ "title": "Entelodonte",
+ "env": "grass",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.35,
+   0.28,
+   0.24
+  ],
+  "fur": true,
+  "torso": [
+   0.65,
+   1.2,
+   0.7
+  ],
+  "leg_len": 1.1,
+  "leg_r": 0.18,
+  "neck_len": 0.4,
+  "neck_up": 15,
+  "neck_r": 0.4,
+  "head": [
+   0.42,
+   0.7,
+   0.45
+  ],
+  "snout_len": 0.6,
+  "snout_r": 0.3,
+  "ears": "pointy",
+  "tail_len": 0.6,
+  "tail_r": 0.1,
+  "tail_end": "tuft",
+  "real_len": 3,
+  "parts": [
+   {
+    "kind": "blob",
+    "on": "head",
+    "pos": [
+     0.42,
+     -0.4,
+     -0.28
+    ],
+    "scale": [
+     0.15,
+     0.2,
+     0.18
+    ],
+    "mat": "skin",
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "kind": "blob",
+    "on": "head",
+    "pos": [
+     -0.42,
+     -0.4,
+     -0.28
+    ],
+    "scale": [
+     0.15,
+     0.2,
+     0.18
+    ],
+    "mat": "skin",
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el entelodonte, conocido como el cerdo del infierno.",
+   "shot": "walk",
+   "label": {
+    "pill": "ENTELODONTE"
+   }
+  },
+  {
+   "text": "Algunas especies medían casi dos metros hasta los hombros.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "ALTURA",
+     "~1,8 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Su cráneo podía medir casi un metro de largo.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "CRÁNEO",
+     "~1 METRO"
+    ]
+   }
+  },
+  {
+   "text": "A pesar del apodo, no era un cerdo: probablemente era más cercano a los hipopótamos y las ballenas.",
+   "shot": "side",
+   "label": {
+    "pill": "NO ERA UN CERDO"
+   }
+  },
+  {
+   "text": "Era omnívoro y comía casi de todo, incluso carroña.",
+   "shot": "eat",
+   "label": {
+    "pill": "OMNÍVORO"
+   }
+  },
+  {
+   "text": "Tenía protuberancias de hueso en las mejillas, quizás para pelear entre ellos.",
+   "shot": "roar",
+   "label": {
+    "pill": "MEJILLAS DE HUESO"
+   }
+  },
+  {
+   "text": "Vivió en Norteamérica, Europa y Asia hace millones de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "VIVIÓ HACE",
+     "16-37 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Tendrías uno de mascota? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿DE MASCOTA?"
+   }
+  }
+ ],
+ "caption": "El 'cerdo del infierno' que no era cerdo 🐗 #entelodonte #prehistoria #animales #curiosidades"
+}

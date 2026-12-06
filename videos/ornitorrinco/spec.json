@@ -1,0 +1,114 @@
+{
+ "id": "ornitorrinco",
+ "title": "Ornitorrinco",
+ "env": "river",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.35,
+   0.24,
+   0.15
+  ],
+  "belly": [
+   0.55,
+   0.42,
+   0.3
+  ],
+  "fur": true,
+  "pcolor": [
+   0.2,
+   0.14,
+   0.09
+  ],
+  "torso": [
+   0.55,
+   1.0,
+   0.4
+  ],
+  "leg_len": 0.25,
+  "leg_r": 0.15,
+  "leg_color": [
+   0.2,
+   0.15,
+   0.12
+  ],
+  "neck_len": 0.05,
+  "head": [
+   0.35,
+   0.38,
+   0.3
+  ],
+  "snout_len": 0.0,
+  "nose": false,
+  "ears": "none",
+  "tail_len": 0.7,
+  "tail_r": 0.25,
+  "tail_end": "paddle",
+  "real_len": 0.5,
+  "parts": [
+   {
+    "kind": "bill",
+    "len": 0.55
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el ornitorrinco, uno de los animales más extraños del planeta.",
+   "shot": "walk",
+   "label": {
+    "pill": "ORNITORRINCO"
+   }
+  },
+  {
+   "text": "Tiene pico de pato, pero es un mamífero.",
+   "shot": "head",
+   "label": {
+    "pill": "MAMÍFERO CON PICO"
+   }
+  },
+  {
+   "text": "Y a pesar de ser mamífero, pone huevos.",
+   "shot": "body",
+   "label": {
+    "pill": "PONE HUEVOS"
+   }
+  },
+  {
+   "text": "Los machos tienen un espolón venenoso en las patas traseras.",
+   "shot": "side",
+   "label": {
+    "pill": "ESPOLÓN VENENOSO"
+   }
+  },
+  {
+   "text": "Caza bajo el agua con los ojos cerrados, detectando la electricidad de sus presas con el pico.",
+   "shot": "eat",
+   "label": {
+    "pill": "DETECTA ELECTRICIDAD"
+   }
+  },
+  {
+   "text": "Guarda grasa en su cola plana.",
+   "shot": "tail",
+   "label": {
+    "pill": "GRASA EN LA COLA"
+   }
+  },
+  {
+   "text": "Bajo luz ultravioleta, su pelaje brilla con un tono verde azulado.",
+   "shot": "orbit",
+   "label": {
+    "pill": "BRILLA BAJO LUZ UV"
+   }
+  },
+  {
+   "text": "Vive en el este de Australia. ¿Cuál dato te sorprendió más? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿CUÁL TE SORPRENDIÓ?"
+   }
+  }
+ ],
+ "caption": "Pico de pato, pone huevos y es venenoso 🦆 #ornitorrinco #australia #animales #curiosidades"
+}

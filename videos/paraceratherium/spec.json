@@ -1,0 +1,102 @@
+{
+ "id": "paraceratherium",
+ "title": "Paraceratherium",
+ "env": "savanna",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.5,
+   0.47,
+   0.45
+  ],
+  "torso": [
+   0.75,
+   1.5,
+   0.85
+  ],
+  "leg_len": 1.9,
+  "leg_r": 0.25,
+  "neck_len": 1.1,
+  "neck_up": 40,
+  "neck_r": 0.4,
+  "head": [
+   0.38,
+   0.6,
+   0.38
+  ],
+  "snout_len": 0.45,
+  "snout_r": 0.28,
+  "tail_len": 0.6,
+  "tail_r": 0.1,
+  "tail_end": "tuft",
+  "real_len": 7.5
+ },
+ "segments": [
+  {
+   "text": "Este es el paraceratherium, el mamífero terrestre más grande de todos los tiempos.",
+   "shot": "walk",
+   "label": {
+    "pill": "PARACERATHERIUM"
+   }
+  },
+  {
+   "text": "Medía casi cinco metros hasta los hombros y pesaba unas quince toneladas.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "PESO",
+     "~15 TONELADAS"
+    ]
+   }
+  },
+  {
+   "text": "Era pariente del rinoceronte, pero no tenía cuernos.",
+   "shot": "side",
+   "label": {
+    "pill": "RINOCERONTE SIN CUERNOS"
+   }
+  },
+  {
+   "text": "Su cabeza medía más de un metro de largo.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "CABEZA",
+     "+1 METRO"
+    ]
+   }
+  },
+  {
+   "text": "Con su cuello largo comía hojas de las copas de los árboles, como una jirafa.",
+   "shot": "eat",
+   "label": {
+    "pill": "COMÍA DE LOS ÁRBOLES"
+   }
+  },
+  {
+   "text": "Vivió en Asia hace entre treinta y cuatro y veintitrés millones de años.",
+   "shot": "orbit",
+   "label": {
+    "data": [
+     "VIVIÓ HACE",
+     "23-34 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "Se cree que desapareció cuando el clima cambió y los bosques se redujeron.",
+   "shot": "sunset",
+   "label": {
+    "pill": "CAMBIO DEL CLIMA"
+   }
+  },
+  {
+   "text": "¿Te imaginas uno caminando por tu ciudad? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE LO IMAGINAS?"
+   }
+  }
+ ],
+ "caption": "El mamífero terrestre más grande de la historia 🦏 #paraceratherium #prehistoria #animales #curiosidades"
+}

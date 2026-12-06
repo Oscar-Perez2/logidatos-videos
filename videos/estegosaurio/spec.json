@@ -1,0 +1,124 @@
+{
+ "id": "estegosaurio",
+ "title": "Estegosaurio",
+ "env": "grass",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.42,
+   0.5,
+   0.3
+  ],
+  "belly": [
+   0.7,
+   0.68,
+   0.5
+  ],
+  "pcolor": [
+   0.75,
+   0.35,
+   0.2
+  ],
+  "torso": [
+   0.85,
+   1.5,
+   0.9
+  ],
+  "leg_len": 0.9,
+  "leg_r": 0.25,
+  "neck_len": 0.5,
+  "neck_up": 0,
+  "neck_r": 0.3,
+  "head": [
+   0.25,
+   0.4,
+   0.25
+  ],
+  "snout_len": 0.25,
+  "snout_r": 0.15,
+  "ears": "none",
+  "tail_len": 2.2,
+  "tail_r": 0.35,
+  "tail_end": "spikes",
+  "real_len": 9,
+  "parts": [
+   {
+    "kind": "plates",
+    "n": 9,
+    "size": 0.8
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el estegosaurio, uno de los dinosaurios más famosos.",
+   "shot": "walk",
+   "label": {
+    "pill": "ESTEGOSAURIO"
+   }
+  },
+  {
+   "text": "Medía unos nueve metros de largo.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "~9 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Tenía grandes placas en la espalda, quizás para regular su temperatura o para lucirse.",
+   "shot": "body",
+   "label": {
+    "pill": "PLACAS EN LA ESPALDA"
+   }
+  },
+  {
+   "text": "Su cola terminaba en cuatro púas para defenderse.",
+   "shot": "tail",
+   "label": {
+    "pill": "4 PÚAS EN LA COLA"
+   }
+  },
+  {
+   "text": "Su cerebro era muy pequeño para su tamaño.",
+   "shot": "head",
+   "label": {
+    "pill": "CEREBRO PEQUEÑO"
+   }
+  },
+  {
+   "text": "Comía plantas bajas, como helechos.",
+   "shot": "eat",
+   "label": {
+    "pill": "HERBÍVORO"
+   }
+  },
+  {
+   "text": "Vivió hace unos ciento cincuenta millones de años.",
+   "shot": "orbit",
+   "label": {
+    "data": [
+     "VIVIÓ HACE",
+     "~150 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "Curiosamente, vivió más lejos en el tiempo del tiranosaurio que nosotros.",
+   "shot": "sunset",
+   "label": {
+    "pill": "MÁS LEJOS QUE NOSOTROS"
+   }
+  },
+  {
+   "text": "¿Sabías este dato? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO SABÍAS?"
+   }
+  }
+ ],
+ "caption": "El estegosaurio y sus placas 🦕 #dinosaurios #estegosaurio #curiosidades #jurasico"
+}

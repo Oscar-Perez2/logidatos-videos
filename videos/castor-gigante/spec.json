@@ -1,0 +1,134 @@
+{
+ "id": "castor-gigante",
+ "title": "Castor gigante",
+ "env": "river",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.38,
+   0.24,
+   0.13
+  ],
+  "fur": true,
+  "accent": [
+   0.85,
+   0.45,
+   0.15
+  ],
+  "pcolor": [
+   0.15,
+   0.1,
+   0.08
+  ],
+  "torso": [
+   0.75,
+   1.2,
+   0.65
+  ],
+  "leg_len": 0.35,
+  "leg_r": 0.22,
+  "neck_len": 0.15,
+  "neck_r": 0.45,
+  "head": [
+   0.42,
+   0.48,
+   0.4
+  ],
+  "snout_len": 0.3,
+  "snout_r": 0.3,
+  "tail_len": 1.1,
+  "tail_r": 0.22,
+  "tail_end": "paddle",
+  "real_len": 2.2,
+  "parts": [
+   {
+    "kind": "blob",
+    "on": "head",
+    "pos": [
+     0,
+     -0.98,
+     -0.32
+    ],
+    "scale": [
+     0.13,
+     0.05,
+     0.18
+    ],
+    "mat": "accent",
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el castor gigante, que vivió en Norteamérica durante la Edad de Hielo.",
+   "shot": "walk",
+   "label": {
+    "pill": "CASTOR GIGANTE"
+   }
+  },
+  {
+   "text": "Medía más de dos metros de largo y pesaba unos cien kilos, como un oso negro.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "PESO",
+     "~100 KG"
+    ]
+   }
+  },
+  {
+   "text": "Sus dientes delanteros podían medir hasta quince centímetros.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "DIENTES",
+     "~15 CM"
+    ]
+   }
+  },
+  {
+   "text": "Tenía una cola plana, aunque más angosta que la de los castores actuales.",
+   "shot": "tail",
+   "label": {
+    "pill": "COLA PLANA"
+   }
+  },
+  {
+   "text": "Vivía en lagos y pantanos.",
+   "shot": "side",
+   "label": {
+    "pill": "LAGOS Y PANTANOS"
+   }
+  },
+  {
+   "text": "Comía sobre todo plantas acuáticas, y quizá no construía diques.",
+   "shot": "eat",
+   "label": {
+    "pill": "PLANTAS ACUÁTICAS"
+   }
+  },
+  {
+   "text": "Desapareció hace unos diez mil años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "~10.000 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Te gustaría ver un castor del tamaño de un oso? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO VERÍAS?"
+   }
+  }
+ ],
+ "caption": "Un castor del tamaño de un oso 🦫 #castorgigante #edaddehielo #animales #curiosidades"
+}

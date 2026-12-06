@@ -1,0 +1,139 @@
+{
+ "id": "narval",
+ "title": "Narval",
+ "env": "ocean",
+ "creature": {
+  "type": "fish",
+  "color": [
+   0.45,
+   0.47,
+   0.5
+  ],
+  "belly": [
+   0.9,
+   0.9,
+   0.9
+  ],
+  "pattern": "spots",
+  "pcolor": [
+   0.25,
+   0.27,
+   0.3
+  ],
+  "pscale": 6,
+  "accent": [
+   0.9,
+   0.88,
+   0.8
+  ],
+  "torso": [
+   0.7,
+   1.8,
+   0.7
+  ],
+  "head": [
+   0.5,
+   0.55,
+   0.5
+  ],
+  "snout_len": 0.15,
+  "snout_r": 0.35,
+  "eye": 0.5,
+  "tail_len": 1.4,
+  "tail_r": 0.35,
+  "tail_fin": "fluke",
+  "fins": 0.6,
+  "real_len": 5,
+  "parts": [
+   {
+    "kind": "curve",
+    "pair": false,
+    "pts": [
+     [
+      0,
+      -0.9,
+      0.0
+     ],
+     [
+      0,
+      -1.9,
+      0.05
+     ],
+     [
+      0,
+      -3.0,
+      0.1
+     ]
+    ],
+    "r": 0.06
+   }
+  ],
+  "ears": "none",
+  "nose": false
+ },
+ "segments": [
+  {
+   "text": "Este es el narval, el unicornio del mar.",
+   "shot": "walk",
+   "label": {
+    "pill": "NARVAL"
+   }
+  },
+  {
+   "text": "Su colmillo en realidad es un diente que puede medir hasta tres metros.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "COLMILLO",
+     "HASTA 3 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Normalmente solo los machos lo tienen, y crece en forma de espiral.",
+   "shot": "body",
+   "label": {
+    "pill": "DIENTE EN ESPIRAL"
+   }
+  },
+  {
+   "text": "Vive en las aguas heladas del Ártico.",
+   "shot": "side",
+   "label": {
+    "pill": "ÁRTICO"
+   }
+  },
+  {
+   "text": "Come peces, calamares y camarones.",
+   "shot": "eat",
+   "label": {
+    "pill": "PECES Y CALAMARES"
+   }
+  },
+  {
+   "text": "Puede bucear a más de mil quinientos metros de profundidad.",
+   "shot": "tail",
+   "label": {
+    "data": [
+     "BUCEA A",
+     "+1.500 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Su colmillo tiene millones de terminaciones nerviosas, así que podría sentir el agua.",
+   "shot": "orbit",
+   "label": {
+    "pill": "COLMILLO SENSIBLE"
+   }
+  },
+  {
+   "text": "¿Sabías que los unicornios existen? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO SABÍAS?"
+   }
+  }
+ ],
+ "caption": "El unicornio del mar existe 🦄🐋 #narval #artico #animales #curiosidades"
+}

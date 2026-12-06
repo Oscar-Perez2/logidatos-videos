@@ -1,0 +1,123 @@
+{
+ "id": "espinosaurio",
+ "title": "Espinosaurio",
+ "env": "river",
+ "creature": {
+  "type": "biped",
+  "color": [
+   0.35,
+   0.38,
+   0.3
+  ],
+  "belly": [
+   0.7,
+   0.66,
+   0.55
+  ],
+  "pcolor": [
+   0.7,
+   0.35,
+   0.2
+  ],
+  "torso": [
+   0.6,
+   1.4,
+   0.7
+  ],
+  "pitch": 5,
+  "leg_len": 0.9,
+  "leg_r": 0.28,
+  "neck_len": 0.7,
+  "neck_up": 30,
+  "neck_r": 0.3,
+  "head": [
+   0.3,
+   0.5,
+   0.3
+  ],
+  "snout_len": 1.0,
+  "snout_r": 0.17,
+  "snout_drop": 0.05,
+  "ears": "none",
+  "arms": 0.6,
+  "tail_len": 2.6,
+  "tail_r": 0.35,
+  "tail_end": "paddle",
+  "real_len": 14,
+  "parts": [
+   {
+    "kind": "sail",
+    "height": 1.4,
+    "len": 0.7
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el espinosaurio, un dinosaurio todavía más largo que el tiranosaurio.",
+   "shot": "walk",
+   "label": {
+    "pill": "ESPINOSAURIO"
+   }
+  },
+  {
+   "text": "Medía unos catorce metros de largo.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "~14 METROS"
+    ]
+   }
+  },
+  {
+   "text": "En su espalda tenía una gran vela formada por espinas de más de un metro y medio.",
+   "shot": "body",
+   "label": {
+    "data": [
+     "VELA",
+     "+1,5 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Su hocico era largo y estrecho, como el de un cocodrilo.",
+   "shot": "head",
+   "label": {
+    "pill": "HOCICO DE COCODRILO"
+   }
+  },
+  {
+   "text": "Pasaba mucho tiempo en el agua y comía sobre todo peces.",
+   "shot": "orbit",
+   "label": {
+    "pill": "COMÍA PECES"
+   }
+  },
+  {
+   "text": "Su cola era alta y plana, quizás para nadar.",
+   "shot": "tail",
+   "label": {
+    "pill": "COLA PARA NADAR"
+   }
+  },
+  {
+   "text": "Vivió en el norte de África hace unos noventa y cinco millones de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "VIVIÓ HACE",
+     "~95 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Sabías que era un dinosaurio nadador? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO SABÍAS?"
+   }
+  }
+ ],
+ "caption": "Más largo que el T. rex y nadador 🐊 #espinosaurio #dinosaurios #curiosidades"
+}

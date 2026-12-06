@@ -1,0 +1,174 @@
+{
+ "id": "casuario",
+ "title": "Casuario",
+ "env": "jungle",
+ "creature": {
+  "type": "biped",
+  "parts": [
+   {
+    "kind": "beak",
+    "len": 0.4,
+    "r": 0.1,
+    "color": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "down": 15
+   },
+   {
+    "kind": "blob",
+    "on": "head",
+    "pos": [
+     0,
+     0.0,
+     0.32
+    ],
+    "scale": [
+     0.12,
+     0.3,
+     0.3
+    ],
+    "mat": "accent",
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "kind": "blob",
+    "on": "neck",
+    "pos": [
+     0,
+     -0.5,
+     0.85
+    ],
+    "scale": [
+     0.22,
+     0.22,
+     0.4
+    ],
+    "mat": "pattern",
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "color": [
+   0.05,
+   0.05,
+   0.06
+  ],
+  "fur": true,
+  "accent": [
+   0.6,
+   0.45,
+   0.25
+  ],
+  "pcolor": [
+   0.15,
+   0.35,
+   0.85
+  ],
+  "torso": [
+   0.6,
+   0.85,
+   0.75
+  ],
+  "pitch": -15,
+  "leg_len": 1.2,
+  "leg_r": 0.2,
+  "leg_color": [
+   0.45,
+   0.42,
+   0.38
+  ],
+  "neck_len": 1.0,
+  "neck_up": 70,
+  "neck_r": 0.18,
+  "head": [
+   0.22,
+   0.3,
+   0.22
+  ],
+  "wings": 0.3,
+  "tail_len": 0.3,
+  "tail_r": 0.15,
+  "tail_end": "feathers",
+  "real_len": 1.7,
+  "ears": "none",
+  "nose": false,
+  "snout_len": 0.0
+ },
+ "segments": [
+  {
+   "text": "Este es el casuario, considerado una de las aves más peligrosas del mundo.",
+   "shot": "walk",
+   "label": {
+    "pill": "CASUARIO"
+   }
+  },
+  {
+   "text": "Puede medir casi dos metros de alto.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "ALTURA",
+     "~1,8 METROS"
+    ]
+   }
+  },
+  {
+   "text": "En cada pata tiene una garra como daga de unos doce centímetros.",
+   "shot": "side",
+   "label": {
+    "data": [
+     "GARRA",
+     "~12 CM"
+    ]
+   }
+  },
+  {
+   "text": "Sobre la cabeza tiene una cresta dura llamada casco.",
+   "shot": "head",
+   "label": {
+    "pill": "CASCO EN LA CABEZA"
+   }
+  },
+  {
+   "text": "Puede correr a unos cincuenta kilómetros por hora.",
+   "shot": "body",
+   "label": {
+    "data": [
+     "VELOCIDAD",
+     "~50 KM/H"
+    ]
+   }
+  },
+  {
+   "text": "Come sobre todo frutos, y así ayuda a sembrar la selva.",
+   "shot": "eat",
+   "label": {
+    "pill": "COME FRUTOS"
+   }
+  },
+  {
+   "text": "Los machos son los que incuban los huevos y cuidan a las crías.",
+   "shot": "orbit",
+   "label": {
+    "pill": "PAPÁS CUIDADORES"
+   }
+  },
+  {
+   "text": "Vive en Australia y Nueva Guinea. ¿Te acercarías a uno? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE ACERCARÍAS?"
+   }
+  }
+ ],
+ "caption": "Una de las aves más peligrosas del mundo ⚠️ #casuario #aves #animales #curiosidades"
+}

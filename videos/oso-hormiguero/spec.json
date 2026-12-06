@@ -1,0 +1,112 @@
+{
+ "id": "oso-hormiguero",
+ "title": "Oso hormiguero gigante",
+ "env": "savanna",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.45,
+   0.42,
+   0.38
+  ],
+  "fur": true,
+  "pcolor": [
+   0.3,
+   0.28,
+   0.25
+  ],
+  "leg_color": [
+   0.6,
+   0.58,
+   0.55
+  ],
+  "torso": [
+   0.5,
+   1.1,
+   0.6
+  ],
+  "leg_len": 0.6,
+  "leg_r": 0.17,
+  "neck_len": 0.5,
+  "neck_up": -5,
+  "neck_r": 0.3,
+  "head": [
+   0.2,
+   0.35,
+   0.22
+  ],
+  "snout_len": 1.2,
+  "snout_r": 0.1,
+  "snout_drop": 0.1,
+  "ears": "small",
+  "tail_len": 1.3,
+  "tail_r": 0.4,
+  "tail_end": "tuft",
+  "real_len": 2
+ },
+ "segments": [
+  {
+   "text": "Este es el oso hormiguero gigante, que en realidad no es un oso.",
+   "shot": "walk",
+   "label": {
+    "pill": "OSO HORMIGUERO"
+   }
+  },
+  {
+   "text": "Su lengua mide unos sesenta centímetros y puede sacarla unas ciento cincuenta veces por minuto.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "LENGUA",
+     "~60 CM"
+    ]
+   }
+  },
+  {
+   "text": "Come hasta treinta mil hormigas y termitas al día.",
+   "shot": "eat",
+   "label": {
+    "data": [
+     "AL DÍA",
+     "30.000 HORMIGAS"
+    ]
+   }
+  },
+  {
+   "text": "No tiene dientes.",
+   "shot": "side",
+   "label": {
+    "pill": "SIN DIENTES"
+   }
+  },
+  {
+   "text": "Camina apoyando los nudillos para proteger sus enormes garras.",
+   "shot": "body",
+   "label": {
+    "pill": "CAMINA SOBRE NUDILLOS"
+   }
+  },
+  {
+   "text": "Su cola peluda le sirve de cobija cuando duerme.",
+   "shot": "tail",
+   "label": {
+    "pill": "COLA COBIJA"
+   }
+  },
+  {
+   "text": "Vive en Centro y Sudamérica.",
+   "shot": "orbit",
+   "label": {
+    "pill": "CENTRO Y SUDAMÉRICA"
+   }
+  },
+  {
+   "text": "¿Te imaginas comer treinta mil hormigas? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE LO IMAGINAS?"
+   }
+  }
+ ],
+ "caption": "30.000 hormigas al día 🐜 El oso hormiguero gigante. #animales #curiosidades #naturaleza"
+}

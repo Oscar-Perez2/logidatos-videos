@@ -1,0 +1,102 @@
+{
+ "id": "pangolin",
+ "title": "Pangolín",
+ "env": "savanna",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.55,
+   0.4,
+   0.25
+  ],
+  "pattern": "plates",
+  "pcolor": [
+   0.25,
+   0.16,
+   0.08
+  ],
+  "pscale": 8,
+  "torso": [
+   0.5,
+   1.0,
+   0.5
+  ],
+  "leg_len": 0.35,
+  "leg_r": 0.15,
+  "neck_len": 0.1,
+  "head": [
+   0.25,
+   0.35,
+   0.25
+  ],
+  "snout_len": 0.4,
+  "snout_r": 0.15,
+  "ears": "none",
+  "tail_len": 1.2,
+  "tail_r": 0.3,
+  "tail_up": -10,
+  "real_len": 0.9
+ },
+ "segments": [
+  {
+   "text": "Este es el pangolín, el único mamífero cubierto de escamas.",
+   "shot": "walk",
+   "label": {
+    "pill": "PANGOLÍN"
+   }
+  },
+  {
+   "text": "Sus escamas están hechas de queratina, lo mismo que nuestras uñas.",
+   "shot": "body",
+   "label": {
+    "pill": "ESCAMAS DE QUERATINA"
+   }
+  },
+  {
+   "text": "Cuando se siente en peligro, se enrolla como una bola.",
+   "shot": "orbit",
+   "label": {
+    "pill": "SE HACE BOLA"
+   }
+  },
+  {
+   "text": "No tiene dientes, y su lengua pegajosa puede medir unos cuarenta centímetros.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "LENGUA",
+     "~40 CM"
+    ]
+   }
+  },
+  {
+   "text": "Come hormigas y termitas, millones cada año.",
+   "shot": "eat",
+   "label": {
+    "pill": "HORMIGAS Y TERMITAS"
+   }
+  },
+  {
+   "text": "Vive en África y Asia.",
+   "shot": "side",
+   "label": {
+    "pill": "ÁFRICA Y ASIA"
+   }
+  },
+  {
+   "text": "Es uno de los mamíferos más traficados del mundo, y varias especies están en peligro.",
+   "shot": "sunset",
+   "label": {
+    "pill": "EN PELIGRO"
+   }
+  },
+  {
+   "text": "¿Lo conocías? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO CONOCÍAS?"
+   }
+  }
+ ],
+ "caption": "El único mamífero con escamas 🛡️ #pangolin #animales #curiosidades #naturaleza"
+}

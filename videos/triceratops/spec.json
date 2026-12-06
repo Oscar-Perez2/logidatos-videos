@@ -1,0 +1,147 @@
+{
+ "id": "triceratops",
+ "title": "Triceratops",
+ "env": "grass",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.45,
+   0.42,
+   0.3
+  ],
+  "belly": [
+   0.7,
+   0.66,
+   0.5
+  ],
+  "accent": [
+   0.85,
+   0.8,
+   0.65
+  ],
+  "torso": [
+   0.95,
+   1.4,
+   0.9
+  ],
+  "leg_len": 0.85,
+  "leg_r": 0.3,
+  "neck_len": 0.3,
+  "neck_up": 10,
+  "neck_r": 0.45,
+  "head": [
+   0.55,
+   0.6,
+   0.5
+  ],
+  "snout_len": 0.45,
+  "snout_r": 0.3,
+  "nose": false,
+  "ears": "none",
+  "tail_len": 1.5,
+  "tail_r": 0.3,
+  "real_len": 9,
+  "parts": [
+   {
+    "kind": "frill",
+    "size": 1.2,
+    "rim": true
+   },
+   {
+    "kind": "horn",
+    "pos": [
+     0.25,
+     -0.55,
+     0.45
+    ],
+    "size": 1.0,
+    "tilt": 45,
+    "pair": true,
+    "splay": 8
+   },
+   {
+    "kind": "horn",
+    "pos": [
+     0,
+     -1.25,
+     0.05
+    ],
+    "size": 0.35,
+    "tilt": 20,
+    "pair": false,
+    "splay": 0
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el triceratops, el dinosaurio de los tres cuernos.",
+   "shot": "walk",
+   "label": {
+    "pill": "TRICERATOPS"
+   }
+  },
+  {
+   "text": "Medía unos nueve metros de largo y pesaba más que un elefante.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "~9 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Su cráneo es uno de los más grandes de cualquier animal terrestre, de más de dos metros.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "CRÁNEO",
+     "+2 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Sus cuernos sobre los ojos podían medir un metro.",
+   "shot": "orbit",
+   "label": {
+    "data": [
+     "CUERNOS",
+     "~1 METRO"
+    ]
+   }
+  },
+  {
+   "text": "Tenía un pico como de loro y cientos de dientes para triturar plantas.",
+   "shot": "eat",
+   "label": {
+    "pill": "PICO DE LORO"
+   }
+  },
+  {
+   "text": "Convivió con el tiranosaurio, y se han encontrado huesos suyos con marcas de mordidas.",
+   "shot": "roar",
+   "label": {
+    "pill": "VS T. REX"
+   }
+  },
+  {
+   "text": "Fue de los últimos dinosaurios, hace sesenta y seis millones de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "HACE",
+     "66 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Quién crees que ganaba, el triceratops o el T. rex? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿QUIÉN GANABA?"
+   }
+  }
+ ],
+ "caption": "Triceratops: tres cuernos y un cráneo gigante 🦖 #dinosaurios #triceratops #curiosidades"
+}

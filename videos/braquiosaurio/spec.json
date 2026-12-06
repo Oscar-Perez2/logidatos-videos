@@ -1,0 +1,127 @@
+{
+ "id": "braquiosaurio",
+ "title": "Braquiosaurio",
+ "env": "jungle",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.5,
+   0.48,
+   0.38
+  ],
+  "belly": [
+   0.72,
+   0.7,
+   0.58
+  ],
+  "torso": [
+   0.9,
+   1.5,
+   0.9
+  ],
+  "leg_len": 1.6,
+  "leg_r": 0.28,
+  "neck_len": 2.8,
+  "neck_up": 62,
+  "neck_r": 0.32,
+  "head": [
+   0.25,
+   0.42,
+   0.25
+  ],
+  "snout_len": 0.25,
+  "snout_r": 0.17,
+  "ears": "none",
+  "tail_len": 2.2,
+  "tail_r": 0.3,
+  "tail_up": -5,
+  "real_len": 22,
+  "parts": [
+   {
+    "kind": "blob",
+    "on": "head",
+    "pos": [
+     0,
+     -0.15,
+     0.22
+    ],
+    "scale": [
+     0.2,
+     0.25,
+     0.18
+    ],
+    "mat": "skin",
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el braquiosaurio, uno de los dinosaurios más altos.",
+   "shot": "walk",
+   "label": {
+    "pill": "BRAQUIOSAURIO"
+   }
+  },
+  {
+   "text": "Podía levantar la cabeza a unos trece metros, como un edificio de cuatro pisos.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "ALTURA",
+     "~13 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Sus patas delanteras eran más largas que las traseras, como una jirafa.",
+   "shot": "body",
+   "label": {
+    "pill": "PATAS DELANTERAS LARGAS"
+   }
+  },
+  {
+   "text": "Comía hojas de las copas de los árboles, cientos de kilos al día.",
+   "shot": "eat",
+   "label": {
+    "pill": "CIENTOS DE KILOS AL DÍA"
+   }
+  },
+  {
+   "text": "Pesaba decenas de toneladas.",
+   "shot": "side",
+   "label": {
+    "pill": "DECENAS DE TONELADAS"
+   }
+  },
+  {
+   "text": "Sus fosas nasales estaban en lo alto de la cabeza.",
+   "shot": "head",
+   "label": {
+    "pill": "NARIZ ARRIBA"
+   }
+  },
+  {
+   "text": "Vivió hace unos ciento cincuenta millones de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "VIVIÓ HACE",
+     "~150 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Te imaginas verlo comiendo desde tu ventana? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE LO IMAGINAS?"
+   }
+  }
+ ],
+ "caption": "Un dinosaurio tan alto como un edificio 🏢🦕 #braquiosaurio #dinosaurios #curiosidades"
+}

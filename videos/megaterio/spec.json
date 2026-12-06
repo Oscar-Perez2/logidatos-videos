@@ -1,0 +1,99 @@
+{
+ "id": "megaterio",
+ "title": "Megaterio",
+ "env": "grass",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.45,
+   0.32,
+   0.2
+  ],
+  "fur": true,
+  "torso": [
+   0.95,
+   1.35,
+   1.0
+  ],
+  "leg_len": 0.85,
+  "leg_r": 0.33,
+  "neck_len": 0.35,
+  "neck_up": 35,
+  "neck_r": 0.45,
+  "head": [
+   0.42,
+   0.5,
+   0.42
+  ],
+  "snout_len": 0.35,
+  "snout_r": 0.26,
+  "tail_len": 1.1,
+  "tail_r": 0.32,
+  "real_len": 6
+ },
+ "segments": [
+  {
+   "text": "Este es el megaterio, un perezoso gigante que vivió en Sudamérica.",
+   "shot": "walk",
+   "label": {
+    "pill": "MEGATERIO"
+   }
+  },
+  {
+   "text": "Medía hasta seis metros de largo y pesaba unas cuatro toneladas, como un elefante.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "PESO",
+     "4 TONELADAS"
+    ]
+   }
+  },
+  {
+   "text": "A diferencia de los perezosos actuales, no vivía en los árboles sino en el suelo.",
+   "shot": "side",
+   "label": {
+    "pill": "VIVÍA EN EL SUELO"
+   }
+  },
+  {
+   "text": "Podía pararse en sus patas traseras para alcanzar las hojas más altas.",
+   "shot": "roar",
+   "label": {
+    "pill": "SE PARABA EN 2 PATAS"
+   }
+  },
+  {
+   "text": "Tenía garras tan grandes que caminaba apoyando los costados de sus patas.",
+   "shot": "body",
+   "label": {
+    "pill": "GARRAS GIGANTES"
+   }
+  },
+  {
+   "text": "Era herbívoro y comía hojas y ramas.",
+   "shot": "eat",
+   "label": {
+    "pill": "HERBÍVORO"
+   }
+  },
+  {
+   "text": "Desapareció hace unos doce mil años, cuando ya convivía con los primeros humanos.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "12.000 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Te imaginas un perezoso del tamaño de un elefante? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE LO IMAGINAS?"
+   }
+  }
+ ],
+ "caption": "¿Un perezoso del tamaño de un elefante? 🦥 Así era el megaterio. #animales #prehistoria #curiosidades #megafauna"
+}

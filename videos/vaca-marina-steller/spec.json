@@ -1,0 +1,106 @@
+{
+ "id": "vaca-marina-steller",
+ "title": "Vaca marina de Steller",
+ "env": "ocean",
+ "creature": {
+  "type": "fish",
+  "color": [
+   0.35,
+   0.33,
+   0.32
+  ],
+  "belly": [
+   0.55,
+   0.52,
+   0.5
+  ],
+  "torso": [
+   0.9,
+   2.0,
+   0.85
+  ],
+  "head": [
+   0.45,
+   0.55,
+   0.45
+  ],
+  "snout_len": 0.3,
+  "snout_r": 0.35,
+  "nose": true,
+  "eye": 0.6,
+  "tail_len": 1.5,
+  "tail_r": 0.45,
+  "tail_fin": "fluke",
+  "fins": 0.7,
+  "real_len": 9,
+  "ears": "none"
+ },
+ "segments": [
+  {
+   "text": "Esta es la vaca marina de Steller, una pariente gigante del manatí.",
+   "shot": "walk",
+   "label": {
+    "pill": "VACA MARINA DE STELLER"
+   }
+  },
+  {
+   "text": "Medía hasta nueve metros de largo y pesaba unas diez toneladas.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "~9 METROS"
+    ]
+   }
+  },
+  {
+   "text": "No tenía dientes: masticaba con placas duras en la boca.",
+   "shot": "head",
+   "label": {
+    "pill": "SIN DIENTES"
+   }
+  },
+  {
+   "text": "Comía algas marinas en aguas frías y poco profundas.",
+   "shot": "eat",
+   "label": {
+    "pill": "COMÍA ALGAS"
+   }
+  },
+  {
+   "text": "Su piel era gruesa y rugosa, como la corteza de un árbol.",
+   "shot": "body",
+   "label": {
+    "pill": "PIEL COMO CORTEZA"
+   }
+  },
+  {
+   "text": "La describió el naturalista Georg Steller en mil setecientos cuarenta y uno.",
+   "shot": "orbit",
+   "label": {
+    "data": [
+     "DESCUBIERTA EN",
+     "1741"
+    ]
+   }
+  },
+  {
+   "text": "Solo veintisiete años después ya había sido cazada hasta desaparecer.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTA EN",
+     "1768"
+    ]
+   }
+  },
+  {
+   "text": "¿Sabías que desapareció tan rápido? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "SOLO 27 AÑOS"
+   }
+  }
+ ],
+ "caption": "Desapareció 27 años después de ser descubierta 😢 #vacamarina #extincion #oceano #curiosidades"
+}

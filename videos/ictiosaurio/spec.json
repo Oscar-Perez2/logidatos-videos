@@ -1,0 +1,100 @@
+{
+ "id": "ictiosaurio",
+ "title": "Ictiosaurio",
+ "env": "ocean",
+ "creature": {
+  "type": "fish",
+  "color": [
+   0.35,
+   0.45,
+   0.55
+  ],
+  "belly": [
+   0.82,
+   0.84,
+   0.86
+  ],
+  "torso": [
+   0.6,
+   1.5,
+   0.6
+  ],
+  "head": [
+   0.4,
+   0.5,
+   0.4
+  ],
+  "snout_len": 1.0,
+  "snout_r": 0.14,
+  "snout_drop": 0.0,
+  "eye": 1.6,
+  "tail_len": 1.4,
+  "tail_r": 0.3,
+  "fins": 0.8,
+  "real_len": 2,
+  "ears": "none",
+  "nose": false
+ },
+ "segments": [
+  {
+   "text": "Este es el ictiosaurio, un reptil marino que parecía un delfín.",
+   "shot": "walk",
+   "label": {
+    "pill": "ICTIOSAURIO"
+   }
+  },
+  {
+   "text": "No era un dinosaurio ni un pez, sino un reptil que volvió al mar.",
+   "shot": "side",
+   "label": {
+    "pill": "REPTIL MARINO"
+   }
+  },
+  {
+   "text": "Algunas especies tenían los ojos más grandes de cualquier vertebrado conocido.",
+   "shot": "head",
+   "label": {
+    "pill": "OJOS GIGANTES"
+   }
+  },
+  {
+   "text": "No ponía huevos: sus crías nacían vivas dentro del agua.",
+   "shot": "body",
+   "label": {
+    "pill": "CRÍAS VIVAS"
+   }
+  },
+  {
+   "text": "Cazaba peces y calamares.",
+   "shot": "eat",
+   "label": {
+    "pill": "PECES Y CALAMARES"
+   }
+  },
+  {
+   "text": "Respiraba aire, así que subía a la superficie como las ballenas.",
+   "shot": "tail",
+   "label": {
+    "pill": "RESPIRABA AIRE"
+   }
+  },
+  {
+   "text": "Vivió en la época de los dinosaurios, hace unos doscientos millones de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "VIVIÓ HACE",
+     "~200 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Sabías que había reptiles con forma de delfín? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO SABÍAS?"
+   }
+  }
+ ],
+ "caption": "Un reptil con forma de delfín 🐬 #ictiosaurio #prehistoria #oceano #curiosidades"
+}

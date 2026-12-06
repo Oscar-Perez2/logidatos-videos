@@ -1,0 +1,139 @@
+{
+ "id": "parasaurolophus",
+ "title": "Parasaurolofo",
+ "env": "swamp",
+ "creature": {
+  "type": "biped",
+  "color": [
+   0.42,
+   0.52,
+   0.38
+  ],
+  "belly": [
+   0.75,
+   0.75,
+   0.6
+  ],
+  "pattern": "stripes",
+  "pcolor": [
+   0.25,
+   0.32,
+   0.22
+  ],
+  "pscale": 4,
+  "torso": [
+   0.65,
+   1.3,
+   0.75
+  ],
+  "pitch": 5,
+  "leg_len": 1.2,
+  "leg_r": 0.3,
+  "neck_len": 0.8,
+  "neck_up": 35,
+  "neck_r": 0.3,
+  "head": [
+   0.3,
+   0.5,
+   0.3
+  ],
+  "snout_len": 0.45,
+  "snout_r": 0.22,
+  "ears": "none",
+  "arms": 0.55,
+  "tail_len": 2.3,
+  "tail_r": 0.35,
+  "real_len": 9,
+  "parts": [
+   {
+    "kind": "crest",
+    "pts": [
+     [
+      0,
+      0.0,
+      0.3
+     ],
+     [
+      0,
+      0.7,
+      0.75
+     ],
+     [
+      0,
+      1.5,
+      0.95
+     ]
+    ],
+    "r": 0.12
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el parasaurolofo, el dinosaurio de la cresta en forma de tubo.",
+   "shot": "walk",
+   "label": {
+    "pill": "PARASAUROLOFO"
+   }
+  },
+  {
+   "text": "Su cresta podía medir más de un metro, y por dentro era hueca.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "CRESTA",
+     "+1 METRO"
+    ]
+   }
+  },
+  {
+   "text": "Se cree que la usaba para emitir sonidos graves, como una trompeta.",
+   "shot": "roar",
+   "label": {
+    "pill": "SONABA COMO TROMPETA"
+   }
+  },
+  {
+   "text": "Medía unos nueve metros de largo.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "LARGO",
+     "~9 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Era un dinosaurio pico de pato y comía plantas.",
+   "shot": "eat",
+   "label": {
+    "pill": "PICO DE PATO"
+   }
+  },
+  {
+   "text": "Podía caminar en dos o en cuatro patas.",
+   "shot": "side",
+   "label": {
+    "pill": "2 O 4 PATAS"
+   }
+  },
+  {
+   "text": "Vivió en Norteamérica hace unos setenta y cinco millones de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "VIVIÓ HACE",
+     "~75 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Cómo crees que sonaba? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿CÓMO SONABA?"
+   }
+  }
+ ],
+ "caption": "Un dinosaurio que sonaba como trompeta 🎺 #dinosaurios #parasaurolophus #curiosidades"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "deinotherium",
+ "title": "Deinoterio",
+ "env": "savanna",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.5,
+   0.48,
+   0.47
+  ],
+  "torso": [
+   0.95,
+   1.4,
+   1.0
+  ],
+  "leg_len": 1.4,
+  "leg_r": 0.32,
+  "neck_len": 0.1,
+  "neck_r": 0.6,
+  "head": [
+   0.65,
+   0.7,
+   0.7
+  ],
+  "snout_len": 0.0,
+  "nose": false,
+  "ears": "round",
+  "tail_len": 0.7,
+  "tail_r": 0.1,
+  "tail_end": "tuft",
+  "real_len": 6,
+  "parts": [
+   {
+    "kind": "trunk",
+    "len": 1.8,
+    "r": 0.2
+   },
+   {
+    "kind": "curve",
+    "pts": [
+     [
+      0.18,
+      -0.65,
+      -0.55
+     ],
+     [
+      0.22,
+      -0.85,
+      -1.0
+     ],
+     [
+      0.25,
+      -0.6,
+      -1.45
+     ]
+    ],
+    "r": 0.11
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el deinoterio, un pariente gigante de los elefantes.",
+   "shot": "walk",
+   "label": {
+    "pill": "DEINOTERIO"
+   }
+  },
+  {
+   "text": "Medía hasta cuatro metros de alto, más que un elefante africano.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "ALTURA",
+     "~4 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Lo más raro eran sus colmillos: salían de la mandíbula de abajo y se curvaban hacia atrás.",
+   "shot": "head",
+   "label": {
+    "pill": "COLMILLOS HACIA ABAJO"
+   }
+  },
+  {
+   "text": "Probablemente los usaba para arrancar ramas y cortezas.",
+   "shot": "eat",
+   "label": {
+    "pill": "ARRANCABA RAMAS"
+   }
+  },
+  {
+   "text": "También tenía trompa, aunque quizá más corta que la de los elefantes actuales.",
+   "shot": "side",
+   "label": {
+    "pill": "TENÍA TROMPA"
+   }
+  },
+  {
+   "text": "Vivió en África, Europa y Asia.",
+   "shot": "orbit",
+   "label": {
+    "pill": "ÁFRICA, EUROPA Y ASIA"
+   }
+  },
+  {
+   "text": "Desapareció hace aproximadamente un millón de años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "~1 M AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Qué colmillos prefieres, los suyos o los de un elefante? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿CUÁLES PREFIERES?"
+   }
+  }
+ ],
+ "caption": "Colmillos hacia abajo 🐘 El deinoterio. #elefantes #prehistoria #animales #curiosidades"
+}

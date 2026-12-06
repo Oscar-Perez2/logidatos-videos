@@ -1,0 +1,110 @@
+{
+ "id": "tilacino",
+ "title": "Tilacino",
+ "env": "forest",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.72,
+   0.55,
+   0.32
+  ],
+  "belly": [
+   0.85,
+   0.75,
+   0.55
+  ],
+  "pattern": "stripes",
+  "pcolor": [
+   0.15,
+   0.1,
+   0.06
+  ],
+  "pscale": 6,
+  "fur": true,
+  "torso": [
+   0.5,
+   1.2,
+   0.5
+  ],
+  "leg_len": 0.75,
+  "leg_r": 0.15,
+  "neck_len": 0.35,
+  "neck_up": 25,
+  "neck_r": 0.25,
+  "head": [
+   0.3,
+   0.42,
+   0.3
+  ],
+  "snout_len": 0.55,
+  "snout_r": 0.17,
+  "ears": "pointy",
+  "tail_len": 1.3,
+  "tail_r": 0.16,
+  "tail_up": -10,
+  "real_len": 1.8
+ },
+ "segments": [
+  {
+   "text": "Este es el tilacino, también llamado tigre de Tasmania.",
+   "shot": "walk",
+   "label": {
+    "pill": "TILACINO"
+   }
+  },
+  {
+   "text": "A pesar de sus rayas no era un tigre, sino un marsupial, como los canguros.",
+   "shot": "body",
+   "label": {
+    "pill": "MARSUPIAL"
+   }
+  },
+  {
+   "text": "Las hembras cargaban a sus crías en una bolsa.",
+   "shot": "side",
+   "label": {
+    "pill": "TENÍA BOLSA"
+   }
+  },
+  {
+   "text": "Podía abrir la boca muchísimo, más que la mayoría de los mamíferos.",
+   "shot": "roar",
+   "label": {
+    "pill": "BOCA MUY ABIERTA"
+   }
+  },
+  {
+   "text": "Su cola era gruesa y rígida, parecida a la de un canguro.",
+   "shot": "tail",
+   "label": {
+    "pill": "COLA RÍGIDA"
+   }
+  },
+  {
+   "text": "Cazaba de noche pequeños animales.",
+   "shot": "head",
+   "label": {
+    "pill": "CAZADOR NOCTURNO"
+   }
+  },
+  {
+   "text": "El último tilacino conocido murió en un zoológico de Tasmania en mil novecientos treinta y seis.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EL ÚLTIMO MURIÓ EN",
+     "1936"
+    ]
+   }
+  },
+  {
+   "text": "Hoy científicos estudian su ADN para intentar traerlo de vuelta. Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿VOLVERÁ?"
+   }
+  }
+ ],
+ "caption": "No era un tigre, era un marsupial 🐯 El tilacino. #tilacino #tasmania #extincion #curiosidades"
+}

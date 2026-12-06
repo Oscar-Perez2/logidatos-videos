@@ -1,0 +1,133 @@
+{
+ "id": "mastodonte",
+ "title": "Mastodonte",
+ "env": "forest",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.45,
+   0.28,
+   0.15
+  ],
+  "fur": true,
+  "torso": [
+   0.95,
+   1.35,
+   0.95
+  ],
+  "leg_len": 1.1,
+  "leg_r": 0.32,
+  "neck_len": 0.1,
+  "neck_r": 0.6,
+  "head": [
+   0.62,
+   0.68,
+   0.68
+  ],
+  "snout_len": 0.0,
+  "nose": false,
+  "ears": "small",
+  "tail_len": 0.7,
+  "tail_r": 0.1,
+  "tail_end": "tuft",
+  "real_len": 4.5,
+  "parts": [
+   {
+    "kind": "trunk",
+    "len": 1.7,
+    "r": 0.2
+   },
+   {
+    "kind": "curve",
+    "pts": [
+     [
+      0.25,
+      -0.65,
+      -0.45
+     ],
+     [
+      0.45,
+      -1.15,
+      -0.8
+     ],
+     [
+      0.55,
+      -1.7,
+      -0.55
+     ],
+     [
+      0.55,
+      -1.95,
+      -0.1
+     ]
+    ],
+    "r": 0.11
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el mastodonte americano, un primo lejano de los elefantes.",
+   "shot": "walk",
+   "label": {
+    "pill": "MASTODONTE"
+   }
+  },
+  {
+   "text": "Medía cerca de tres metros de alto y pesaba varias toneladas.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "ALTURA",
+     "~3 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Muchos lo confunden con el mamut, pero era más bajo y robusto, y sus colmillos eran menos curvos.",
+   "shot": "head",
+   "label": {
+    "pill": "NO ERA UN MAMUT"
+   }
+  },
+  {
+   "text": "Sus muelas tenían puntas como conos, perfectas para masticar ramas y hojas.",
+   "shot": "eat",
+   "label": {
+    "pill": "MUELAS PUNTIAGUDAS"
+   }
+  },
+  {
+   "text": "Tenía pelaje para soportar el frío de Norteamérica.",
+   "shot": "body",
+   "label": {
+    "pill": "PELAJE"
+   }
+  },
+  {
+   "text": "Su nombre significa diente en forma de pezón, por la forma de sus muelas.",
+   "shot": "orbit",
+   "label": {
+    "pill": "DIENTE CON PUNTAS"
+   }
+  },
+  {
+   "text": "Desapareció hace unos once mil años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "~11.000 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Ya sabías la diferencia entre mamut y mastodonte? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿LO SABÍAS?"
+   }
+  }
+ ],
+ "caption": "Mastodonte vs mamut: no son lo mismo 🦣 #mastodonte #edaddehielo #animales #curiosidades"
+}

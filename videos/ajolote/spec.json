@@ -1,0 +1,113 @@
+{
+ "id": "ajolote",
+ "title": "Ajolote",
+ "env": "ocean",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.95,
+   0.62,
+   0.68
+  ],
+  "belly": [
+   0.98,
+   0.78,
+   0.8
+  ],
+  "pcolor": [
+   0.97,
+   0.7,
+   0.75
+  ],
+  "torso": [
+   0.45,
+   1.0,
+   0.35
+  ],
+  "leg_len": 0.25,
+  "leg_r": 0.1,
+  "neck_len": 0.05,
+  "head": [
+   0.55,
+   0.45,
+   0.35
+  ],
+  "snout_len": 0.0,
+  "nose": false,
+  "ears": "none",
+  "eye": 0.6,
+  "tail_len": 1.3,
+  "tail_r": 0.25,
+  "tail_end": "paddle",
+  "real_len": 0.25,
+  "parts": [
+   {
+    "kind": "gills",
+    "color": [
+     0.9,
+     0.3,
+     0.45
+    ]
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el ajolote, una salamandra que vive en México.",
+   "shot": "walk",
+   "label": {
+    "pill": "AJOLOTE"
+   }
+  },
+  {
+   "text": "Esas plumas en su cabeza son branquias para respirar bajo el agua.",
+   "shot": "head",
+   "label": {
+    "pill": "BRANQUIAS EXTERNAS"
+   }
+  },
+  {
+   "text": "Lo increíble es que puede regenerar patas, la cola y hasta partes del corazón y del cerebro.",
+   "shot": "body",
+   "label": {
+    "pill": "SE REGENERA"
+   }
+  },
+  {
+   "text": "Pasa toda su vida con aspecto de larva, sin transformarse como otras salamandras.",
+   "shot": "side",
+   "label": {
+    "pill": "ETERNAMENTE JOVEN"
+   }
+  },
+  {
+   "text": "Come gusanos, insectos y pequeños peces.",
+   "shot": "eat",
+   "label": {
+    "pill": "CARNÍVORO"
+   }
+  },
+  {
+   "text": "En estado silvestre solo vive en los canales de Xochimilco, en la Ciudad de México.",
+   "shot": "orbit",
+   "label": {
+    "pill": "XOCHIMILCO"
+   }
+  },
+  {
+   "text": "Hoy está en peligro crítico de extinción.",
+   "shot": "sunset",
+   "label": {
+    "pill": "PELIGRO CRÍTICO"
+   }
+  },
+  {
+   "text": "¿Sabías que su sonrisa es natural? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "SIEMPRE SONRÍE"
+   }
+  }
+ ],
+ "caption": "El ajolote puede regenerar casi todo 🩷 #ajolote #mexico #animales #curiosidades"
+}

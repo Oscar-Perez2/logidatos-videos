@@ -1,0 +1,127 @@
+{
+ "id": "alce-irlandes",
+ "title": "Alce irlandés",
+ "env": "forest",
+ "creature": {
+  "type": "quad",
+  "color": [
+   0.55,
+   0.38,
+   0.22
+  ],
+  "belly": [
+   0.75,
+   0.62,
+   0.45
+  ],
+  "fur": true,
+  "pcolor": [
+   0.28,
+   0.18,
+   0.1
+  ],
+  "torso": [
+   0.65,
+   1.3,
+   0.7
+  ],
+  "leg_len": 1.3,
+  "leg_r": 0.17,
+  "neck_len": 0.9,
+  "neck_up": 45,
+  "neck_r": 0.28,
+  "head": [
+   0.3,
+   0.45,
+   0.3
+  ],
+  "snout_len": 0.45,
+  "snout_r": 0.2,
+  "ears": "pointy",
+  "tail_len": 0.3,
+  "tail_r": 0.1,
+  "real_len": 3.1,
+  "parts": [
+   {
+    "kind": "antlers",
+    "size": 1.2
+   },
+   {
+    "kind": "mane",
+    "scale": [
+     0.4,
+     0.45,
+     0.55
+    ]
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Este es el alce irlandés, uno de los ciervos más grandes que han existido.",
+   "shot": "walk",
+   "label": {
+    "pill": "ALCE IRLANDÉS"
+   }
+  },
+  {
+   "text": "Sus astas podían medir más de tres metros y medio de punta a punta.",
+   "shot": "head",
+   "label": {
+    "data": [
+     "ASTAS",
+     "3,6 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Medía unos dos metros de alto hasta los hombros.",
+   "shot": "size",
+   "label": {
+    "data": [
+     "ALTURA",
+     "~2 METROS"
+    ]
+   }
+  },
+  {
+   "text": "Cada año perdía sus astas y le crecían de nuevo, igual que a los ciervos actuales.",
+   "shot": "body",
+   "label": {
+    "pill": "ASTAS NUEVAS CADA AÑO"
+   }
+  },
+  {
+   "text": "A pesar de su nombre, no era un alce y no vivía solo en Irlanda.",
+   "shot": "side",
+   "label": {
+    "pill": "NI ALCE NI SOLO IRLANDÉS"
+   }
+  },
+  {
+   "text": "Comía hierbas, hojas y brotes.",
+   "shot": "eat",
+   "label": {
+    "pill": "HERBÍVORO"
+   }
+  },
+  {
+   "text": "Los últimos vivieron en Siberia hace unos siete mil setecientos años.",
+   "shot": "sunset",
+   "label": {
+    "data": [
+     "EXTINTO HACE",
+     "7.700 AÑOS"
+    ]
+   }
+  },
+  {
+   "text": "¿Te imaginas cargar eso en la cabeza? Síguenos para ver qué animal sigue.",
+   "shot": "end",
+   "label": {
+    "pill": "¿TE LO IMAGINAS?"
+   }
+  }
+ ],
+ "caption": "Astas de más de 3 metros 🦌 El alce irlandés. #animales #curiosidades #prehistoria #ciervos"
+}
