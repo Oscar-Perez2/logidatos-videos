@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "videos/queue.json"
+      - "prebuilt/**"
   workflow_dispatch:
 
 permissions:
@@ -22,6 +23,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view videos >/dev/null 2>&1 || gh release create videos --title "Videos" --notes "Rendered LogiDatos videos"
+          for f in prebuilt/*.mp4; do
+            [ -e "$f" ] || continue
+            gh release view videos --json assets --jq '.assets[].name' | grep -qx "$(basename "$f")" || gh release upload videos "$f"
+          done
           have=$(gh release view videos --json assets --jq '.assets[].name' | tr '\n' ' ')
           ids=$(python3 -c "
           import json,sys
