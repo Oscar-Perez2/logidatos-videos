@@ -6,6 +6,7 @@ on:
     paths:
       - "videos/queue.json"
       - "prebuilt/**"
+      - "videos/rerender.json"
   workflow_dispatch:
 
 permissions:
@@ -18,6 +19,8 @@ jobs:
       ids: ${{ steps.q.outputs.ids }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - id: q
         env:
           GH_TOKEN: ${{ github.token }}
@@ -28,11 +31,18 @@ jobs:
             gh release view videos --json assets --jq '.assets[].name' | grep -qx "$(basename "$f")" || gh release upload videos "$f"
           done
           have=$(gh release view videos --json assets --jq '.assets[].name' | tr '\n' ' ')
+          changed=$(git diff --name-only HEAD~1 HEAD 2>/dev/null | tr '\n' ' ')
           ids=$(python3 -c "
-          import json,sys
-          have=set('$have'.split())
+          import json,os
+          have=set('$have'.split()); changed='$changed'.split()
+          ev='${{ github.event_name }}'
           q=json.load(open('videos/queue.json'))
-          print(json.dumps([i for i in q if i+'.mp4' not in have]))
+          out=[]
+          if ev=='workflow_dispatch' or 'videos/queue.json' in changed or any(c.startswith('prebuilt/') for c in changed):
+              out=[i for i in q if i+'.mp4' not in have]
+          rr=json.load(open('videos/rerender.json')) if os.path.exists('videos/rerender.json') else []
+          out+=[i+'@v2' for i in rr if i+'-v2.mp4' not in have]
+          print(json.dumps(out))
           ")
           echo "ids=$ids" >> "$GITHUB_OUTPUT"
           echo "To render: $ids"
@@ -59,8 +69,12 @@ jobs:
       - name: Blender (bpy)
         run: pip install -q bpy==5.3.0
       - name: Render ${{ matrix.id }}
-        run: python render/render_video.py "${{ matrix.id }}" --samples 3
+        run: |
+          id="${{ matrix.id }}"; python render/render_video.py "${id%@*}" --samples 3
       - name: Upload to release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload videos "out/${{ matrix.id }}.mp4" --clobber
+        run: |
+          id="${{ matrix.id }}"; base="${id%@*}"
+          if [ "$id" != "$base" ]; then cp "out/$base.mp4" "out/$base-v2.mp4"; gh release upload videos "out/$base-v2.mp4" --clobber
+          else gh release upload videos "out/$base.mp4" --clobber; fi

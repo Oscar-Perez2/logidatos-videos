@@ -23,12 +23,21 @@ class Ctx:
         self.tailp = cr.tail_pos() + Vector((0, 0, self.fz))
         hw, hl, hh = cr.p["head"]
         self.hsize = max(hw, hl, hh) * 2 + cr.p["snout_len"]
+        # bipeds carry the head high and near the front: front shots must fit feet-to-head-top
+        self.biped = cr.p["type"] == "biped"
+        self.htop = self.head.z + max(hh, 0.2) * 1.4
+        if self.biped:
+            self.tzf = (z0 + self.fz + self.htop) / 2
+            self.czf = self.tzf + 0.1 * self.H
+        else:
+            self.tzf, self.czf = self.tz, self.cz
 
     def d_front(self, extra_w=0.0):
         # distance from the front-most point, chosen so the body (at its centre) fills ~80% of the frame width
         off = self.cy - self.y0
         D = max(2.1 * (self.W + extra_w), 1.55 * self.H, off + 1.6)
-        return max(D - off, 1.0)
+        fit = (self.htop - self.z0 - self.fz + 0.35) if self.biped else 0.0
+        return max(D - off, 1.0, fit)
 
     def d_34(self):
         wa = self.L * 0.78 + self.W * 0.62
@@ -61,7 +70,7 @@ def shot_walk(cr, ctx, T, cam, tgt):
         else:
             cr.key(f, (0, y, 0), 0, ph, head=(0.04 * math.sin(2 * ph), 0, 0.07 * math.sin(ph)), tail=0.3 * math.sin(ph),
                    trunk=0.3 + 0.2 * math.sin(ph), blink=blink_at(t, (T * 0.6,)), bob=0.025 * math.sin(2 * ph))
-        key_cam(cam, tgt, f, (0.55 - 0.1 * t / T, y + ctx.y0 - d, ctx.cz), (0, y + ctx.cy - ctx.L * 0.15, ctx.tz))
+        key_cam(cam, tgt, f, (0.55 - 0.1 * t / T, y + ctx.y0 - d, ctx.czf), (0, y + (ctx.head.y if ctx.biped else ctx.cy - ctx.L * 0.15), ctx.tzf))
     return pts, k
 
 
@@ -177,7 +186,7 @@ def shot_bite(cr, ctx, T, cam, tgt):
         lunge = ease((t - 0.3) / 0.4) * (1 - ease((t - 1.3) / 0.6))
         cr.key(f, (0, ctx.L * 0.25 * (0.5 - lunge), ctx.fz), 0, None, head=(-0.15 * lunge, 0, 0), mouth=2.5 * lunge,
                tail=1.1 * math.sin(t * 9), blink=0)
-        key_cam(cam, tgt, f, (0.8, ctx.y0 - d, ctx.cz), (0, ctx.cy - ctx.L * 0.2, ctx.tz))
+        key_cam(cam, tgt, f, (0.8, ctx.y0 - d, ctx.czf), (0, ctx.head.y if ctx.biped else ctx.cy - ctx.L * 0.2, ctx.tzf))
     return pts, k
 
 
@@ -189,7 +198,10 @@ def shot_roar(cr, ctx, T, cam, tgt):
         up = ease((t - 0.4) / 0.5) * (1 - ease((t - T + 0.5) / 0.5))
         cr.key(f, (0, 0, ctx.fz), 0, None, neck=-0.35 * up, head=(-0.3 * up, 0, 0.05 * math.sin(t * 9) * up), mouth=2.2 * up,
                trunk=-1.5 * up, blink=0.85 * up, tail=0.4 * math.sin(t * 3), bob=0.02 * up)
-        key_cam(cam, tgt, f, (-0.6 + 0.2 * t / T, ctx.y0 - d + 0.3 * t / T, max(0.35, ctx.tz * 0.6)), (0, ctx.cy, ctx.tz + ctx.H * 0.2))
+        if ctx.biped:
+            key_cam(cam, tgt, f, (-0.6 + 0.2 * t / T, ctx.y0 - d + 0.3 * t / T, ctx.tzf * 0.8), (0, ctx.head.y, ctx.tzf + ctx.H * 0.15))
+        else:
+            key_cam(cam, tgt, f, (-0.6 + 0.2 * t / T, ctx.y0 - d + 0.3 * t / T, max(0.35, ctx.tz * 0.6)), (0, ctx.cy, ctx.tz + ctx.H * 0.2))
     return pts, k
 
 
@@ -219,7 +231,7 @@ def shot_sunset(cr, ctx, T, cam, tgt):
         ph = walk_cycle(cr, t) if moving and not ctx.fish else None
         cr.key(f, (0, y, ctx.fz), turn, ph, head=(-0.08, 0, 0.5 * look), tail=(0.9 * math.sin(t * 6) if ctx.fish else 0.3 * math.sin(t * 3)),
                blink=blink_at(t, (0.8,)), bob=(0.02 * math.sin(2 * ph) if ph else 0), trunk=0.4)
-        key_cam(cam, tgt, f, (-1.0 + 0.3 * t / T, ctx.y0 - d + 0.4 * t / T, max(0.45, ctx.cz * 0.8)), (0, ctx.cy + 0.5 * y, ctx.tz))
+        key_cam(cam, tgt, f, (-1.0 + 0.3 * t / T, ctx.y0 - d + 0.4 * t / T, max(0.45, ctx.czf * 0.8)), (0, ctx.cy + 0.5 * y, ctx.tzf))
     return pts, k
 
 
