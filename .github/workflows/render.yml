@@ -7,6 +7,8 @@ on:
       - "videos/queue.json"
       - "prebuilt/**"
       - "videos/rerender.json"
+      - "videos/queue2d.json"
+      - "videos/*/scene2d.py"
   workflow_dispatch:
 
 permissions:
@@ -42,6 +44,10 @@ jobs:
               out=[i for i in q if i+'.mp4' not in have]
           rr=json.load(open('videos/rerender.json')) if os.path.exists('videos/rerender.json') else []
           out+=[i+'@v2' for i in rr if i+'-v2.mp4' not in have]
+          q2=json.load(open('videos/queue2d.json')) if os.path.exists('videos/queue2d.json') else []
+          for i in q2:
+              if i+'-2d.mp4' not in have or 'videos/'+i+'/scene2d.py' in changed:
+                  out.append(i+'@2d')
           print(json.dumps(out))
           ")
           echo "ids=$ids" >> "$GITHUB_OUTPUT"
@@ -67,14 +73,21 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 >/dev/null
       - name: Blender (bpy)
+        if: ${{ !endsWith(matrix.id, '@2d') }}
         run: pip install -q bpy==5.3.0
+      - name: Cairo (2D)
+        if: ${{ endsWith(matrix.id, '@2d') }}
+        run: pip install -q pycairo
       - name: Render ${{ matrix.id }}
         run: |
-          id="${{ matrix.id }}"; python render/render_video.py "${id%@*}" --samples 3
+          id="${{ matrix.id }}"
+          if [[ "$id" == *@2d ]]; then python render2d/engine.py "${id%@*}"
+          else python render/render_video.py "${id%@*}" --samples 3; fi
       - name: Upload to release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           id="${{ matrix.id }}"; base="${id%@*}"
-          if [ "$id" != "$base" ]; then cp "out/$base.mp4" "out/$base-v2.mp4"; gh release upload videos "out/$base-v2.mp4" --clobber
+          if [[ "$id" == *@2d ]]; then gh release upload videos "out/$base-2d.mp4" --clobber
+          elif [ "$id" != "$base" ]; then cp "out/$base.mp4" "out/$base-v2.mp4"; gh release upload videos "out/$base-v2.mp4" --clobber
           else gh release upload videos "out/$base.mp4" --clobber; fi
