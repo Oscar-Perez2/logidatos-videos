@@ -127,6 +127,13 @@ def main():
         funcs[idx](ctx, t, min(1.0, (t - a) / (b - a)), b - a)
         ctx.restore()
 
+    if "--check" in sys.argv:
+        n = int(round(total * fps))
+        for f in range(n):
+            draw(f / fps)
+        print(f"[{vid}] ok {n} frames")
+        return
+
     if "--still" in sys.argv:
         for i, (a, b) in enumerate(segs):
             for frac in (0.25, 0.75):

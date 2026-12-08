@@ -20,6 +20,7 @@ def ease(x):
 
 
 def ellipse(ctx, cx, cy, rx, ry, rot=0.0):
+    rx = max(abs(rx), 1e-4); ry = max(abs(ry), 1e-4)
     ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(rx, ry)
     ctx.new_sub_path(); ctx.arc(0, 0, 1, 0, TAU); ctx.restore()
 
