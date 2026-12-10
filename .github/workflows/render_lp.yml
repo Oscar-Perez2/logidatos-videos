@@ -1,0 +1,64 @@
+name: Render low-poly videos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "videos/queuelp.json"
+      - "renderlp/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.q.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: q
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          have=$(gh release view videos --json assets --jq '.assets[].name' | tr '\n' ' ')
+          ids=$(python3 -c "
+          import json
+          have=set('$have'.split())
+          q=json.load(open('videos/queuelp.json'))
+          print(json.dumps([i for i in q if i+'-lp.mp4' not in have]))
+          ")
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+          echo "To render: $ids"
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.ids) }}
+    env:
+      EGL_PLATFORM: surfaceless
+      LIBGL_ALWAYS_SOFTWARE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri libgl1 libgles2 >/dev/null
+      - name: Python packages
+        run: pip install -q moderngl numpy pillow scipy
+      - name: Render ${{ matrix.id }}
+        run: python renderlp/video_lp.py "${{ matrix.id }}"
+      - name: Upload to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload videos "out/${{ matrix.id }}-lp.mp4" --clobber
