@@ -559,7 +559,7 @@ class Video:
             kr = ease((u - 0.35) * 4)
             if kr > 0:
                 ov = img.copy()
-                R = int(p.get("ring_r", 170) * kr + 10 * math.sin(t * 6))
+                R = max(2, int(p.get("ring_r", 170) * kr + 10 * math.sin(t * 6) * kr))
                 cv2.circle(ov, (rx, ry), R, YELLOW, 10, cv2.LINE_AA)
                 cv2.addWeighted(ov, 0.85, img, 0.15, 0, dst=img)
         if fx == "sparkle":
