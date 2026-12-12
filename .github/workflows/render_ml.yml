@@ -1,0 +1,67 @@
+name: Render cartoon (ml) videos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "videos/queueml.json"
+      - "videos/*/ml/**"
+      - "renderml/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.q.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: q
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          have=$(gh release view videos --json assets --jq '.assets[].name' | tr '\n' ' ')
+          changed=$(git diff --name-only HEAD~1 HEAD 2>/dev/null | tr '\n' ' ')
+          ids=$(python3 -c "
+          import json
+          have=set('$have'.split()); changed='$changed'.split()
+          allr=any(c.startswith('renderml/') for c in changed) or '${{ github.event_name }}'=='workflow_dispatch'
+          q=json.load(open('videos/queueml.json'))
+          out=[i for i in q if i+'-ml.mp4' not in have or allr or any(c.startswith('videos/'+i+'/ml/') for c in changed)]
+          print(json.dumps(out))
+          ")
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+          echo "To render: $ids"
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config >/dev/null
+      - name: Python packages
+        run: pip install -q pycairo numpy pillow opencv-python-headless
+      - name: Render ${{ matrix.id }}
+        run: python renderml/ml.py "${{ matrix.id }}"
+      - name: Upload to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload videos "out/${{ matrix.id }}-ml.mp4" --clobber

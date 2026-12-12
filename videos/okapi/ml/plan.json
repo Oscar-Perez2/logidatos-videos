@@ -1,0 +1,11 @@
+{"env": "jungle",
+ "segs": [
+  {"v": "hero", "pop": true, "fx": "sparkle"},
+  {"v": "img", "img": "s1", "pan": "in", "focus": [0.5, 0.4]},
+  {"v": "img", "img": "s2", "pan": "up", "focus": [0.5, 0.5]},
+  {"v": "img", "img": "s3", "pan": "right", "focus": [0.45, 0.45]},
+  {"v": "hero", "fx": "ghost", "flip": true},
+  {"v": "map", "regions": ["Dem. Rep. Congo"], "view": "africa", "pins": [[25, 1]]},
+  {"v": "img", "img": "s4", "pan": "out", "focus": [0.5, 0.45]},
+  {"v": "logo"}
+ ]}
