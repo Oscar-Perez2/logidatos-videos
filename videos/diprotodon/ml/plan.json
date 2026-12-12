@@ -1,0 +1,45 @@
+{
+ "env": "desert",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "img",
+   "img": "s3"
+  },
+  {
+   "v": "map",
+   "regions": [
+    "Australia"
+   ],
+   "view": "australia",
+   "pins": [
+    [
+     134,
+     -27
+    ]
+   ]
+  },
+  {
+   "v": "hero",
+   "fx": "gray"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

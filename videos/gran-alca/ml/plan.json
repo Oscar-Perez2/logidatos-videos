@@ -1,0 +1,52 @@
+{
+ "env": "coast",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size",
+   "dim": "h"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "map",
+   "regions": [],
+   "view": "north_atlantic",
+   "pins": [
+    [
+     -55,
+     50
+    ],
+    [
+     -22,
+     64
+    ],
+    [
+     -5,
+     58
+    ]
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s3"
+  },
+  {
+   "v": "hero",
+   "fx": "gray"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

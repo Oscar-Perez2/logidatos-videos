@@ -1,0 +1,46 @@
+{
+ "env": "forest",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "hero",
+   "fx": "shake",
+   "zoom": [
+    0.9,
+    0.4,
+    1.8
+   ]
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.08,
+    0.55,
+    1.7
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s3"
+  },
+  {
+   "v": "hero",
+   "fx": "gray"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

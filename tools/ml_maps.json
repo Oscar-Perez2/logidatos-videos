@@ -1,0 +1,415 @@
+{
+"alce-irlandes": {
+"regions": [
+"Ireland",
+"europe",
+"Russia"
+],
+"view": "eurasia",
+"pins": [
+[
+-8,
+53
+],
+[
+60,
+55
+]
+]
+},
+"tiburon-ballena": {
+"regions": [
+"Mexico",
+"Australia",
+"Philippines",
+"Mozambique",
+"Brazil",
+"India"
+],
+"view": "tropics"
+},
+"pangolin": {
+"regions": [
+"africa",
+"southeast_asia",
+"India",
+"China"
+],
+"view": "africa_eurasia",
+"pins": [
+[
+20,
+0
+],
+[
+105,
+15
+]
+]
+},
+"tilacino": {
+"regions": [
+"Australia"
+],
+"view": "tasmania",
+"pins": [
+[
+146.5,
+-42
+]
+],
+"zoom_from": "australia"
+},
+"kiwi": {
+"regions": [
+"New Zealand"
+],
+"view": "new_zealand",
+"pins": [
+[
+174,
+-39
+]
+]
+},
+"paraceratherium": {
+"regions": [
+"Mongolia",
+"China",
+"Kazakhstan",
+"Pakistan"
+],
+"view": "asia",
+"pins": [
+[
+80,
+42
+]
+]
+},
+"oso-hormiguero": {
+"regions": [
+"central_america",
+"south_america"
+],
+"view": "americas",
+"pins": [
+[
+-60,
+-10
+]
+]
+},
+"castor-gigante": {
+"regions": [
+"United States of America",
+"Canada"
+],
+"view": "north_america",
+"pins": [
+[
+-90,
+42
+]
+]
+},
+"casuario": {
+"regions": [
+"Australia",
+"Papua New Guinea"
+],
+"view": "oceania",
+"pins": [
+[
+145,
+-16
+],
+[
+145,
+-6
+]
+]
+},
+"oso-cavernas": {
+"regions": [
+"europe"
+],
+"view": "europe",
+"pins": [
+[
+10,
+48
+]
+]
+},
+"gran-alca": {
+"regions": [],
+"view": "north_atlantic",
+"pins": [
+[
+-55,
+50
+],
+[
+-22,
+64
+],
+[
+-5,
+58
+]
+]
+},
+"diprotodon": {
+"regions": [
+"Australia"
+],
+"view": "australia",
+"pins": [
+[
+134,
+-27
+]
+]
+},
+"deinotherium": {
+"regions": [
+"africa",
+"europe",
+"India"
+],
+"view": "africa_eurasia",
+"pins": [
+[
+30,
+0
+],
+[
+15,
+48
+],
+[
+78,
+22
+]
+]
+},
+"tapir": {
+"regions": [
+"central_america",
+"south_america",
+"Malaysia",
+"Thailand",
+"Indonesia"
+],
+"view": [
+-10,
+0,
+3.1
+],
+"pins": [
+[
+-65,
+-5
+],
+[
+102,
+5
+]
+]
+},
+"equidna": {
+"regions": [
+"Australia",
+"Papua New Guinea"
+],
+"view": "oceania",
+"pins": [
+[
+145,
+-25
+],
+[
+145,
+-6
+]
+]
+},
+"entelodonte": {
+"regions": [
+"north_america",
+"europe",
+"asia"
+],
+"view": "na_eu_asia",
+"pins": [
+[
+-100,
+42
+],
+[
+10,
+48
+],
+[
+100,
+45
+]
+]
+},
+"cuaga": {
+"regions": [
+"South Africa"
+],
+"view": "south_africa",
+"pins": [
+[
+25,
+-30
+]
+],
+"zoom_from": "africa"
+},
+"macrauchenia": {
+"regions": [
+"south_america"
+],
+"view": "south_america",
+"pins": [
+[
+-63,
+-35
+]
+]
+},
+"uro": {
+"regions": [
+"europe",
+"asia",
+"north_africa"
+],
+"view": "eurasia",
+"pins": [
+[
+10,
+50
+],
+[
+80,
+40
+],
+[
+5,
+33
+]
+]
+},
+"arsinoiterio": {
+"regions": [
+"Egypt"
+],
+"view": "egypt",
+"pins": [
+[
+30.6,
+29.4
+]
+],
+"zoom_from": "africa"
+},
+"megalania": {
+"regions": [
+"Australia"
+],
+"view": "australia",
+"pins": [
+[
+140,
+-25
+]
+]
+},
+"velociraptor": {
+"regions": [
+"Mongolia"
+],
+"view": "mongolia",
+"pins": [
+[
+104,
+44
+]
+],
+"zoom_from": "asia"
+},
+"parasaurolophus": {
+"regions": [
+"United States of America",
+"Canada"
+],
+"view": "north_america",
+"pins": [
+[
+-110,
+50
+]
+]
+},
+"vaca-marina-steller": {
+"regions": [
+"Russia"
+],
+"view": "bering",
+"pins": [
+[
+166,
+55
+]
+],
+"zoom_from": "world"
+},
+"moa": {
+"regions": [
+"New Zealand"
+],
+"view": "new_zealand",
+"pins": [
+[
+172,
+-42
+]
+]
+},
+"andrewsarchus": {
+"regions": [
+"Mongolia"
+],
+"view": "mongolia",
+"pins": [
+[
+108,
+44
+]
+],
+"zoom_from": "asia"
+},
+"espinosaurio": {
+"regions": [
+"Egypt",
+"Morocco",
+"Algeria",
+"Libya"
+],
+"view": "africa",
+"pins": [
+[
+5,
+30
+],
+[
+28,
+27
+]
+]
+}
+}

@@ -1,0 +1,65 @@
+{
+ "env": "grass",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size",
+   "dim": "h"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.85,
+    0.5,
+    1.8
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "hero",
+   "fx": "shake",
+   "zoom": [
+    0.82,
+    0.6,
+    2.0
+   ]
+  },
+  {
+   "v": "map",
+   "regions": [
+    "north_america",
+    "europe",
+    "asia"
+   ],
+   "view": "na_eu_asia",
+   "pins": [
+    [
+     -100,
+     42
+    ],
+    [
+     10,
+     48
+    ],
+    [
+     100,
+     45
+    ]
+   ]
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

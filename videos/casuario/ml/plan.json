@@ -1,0 +1,45 @@
+{
+ "env": "jungle",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size",
+   "dim": "h"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.6,
+    0.94,
+    2.4
+   ]
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.75,
+    0.1,
+    2.2
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "img",
+   "img": "s3"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

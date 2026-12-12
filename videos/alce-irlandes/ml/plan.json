@@ -1,0 +1,56 @@
+{
+ "env": "forest",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.72,
+    0.15,
+    1.5
+   ]
+  },
+  {
+   "v": "size",
+   "dim": "h"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "map",
+   "regions": [
+    "Ireland",
+    "europe",
+    "Russia"
+   ],
+   "view": "eurasia",
+   "pins": [
+    [
+     -8,
+     53
+    ],
+    [
+     60,
+     55
+    ]
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "img",
+   "img": "s3"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

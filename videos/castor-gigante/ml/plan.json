@@ -1,0 +1,44 @@
+{
+ "env": "river",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.92,
+    0.5,
+    2.2
+   ]
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.08,
+    0.75,
+    1.8
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "hero",
+   "fx": "gray"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

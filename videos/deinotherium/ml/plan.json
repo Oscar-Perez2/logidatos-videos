@@ -1,0 +1,64 @@
+{
+ "env": "savanna",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size",
+   "dim": "h"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.88,
+    0.5,
+    2.0
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.95,
+    0.55,
+    2.3
+   ]
+  },
+  {
+   "v": "map",
+   "regions": [
+    "africa",
+    "europe",
+    "India"
+   ],
+   "view": "africa_eurasia",
+   "pins": [
+    [
+     30,
+     0
+    ],
+    [
+     15,
+     48
+    ],
+    [
+     78,
+     22
+    ]
+   ]
+  },
+  {
+   "v": "hero",
+   "fx": "gray"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

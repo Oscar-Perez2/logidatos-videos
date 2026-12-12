@@ -1,0 +1,54 @@
+{
+ "env": "desert",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.45,
+    0.4,
+    1.6
+   ]
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.6,
+    0.94,
+    2.4
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "map",
+   "regions": [
+    "Mongolia"
+   ],
+   "view": "mongolia",
+   "pins": [
+    [
+     104,
+     44
+    ]
+   ],
+   "zoom_from": "asia"
+  },
+  {
+   "v": "hero",
+   "fx": "gray"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "env": "savanna",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.75,
+    0.3,
+    1.6
+   ]
+  },
+  {
+   "v": "map",
+   "regions": [
+    "South Africa"
+   ],
+   "view": "south_africa",
+   "pins": [
+    [
+     25,
+     -30
+    ]
+   ],
+   "zoom_from": "africa"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "img",
+   "img": "s3"
+  },
+  {
+   "v": "hero",
+   "fx": "gray"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

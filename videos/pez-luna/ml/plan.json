@@ -1,0 +1,41 @@
+{
+ "env": "ocean",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size",
+   "dim": "h"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.08,
+    0.5,
+    1.8
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "img",
+   "img": "s3"
+  },
+  {
+   "v": "hero",
+   "fx": "sparkle"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

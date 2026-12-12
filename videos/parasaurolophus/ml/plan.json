@@ -1,0 +1,50 @@
+{
+ "env": "swamp",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.82,
+    0.12,
+    2.0
+   ]
+  },
+  {
+   "v": "hero",
+   "fx": "shake"
+  },
+  {
+   "v": "size"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "map",
+   "regions": [
+    "United States of America",
+    "Canada"
+   ],
+   "view": "north_america",
+   "pins": [
+    [
+     -110,
+     50
+    ]
+   ]
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

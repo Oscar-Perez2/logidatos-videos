@@ -1,0 +1,52 @@
+{
+ "env": "ocean",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.5,
+    0.45,
+    1.7
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.9,
+    0.55,
+    2.0
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "map",
+   "regions": [
+    "Mexico",
+    "Australia",
+    "Philippines",
+    "Mozambique",
+    "Brazil",
+    "India"
+   ],
+   "view": "tropics"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

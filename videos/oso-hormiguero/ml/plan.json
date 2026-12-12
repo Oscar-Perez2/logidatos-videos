@@ -1,0 +1,55 @@
+{
+ "env": "savanna",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.96,
+    0.55,
+    2.2
+   ]
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.7,
+    0.9,
+    2.0
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s3"
+  },
+  {
+   "v": "map",
+   "regions": [
+    "central_america",
+    "south_america"
+   ],
+   "view": "americas",
+   "pins": [
+    [
+     -60,
+     -10
+    ]
+   ]
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

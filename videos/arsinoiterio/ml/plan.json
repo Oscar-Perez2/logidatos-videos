@@ -1,0 +1,50 @@
+{
+ "env": "desert",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.9,
+    0.3,
+    2.0
+   ]
+  },
+  {
+   "v": "size"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "map",
+   "regions": [
+    "Egypt"
+   ],
+   "view": "egypt",
+   "pins": [
+    [
+     30.6,
+     29.4
+    ]
+   ],
+   "zoom_from": "africa"
+  },
+  {
+   "v": "hero",
+   "fx": "gray"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

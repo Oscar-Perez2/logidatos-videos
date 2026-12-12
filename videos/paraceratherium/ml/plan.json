@@ -1,0 +1,53 @@
+{
+ "env": "savanna",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size",
+   "dim": "h"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.88,
+    0.15,
+    2.0
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "map",
+   "regions": [
+    "Mongolia",
+    "China",
+    "Kazakhstan",
+    "Pakistan"
+   ],
+   "view": "asia",
+   "pins": [
+    [
+     80,
+     42
+    ]
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s3"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

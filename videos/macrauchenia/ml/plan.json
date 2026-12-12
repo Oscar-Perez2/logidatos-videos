@@ -1,0 +1,42 @@
+{
+ "env": "grass",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.9,
+    0.15,
+    2.2
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "hero",
+   "flip": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "hero",
+   "fx": "sparkle"
+  },
+  {
+   "v": "hero",
+   "fx": "gray"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}

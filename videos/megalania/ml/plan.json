@@ -1,0 +1,44 @@
+{
+ "env": "desert",
+ "segs": [
+  {
+   "v": "hero",
+   "pop": true,
+   "fx": "sparkle"
+  },
+  {
+   "v": "size"
+  },
+  {
+   "v": "img",
+   "img": "s1"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.92,
+    0.55,
+    2.0
+   ]
+  },
+  {
+   "v": "hero",
+   "fx": "shake"
+  },
+  {
+   "v": "hero",
+   "zoom": [
+    0.08,
+    0.6,
+    1.6
+   ]
+  },
+  {
+   "v": "img",
+   "img": "s2"
+  },
+  {
+   "v": "logo"
+  }
+ ]
+}
