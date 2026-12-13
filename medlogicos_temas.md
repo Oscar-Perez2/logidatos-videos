@@ -1,9 +1,63 @@
 # Temas ya usados en MedLogicos
 
-Regla: NUNCA repetir un tema de esta lista (ni el mismo fenómeno con otra cámara). No usar el mismo sistema del cuerpo dos días seguidos.
-Agrega una línea por video: fecha · sistema · tema · archivo.
+Regla: NUNCA repetir un tema de esta lista (ni el mismo fenómeno con otra cámara). Los dos videos del día van de sistemas del cuerpo distintos.
+Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 
+## Temas usados
 - (antes de dic-2026) · Musculoesquelético · Por qué truenan los dedos (cavitación en la articulación) · publicado como MedLogicos, no está en el repo
 - (antes de dic-2026) · Respiratorio · El hipo (diafragma + cierre de la glotis) · publicado como MedLogicos, no está en el repo
-- (ejemplo del formato) · Respiratorio · Ataque de asma: broncoespasmo, inflamación y moco espeso que bloquea el bronquio · prompt de ejemplo en MEDLOGICOS.md
-- 2026-12-10 — Qué hacer si te muerde una serpiente (primeros auxilios; estilo 3D low-poly tipo guía de supervivencia, voz Fernando Martínez, 67 s, 60 fps)
+- (ejemplo del formato) · Respiratorio · Ataque de asma: broncoespasmo, inflamación y moco espeso que bloquea el bronquio · prompt de ejemplo antiguo
+- 2026-12-10 · Primeros auxilios · Qué hacer si te muerde una serpiente · medlogicos/videos/MedLogicos_2026-12-10_mordida_serpiente_3d.mp4
+
+### Hechos por el usuario en 3D antes del 13-dic-2026 (no están en el repo)
+- Digestivo · El viaje de un bocado de la boca al estómago (esófago, peristalsis)
+- Cardiovascular · El corazón por dentro: válvulas abriéndose y cerrándose
+- Musculoesquelético · Cómo se repara un hueso roto
+- Respiratorio · Pulmón sano vs. pulmón de fumador
+- Urinario · Un cálculo renal bajando por el uréter
+- Sangre · Un coágulo cerrando una herida (plaquetas y fibrina)
+- Digestivo/Respiratorio · Cómo tragas sin ahogarte (epiglotis)
+- Musculoesquelético · Hernia de disco aplastando el nervio
+- Musculoesquelético · El músculo crece después del gym (microdesgarros)
+- Cardiovascular · El infarto (placa que tapa la arteria)
+- Respiratorio · Las cuerdas vocales al hablar y gritar
+- Dental · Una caries avanzando hasta el nervio
+- Digestivo · El alcohol llegando al hígado
+- Musculoesquelético · La rodilla al correr (menisco)
+- Digestivo · La apendicitis
+- Respiratorio · El diafragma en el hipo
+- Ojo · El ojo enfocando (cristalino)
+- Dental · El diente definitivo empujando al de leche
+- Digestivo · La comida picante en el estómago
+- Reproductor · El bebé en el útero mes a mes
+- Inmune/Boca · Piedras en las amígdalas (tonsilolitos)
+- Digestivo · El reflujo (ácido subiendo por el esófago)
+- Musculoesquelético · El esguince de tobillo
+- Musculoesquelético · La rotura del ligamento cruzado
+- Musculoesquelético · La rotura del tendón de Aquiles
+- Musculoesquelético · El hombro dislocado (también generado por Claude el 13-dic-2026)
+- Musculoesquelético · El calambre muscular
+- Digestivo · Cálculos en la vesícula tapando el conducto cístico (generado por Claude el 13-dic-2026 con PROMPT_VIRAL)
+
+### Publicados por la tarea automática (desde el 14-dic-2026)
+
+## Ideas pendientes (usar primero; quitar de aquí al usarlas)
+- Piel · Cómo se forma un grano (poro tapado, infección y pus)
+- Digestivo · La úlcera estomacal (el ácido come la pared del estómago)
+- Digestivo · Hígado sano vs. hígado graso
+- Sangre/Piel · El moretón (capilares rotos; morado → verde → amarillo)
+- Cardiovascular · Las várices (válvulas de las venas que fallan)
+- Respiratorio · Por qué roncas (paladar blando que vibra y vía aérea que se cierra)
+- Musculoesquelético · El cuello por mirar el celular (peso sobre la columna)
+- Musculoesquelético · Qué le hace el tacón alto al pie
+- Musculoesquelético · El juanete (el hueso se desvía con los años)
+- Piel · La uña encarnada
+- Respiratorio · Cómo se forman las flemas en los bronquios con un resfriado
+- Reproductor · Cómo se mueven los órganos de la mamá en el embarazo
+- Oído · El volumen alto de los audífonos y las células ciliadas del oído
+- Oído · El tapón de cera (y por qué el cotonete lo empuja más adentro)
+- Nervioso · El túnel carpiano (nervio mediano aplastado en la muñeca)
+- Piel · La calvicie (el folículo se encoge)
+- Respiratorio · La sinusitis (senos de la cara llenos de moco)
+- Piel · La ampolla (capas de la piel que se separan)
+- Musculoesquelético · Rodilla sana vs. rodilla con artrosis

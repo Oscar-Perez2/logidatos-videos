@@ -1,58 +1,59 @@
 # Cómo se produce y publica cada Reel de MedLogicos
 
-Desde el 1-dic-2026 **MedLogicos** vuelve: anatomía y medicina en animación 3D hiperrealista, en español.
-Este documento es la fuente de verdad del proceso de MedLogicos y manda sobre cualquier nota antigua que diga que la marca está cerrada.
-(LogiDatos queda en pausa; su proceso está en `PIPELINE.md` y no se mezcla con este.)
+Versión del 13-dic-2026. Este documento es la fuente de verdad del proceso de MedLogicos y reemplaza cualquier versión o nota anterior.
+(LogiDatos tiene su propio proceso en `PIPELINE.md` y no se mezcla con este.)
 
 ## Resumen
-- **Frecuencia:** 1 video al día, **de lunes a viernes**, publicado a las **19:00 (America/Santo_Domingo)**. Sábado y domingo no se publica.
-- **Vigencia:** hasta el 31-dic-2026.
-- **Redes:** Facebook (Reel), Instagram (Reel) y TikTok. **Nunca YouTube.**
-- **Video:** generado COMPLETO en ElevenLabs (generador de video), modelo **Gemini Omni Flash 1.2** (`gemini-omni-1.2-flash`), **9:16, 720p, 15 s**, voz en off incluida en el propio video (la genera el modelo). Nada de edición en código, ni música aparte, ni subtítulos añadidos.
-- **Créditos:** cada video cuesta ~6 300 créditos de ElevenLabs. El plan Creator trae 122 610 créditos al mes (se recargan alrededor del día 1). Alcanza para ~19 videos al mes.
+- **Frecuencia:** 2 videos al día, **de lunes a viernes**: uno a las **14:00** y otro a las **20:00** (America/Santo_Domingo). Sábado y domingo no se publica.
+- **Redes (Metricool, marca MedLogicos, blogId 8288543):** Facebook (Reel), Instagram (Reel) y TikTok. **Nunca YouTube.**
+- **Video:** generado COMPLETO en ElevenLabs con **Gemini Omni Flash 1.2** (`gemini-omni-1.2-flash`), **9:16, 360p, 15 s**, voz en off integrada (la genera el propio modelo). Después se **escala a 720×1280** con ffmpeg antes de publicar. Nada de música aparte, subtítulos ni edición en código.
+- **Prompt:** el video SIEMPRE sigue `medlogicos/PROMPT_VIRAL.md` (el prompt del usuario: anatomía hiperrealista 100 % opaca, cambio de plano cada 1,5–2,5 s, estructura gancho/contexto/mecanismo/revelación, voz de 30–38 palabras, precisión científica).
+- **Créditos:** cada video de 15 s en 360p cuesta ~2 150 créditos de ElevenLabs (~1 076 mientras dure el 50 % de descuento del conector). Los créditos se recargan alrededor del día 1 de cada mes.
 - **Registro de temas:** `medlogicos_temas.md` (no repetir nunca un tema).
 
-## 1. Tema
-- Un fenómeno del cuerpo humano o una enfermedad común contado como "lo que pasa DENTRO de tu cuerpo": asma, infarto, ACV, cálculos renales, migraña, reflujo, alergia, fiebre, caries, hipo, calambre, cortarse, quemadura solar, hígado graso, diabetes, insolación, resaca, etc.
-- Debe poder mostrarse en UN plano continuo dentro del cuerpo (macro/endoscópico), con un cambio dramático y visual (se cierra, se inflama, se rompe, se llena, se bloquea, se defiende).
-- No repetir un tema de `medlogicos_temas.md` (ni el mismo fenómeno con otra cámara).
-- Alternar sistemas del cuerpo: no usar el mismo sistema (respiratorio, cardiovascular, digestivo, nervioso, musculoesquelético, piel, inmune, urinario, endocrino) dos días seguidos.
-- Verificar los datos con búsqueda web en fuentes médicas confiables (MedlinePlus, Mayo Clinic, Cleveland Clinic, NHS, OMS, CDC, revistas). Nada alarmista ni falso, nada que reemplace consejo médico, nada de dosis ni tratamientos.
+## 1. Temas (dos por día)
+- Un fenómeno del cuerpo humano, enfermedad o lesión común contado como "lo que pasa DENTRO de tu cuerpo", con un cambio visual dramático (se rompe, se inflama, se tapa, se sale, se llena, se deforma).
+- No repetir nada de `medlogicos_temas.md` (ni el mismo fenómeno con otra cámara). Hay una lista de ideas pendientes al final de ese archivo: úsalas primero, en el orden que convenga.
+- Los dos videos del día deben ser de **sistemas del cuerpo distintos**, y el primero distinto al último video publicado.
+- Verificar los datos con búsqueda web en fuentes médicas confiables (MedlinePlus, Mayo Clinic, Cleveland Clinic, NHS, OMS, CDC, revistas). Nada inventado, alarmista o falso; nada de dosis ni tratamientos.
 
-## 2. Prompt de video (formato fijo, en inglés, voz en español)
-Usa exactamente esta estructura (ejemplo real: asma):
+## 2. Prompt de video
+Lee `medlogicos/PROMPT_VIRAL.md` completo y cumple todas sus reglas. Escribe el prompt para Omni en inglés, con la voz en off en español entre comillas, con esta estructura (ejemplo real que funcionó bien, cálculos en la vesícula):
 
 ```
-Vertical 9:16 format, 1080x1920 resolution, hyperrealistic 3D medical documentary animation, 15 seconds continuous single-shot duration. Extreme macro shot inside a solid, living human bronchus airway tunnel against a dark clinical background, showing wet pink inner mucosa surrounded by rings of smooth muscle.
-
-[0-7s] Suddenly, the outer smooth muscle bands violently spasm and constrict inward (bronchospasm), aggressively strangling and narrowing the once-open airway tunnel while the inner lining rapidly swells and turns an angry, throbbing crimson red. Realistic Spanish male documentary voiceover says clearly: "¿Sabías que en un ataque de asma tus propios pulmones te cierran el paso del aire? Los músculos alrededor de tus bronquios se contraen violentamente, estrangulando el conducto mientras sus paredes se inflaman."
-
-[7-15s] As the constricted airway collapses into a tiny, tight slit, thick, sticky, opaque yellowish-white mucus rapidly oozes and floods from the inflamed walls, clogging the remaining gap. Pressurized air bubbles struggle violently to squeeze through the blocked, spasming tunnel. The Spanish male documentary voiceover continues: "Al mismo tiempo, un moco espeso inunda el diminuto espacio que queda, atrapando el aire y dejándote literalmente ahogado por dentro."
-
-High-contrast cinematic rim lighting, wet specular highlights, solid non-transparent 3D anatomy, subtle sound design of tense muscular tightening, faint wheezing airflow, and wet bubbling, no text, no subtitles, no labels, no watermarks.
+Cinematic documentary-grade hyperrealistic 3D medical animation, 100% solid opaque anatomy with real mass: NO transparency, no hologram, no glass, no translucent plastic, no glowing x-ray, no wireframe, no neon silhouettes. Real biological textures: wet glossy specular highlights, visible capillaries, fat, organic imperfections. Natural anatomical palette (deep reds, organic pinks, olive-green bile, yellowish stones) against a dark cinematic background, volumetric studio lighting, macro bokeh, high contrast. Extreme dynamism: a new shot, angle or scale every 1.5-2.5 seconds, macro push-ins, fluid orbits, fast cuts; no static or slow shots.
+0-2s HOOK: extreme macro of a rough, faceted yellow gallstone rotating, wet and glistening.
+2-6s CONTEXT: fast orbit around a solid pear-shaped gallbladder tucked under the glossy liver, filled with green bile; cut inside to several stones resting in the bile.
+6-12s MECHANISM: one stone is pushed into the narrow cystic duct and wedges in, blocking it; the gallbladder wall squeezes and contracts hard against the blockage, the wall tenses and swells; quick cuts between the whole organ and a macro of the stuck stone.
+12-15s REVEAL: pull back in an orbit to the gallbladder at rest with silent stones inside.
+Integrated voice-over, warm authoritative male narrator in neutral Latin American Spanish, perfectly synced to the images: "Esta piedra puede paralizarte de dolor. Tu vesícula guarda la bilis para digerir grasas. Si se forman cálculos y uno tapa el conducto cístico, la vesícula se contrae contra el bloqueo… ¿Sabías que puedes tenerlos años sin síntomas?" Subtle organic sound design: wet tissue textures, slow fluid flow, a tense pressure rumble during the blockage. No music with lyrics. No subtitles, no on-screen text, no logos, no watermarks, no intro or outro.
 ```
 
-Reglas del prompt:
-- Párrafo 1: formato + escena inicial (dónde está la cámara, qué tejido se ve, fondo oscuro clínico).
-- `[0-7s]`: el primer cambio dramático + voz en off 1 (empieza con gancho: "¿Sabías que…?" o un dato directo).
-- `[7-15s]`: la consecuencia más fuerte + voz en off 2 (remate impactante).
-- Párrafo final: iluminación, anatomía sólida no transparente, diseño sonoro del fenómeno, y SIEMPRE "no text, no subtitles, no labels, no watermarks".
-- Voz: "Realistic Spanish male documentary voiceover", español latino neutro. Total de voz en off: 40–55 palabras (debe caber en 15 s).
-- Aunque el prompt diga 1080x1920, el nodo se configura en 720p (ver paso 3) para ahorrar créditos.
+Reglas:
+- Describe con claridad la acción principal en cada tramo (lo que se sale, se rompe o se tapa debe VERSE). La imagen nunca se queda quieta.
+- Voz en off: entre 30 y 38 palabras en total (cuéntalas), gancho en la primera frase, cierre con dato sorprendente o pregunta corta.
+- Párrafo final siempre con diseño sonoro del fenómeno y "No subtitles, no on-screen text, no logos, no watermarks, no intro or outro".
 
-## 3. Generación en ElevenLabs (conector)
-1. `account_get_usage`: créditos disponibles = character_limit − character_count. Si quedan menos de ~6 500, NO generes: avisa al usuario (PushNotification) que faltan créditos y termina.
+## 3. Generación en ElevenLabs (conector), un video a la vez
+1. `account_get_usage`: créditos disponibles = character_limit − character_count. Si quedan menos de ~2 200, NO generes ese video (ver sección 5).
 2. `creative_generate_video` con `model_id = gemini-omni-1.2-flash`, el prompt y `estimate_only = true` (crea el flow y el nodo sin cobrar).
-3. `creative_update_node` en ese flow/nodo con `model_parameters = {"aspect_ratio": "9:16", "resolution": "720p", "duration_secs": 15}` y `label = "MedLogicos – <tema> – <fecha>"`.
-4. `creative_run_flow_nodes` con `estimate_only = true` → debe dar ~6 300 créditos. Si da mucho más (p. ej. > 8 000), revisa los parámetros antes de seguir.
+3. `creative_update_node` en ese flow/nodo con `model_parameters = {"aspect_ratio": "9:16", "resolution": "360p", "duration_secs": 15}` y `label = "MedLogicos – <tema> – <fecha>"`.
+4. `creative_run_flow_nodes` con `estimate_only = true` → debe dar ~2 150 créditos. Si da mucho más (p. ej. > 3 000), revisa los parámetros antes de seguir.
 5. `creative_run_flow_nodes` (sin estimate) UNA sola vez. Nunca repitas la llamada para "reintentar": cobra otra vez.
-6. Espera con `creative_get_flow_run_status` (cada `poll_after_seconds`) hasta `all_completed` o `has_failures`. Si falla, no publiques y avisa al usuario.
-7. Descarga el mp4 (`content_url`) y verifica con `ffprobe`: vertical (alto > ancho), 14–16 s, con pista de audio. Extrae 3–4 cuadros y míralos: que no haya texto, marcas de agua ni anatomía absurda. Si sale mal, no publiques y avisa (no regeneres sin permiso).
+6. Espera ~2–3 minutos (sleep) y pide el resultado con `creative_get_generations` (flow_id + generation_id); si aún no está "completed", espera otro minuto y vuelve a pedirlo. Si falla, no publiques ese video y avisa.
+7. Descarga el mp4 (`full_res_url`) con curl y verifica con `ffprobe`: 360×640, 14–16 s, con pista de audio.
 
-## 4. Publicación
-- Rama `videos`: copia el mp4 a `medlogicos/videos/MedLogicos_AAAA-MM-DD_tema.mp4`, agrega la línea al final de `medlogicos_temas.md` (fecha · sistema · tema · archivo), commit y push.
+## 4. Escalado a 720p y revisión
+```
+ffmpeg -y -i entrada_360p.mp4 -vf "scale=720:1280:flags=lanczos" -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart MedLogicos_AAAA-MM-DD_HHMM_tema.mp4
+```
+- Verifica con ffprobe que salga 720×1280 y con audio.
+- Extrae 6–8 cuadros repartidos por el video y míralos: anatomía opaca (no transparente), que se vea la acción del tema, sin texto, logos ni marcas de agua, nada anatómicamente absurdo durante varios segundos. Si sale mal, no publiques ese video y avisa (no regeneres sin permiso del usuario).
+
+## 5. Publicación
+- Rama `videos`: copia el mp4 de 720p a `medlogicos/videos/`, agrega una línea en la sección "Publicados por la tarea automática" de `medlogicos_temas.md` (fecha · hora · sistema · tema · archivo) y quítalo de la lista de ideas si estaba ahí; commit y push.
 - Enlace público: `https://raw.githubusercontent.com/Oscar-Perez2/logidatos-videos/videos/medlogicos/videos/<archivo>.mp4`
-- Metricool `createScheduledPost` en UNA sola llamada: `blogId 8288543`, `autoPublish true`, `media` = enlace anterior, fecha de hoy 19:00 America/Santo_Domingo (si getScheduledPosts muestra algo a esa hora, usa la siguiente hora libre).
+- Metricool `createScheduledPost`, UNA llamada por video: `blogId 8288543`, `autoPublish true`, `media` = enlace anterior, fecha = hoy a las 14:00 (primer video) o a las 20:00 (segundo video), America/Santo_Domingo. Antes, `getScheduledPosts` del día: si ya hay algo programado a esa hora, usa la siguiente hora libre.
   - `providers` = facebook, instagram, tiktok (NUNCA youtube).
   - `facebookData` = {type "REEL", title = gancho corto con 1–2 emojis}
   - `instagramData` = {type "REEL", showReelOnFeed true, isAiGenerated true}
@@ -67,5 +68,9 @@ Respirar parece algo automático... hasta que tus propias vías aéreas se cierr
   Estructura: frase gancho que contradice lo cotidiano + 2 emojis · explicación de lo que pasa dentro (1–2 frases) · pregunta personal para comentarios · línea en blanco · 5 hashtags (#anatomiahumana + 2–3 del tema + #cuerpohumano o #medicina).
 - El contenido es animación generada con IA: se declara como tal en Instagram y TikTok (isAiGenerated / isAigc = true).
 
-## 5. Aviso al usuario
-Al terminar, PushNotification con: tema, sistema del cuerpo, hora de publicación, redes y el `plannerUrl` de Metricool, más los créditos de ElevenLabs que quedan. Si algo falla (créditos, ElevenLabs, GitHub, Metricool o una red), no publiques nada a medias y explica qué falló y qué debe hacer el usuario.
+## 6. Sin créditos suficientes
+- Si al empezar no alcanza para ningún video, no generes nada. Mira el archivo `medlogicos/sin_creditos.txt`: si ya contiene el mes actual (AAAA-MM), termina en silencio; si no, escribe en él el mes actual (commit y push) y envía un aviso corto: "Se acabaron los créditos de ElevenLabs de este mes; los videos de MedLogicos se reanudan cuando se recarguen".
+- Si alcanza para uno solo, haz y programa solo el de las 20:00 y dilo en el aviso.
+
+## 7. Aviso al usuario
+Al terminar, un mensaje corto en español con, por cada video: tema, sistema del cuerpo, título, hora de publicación, redes y el `plannerUrl` de Metricool; al final, los créditos de ElevenLabs que quedan. Si algo falla (créditos, ElevenLabs, GitHub, Metricool o una red), no publiques nada a medias y explica qué falló y qué debe hacer el usuario.
