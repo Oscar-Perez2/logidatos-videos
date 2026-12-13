@@ -5,7 +5,7 @@ Versión del 13-dic-2026. Este documento es la fuente de verdad del proceso de M
 
 ## Resumen
 - **Frecuencia:** 2 videos al día, **de lunes a viernes**: uno a las **14:00** y otro a las **20:00** (America/Santo_Domingo). Sábado y domingo no se publica.
-- **Redes (Metricool, marca MedLogicos, blogId 8288543):** Facebook (Reel), Instagram (Reel), TikTok y YouTube (Short; el canal de YouTube conectado en la marca, UCesEFKWAp_bhHf0ioJGakXA).
+- **Redes (Metricool, marca MedLogicos, blogId 8288543):** Facebook (Reel), Instagram (Reel), TikTok y YouTube (Short) SOLO en el canal de YouTube de MedLogicos. El canal UCesEFKWAp_bhHf0ioJGakXA NO es de MedLogicos: nunca publiques ahí.
 - **Video:** generado COMPLETO en ElevenLabs con **Gemini Omni Flash 1.2** (`gemini-omni-1.2-flash`), **9:16, 360p, 15 s**, voz en off integrada (la genera el propio modelo). Después se **escala a 720×1280** con ffmpeg antes de publicar. Nada de música aparte, subtítulos ni edición en código.
 - **Prompt:** el video SIEMPRE sigue `medlogicos/PROMPT_VIRAL.md` (el prompt del usuario: anatomía hiperrealista 100 % opaca, cambio de plano cada 1,5–2,5 s, estructura gancho/contexto/mecanismo/revelación, voz de 30–38 palabras, precisión científica).
 - **Créditos:** cada video de 15 s en 360p cuesta ~2 150 créditos de ElevenLabs (~1 076 mientras dure el 50 % de descuento del conector). Los créditos se recargan alrededor del día 1 de cada mes.
@@ -54,7 +54,7 @@ ffmpeg -y -i entrada_360p.mp4 -vf "scale=720:1280:flags=lanczos" -c:v libx264 -p
 - Rama `videos`: copia el mp4 de 720p a `medlogicos/videos/`, agrega una línea en la sección "Publicados por la tarea automática" de `medlogicos_temas.md` (fecha · hora · sistema · tema · archivo) y quítalo de la lista de ideas si estaba ahí; commit y push.
 - Enlace público: `https://raw.githubusercontent.com/Oscar-Perez2/logidatos-videos/videos/medlogicos/videos/<archivo>.mp4`
 - Metricool `createScheduledPost`, UNA llamada por video: `blogId 8288543`, `autoPublish true`, `media` = enlace anterior, fecha = hoy a las 14:00 (primer video) o a las 20:00 (segundo video), America/Santo_Domingo. Antes, `getScheduledPosts` del día: si ya hay algo programado a esa hora, usa la siguiente hora libre.
-  - `providers` = facebook, instagram, tiktok, youtube.
+  - `providers` = facebook, instagram, tiktok, y youtube SOLO si `getBrandSettings` muestra en la marca 8288543 un `youtubeData` distinto de UCesEFKWAp_bhHf0ioJGakXA (el canal correcto de MedLogicos ya conectado). Si sigue siendo UCesEFKWAp_bhHf0ioJGakXA, no incluyas youtube ni youtubeData.
   - `facebookData` = {type "REEL", title = gancho corto con 1–2 emojis}
   - `instagramData` = {type "REEL", showReelOnFeed true, isAiGenerated true}
   - `tiktokData` = {privacyOption "PUBLIC_TO_EVERYONE", title = el mismo título, isAigc true}
