@@ -40,14 +40,14 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 - Digestivo · Cálculos en la vesícula tapando el conducto cístico (generado por Claude el 13-dic-2026 con PROMPT_VIRAL)
 
 ### Publicados por la tarea automática (desde el 14-dic-2026)
+- 2026-12-14 · 14:00 · Piel · Cómo se forma un grano (poro tapado, bacterias, glóbulos blancos y pus) · medlogicos/videos/MedLogicos_2026-12-14_1400_grano.mp4
+- 2026-12-14 · 20:00 · Respiratorio · Por qué roncas (paladar blando y lengua relajados, vía aérea estrecha que vibra) · medlogicos/videos/MedLogicos_2026-12-14_2000_ronquido.mp4
 
 ## Ideas pendientes (usar primero; quitar de aquí al usarlas)
-- Piel · Cómo se forma un grano (poro tapado, infección y pus)
 - Digestivo · La úlcera estomacal (el ácido come la pared del estómago)
 - Digestivo · Hígado sano vs. hígado graso
 - Sangre/Piel · El moretón (capilares rotos; morado → verde → amarillo)
 - Cardiovascular · Las várices (válvulas de las venas que fallan)
-- Respiratorio · Por qué roncas (paladar blando que vibra y vía aérea que se cierra)
 - Musculoesquelético · El cuello por mirar el celular (peso sobre la columna)
 - Musculoesquelético · Qué le hace el tacón alto al pie
 - Musculoesquelético · El juanete (el hueso se desvía con los años)
