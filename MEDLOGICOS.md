@@ -1,6 +1,6 @@
 # Cómo se produce y publica cada Reel de MedLogicos
 
-Versión del 13-dic-2026. Este documento es la fuente de verdad del proceso de MedLogicos y reemplaza cualquier versión o nota anterior.
+Versión del 14-dic-2026 (nuevo estilo visual obligatorio en la sección 2). Este documento es la fuente de verdad del proceso de MedLogicos y reemplaza cualquier versión o nota anterior.
 (LogiDatos tiene su propio proceso en `PIPELINE.md` y no se mezcla con este.)
 
 ## Resumen
@@ -18,10 +18,25 @@ Versión del 13-dic-2026. Este documento es la fuente de verdad del proceso de M
 - Verificar los datos con búsqueda web en fuentes médicas confiables (MedlinePlus, Mayo Clinic, Cleveland Clinic, NHS, OMS, CDC, revistas). Nada inventado, alarmista o falso; nada de dosis ni tratamientos.
 
 ## 2. Prompt de video
-Lee `medlogicos/PROMPT_VIRAL.md` completo y cumple todas sus reglas. Escribe el prompt para Omni en inglés, con la voz en off en español entre comillas, con esta estructura (ejemplo real que funcionó bien, cálculos en la vesícula):
+
+### Estilo visual obligatorio (pedido del usuario el 14-dic-2026, para TODOS los videos)
+Referencia: `medlogicos/referencia/estilo_anatomia_referencia.mp4` (antebrazo y mano: huesos, músculos y tendones), pero con **fondo oscuro** en lugar del fondo azul del ejemplo. Este estilo manda sobre cualquier otra descripción visual (incluida la de PROMPT_VIRAL.md donde choquen):
+- Anatomía **aislada**, como un modelo anatómico 3D premium que flota solo en el encuadre: sin cuerpo alrededor, sin piel encima (salvo que el tema sea la piel), sin objetos ni decorado.
+- 100 % sólida y opaca: hueso marfil mate con textura porosa fina, músculo rojo profundo con fibras estriadas finas y visibles, tendones y ligamentos blanco perlado satinado, órganos con su color anatómico natural y **brillo satinado suave** (no chorreando, no plástico, no caricatura).
+- Fondo oscuro carbón/casi negro, liso, con viñeta suave; luz de estudio suave y difusa con un contraluz (rim light) que separa la anatomía del fondo; poca profundidad de campo con desenfoque suave y cambios de foco.
+- Cámara: órbitas fluidas continuas y acercamientos suaves alrededor de la estructura, con un cambio de ángulo o escala cada 1,5–2,5 s (por órbita o corte limpio); nada estático.
+- Cuando el tema necesite ver por dentro (un poro, un vaso, una articulación), mostrar la estructura aislada y cortada limpiamente, con el mismo acabado.
+
+El primer párrafo del prompt SIEMPRE es este bloque de estilo (cambia solo la paleta del tema):
 
 ```
-Cinematic documentary-grade hyperrealistic 3D medical animation, 100% solid opaque anatomy with real mass: NO transparency, no hologram, no glass, no translucent plastic, no glowing x-ray, no wireframe, no neon silhouettes. Real biological textures: wet glossy specular highlights, visible capillaries, fat, organic imperfections. Natural anatomical palette (deep reds, organic pinks, olive-green bile, yellowish stones) against a dark cinematic background, volumetric studio lighting, macro bokeh, high contrast. Extreme dynamism: a new shot, angle or scale every 1.5-2.5 seconds, macro push-ins, fluid orbits, fast cuts; no static or slow shots.
+Premium hyperrealistic 3D medical animation in the style of a high-end anatomical model: clean, isolated anatomy floating alone in frame against a smooth deep charcoal, almost black background with a soft vignette; no surrounding body, no skin over it, no props, no clutter. 100% solid opaque anatomy with real mass: NO transparency, no hologram, no glass, no translucent plastic, no glowing x-ray, no wireframe, no neon silhouettes, no cartoon look. Ultra-detailed realistic materials: matte ivory bone with fine porous texture, deep red muscle with fine visible striated fibers, pearly white satin tendons and ligaments, organs in their natural anatomical colors with a soft satin sheen (not dripping wet, not plastic). Soft diffuse studio key light with a gentle rim light separating the anatomy from the dark background, shallow depth of field with smooth focus pulls. Dynamic camera: smooth continuous orbits and push-ins around the isolated anatomy, a new angle or scale every 1.5-2.5 seconds through a fluid orbit or a clean cut; no static shots.
+```
+
+Después vienen los tramos de tiempo, la voz en off y el sonido. Lee `medlogicos/PROMPT_VIRAL.md` completo y cumple el resto de sus reglas. Escribe el prompt para Omni en inglés, con la voz en off en español entre comillas, con esta estructura (ejemplo de cálculos en la vesícula, ya con el estilo nuevo):
+
+```
+Premium hyperrealistic 3D medical animation in the style of a high-end anatomical model: clean, isolated anatomy floating alone in frame against a smooth deep charcoal, almost black background with a soft vignette; no surrounding body, no skin over it, no props, no clutter. 100% solid opaque anatomy with real mass: NO transparency, no hologram, no glass, no translucent plastic, no glowing x-ray, no wireframe, no neon silhouettes, no cartoon look. Ultra-detailed realistic materials: deep red-brown liver with a soft satin sheen, olive-green gallbladder and bile ducts, rough yellowish faceted stones (not dripping wet, not plastic). Soft diffuse studio key light with a gentle rim light separating the anatomy from the dark background, shallow depth of field with smooth focus pulls. Dynamic camera: smooth continuous orbits and push-ins around the isolated anatomy, a new angle or scale every 1.5-2.5 seconds through a fluid orbit or a clean cut; no static shots.
 0-2s HOOK: extreme macro of a rough, faceted yellow gallstone rotating, wet and glistening.
 2-6s CONTEXT: fast orbit around a solid pear-shaped gallbladder tucked under the glossy liver, filled with green bile; cut inside to several stones resting in the bile.
 6-12s MECHANISM: one stone is pushed into the narrow cystic duct and wedges in, blocking it; the gallbladder wall squeezes and contracts hard against the blockage, the wall tenses and swells; quick cuts between the whole organ and a macro of the stuck stone.
@@ -48,7 +63,7 @@ Reglas:
 ffmpeg -y -i entrada_360p.mp4 -vf "scale=720:1280:flags=lanczos" -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart MedLogicos_AAAA-MM-DD_HHMM_tema.mp4
 ```
 - Verifica con ffprobe que salga 720×1280 y con audio.
-- Extrae 6–8 cuadros repartidos por el video y míralos: anatomía opaca (no transparente), que se vea la acción del tema, sin texto, logos ni marcas de agua, nada anatómicamente absurdo durante varios segundos. Si sale mal, no publiques ese video y avisa (no regeneres sin permiso del usuario).
+- Extrae 6–8 cuadros repartidos por el video y míralos: estilo de la referencia (anatomía aislada tipo modelo anatómico sobre fondo oscuro), anatomía opaca (no transparente), que se vea la acción del tema, sin texto, logos ni marcas de agua, nada anatómicamente absurdo durante varios segundos. Si sale mal, no publiques ese video y avisa (no regeneres sin permiso del usuario).
 
 ## 5. Publicación
 - Rama `videos`: copia el mp4 de 720p a `medlogicos/videos/`, agrega una línea en la sección "Publicados por la tarea automática" de `medlogicos_temas.md` (fecha · hora · sistema · tema · archivo) y quítalo de la lista de ideas si estaba ahí; commit y push.

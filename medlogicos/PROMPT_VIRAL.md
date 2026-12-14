@@ -26,6 +26,7 @@ Si no te indico un tema específico, elige libremente cualquier tema médico fas
 * Medicina sorprendente: fenómenos poco conocidos, reacciones extremas del cuerpo y desmentido de mitos médicos.
 
 3. ESTILO VISUAL OBLIGATORIO (ANATOMÍA HIPERREALISTA NO TRANSPARENTE)
+* REFERENCIA (14-dic-2026, para todos los videos): anatomía aislada como un modelo anatómico 3D premium, igual que `medlogicos/referencia/estilo_anatomia_referencia.mp4`, pero sobre FONDO OSCURO. Hueso marfil mate, músculo rojo con fibras finas, tendones blanco perlado, brillo satinado suave (no chorreante), luz de estudio suave con contraluz y fondo desenfocado. El bloque de estilo exacto está en la sección 2 de `MEDLOGICOS.md` y manda donde haya choque con lo de abajo.
 * CERO TRANSPARENCIAS: todos los órganos, tejidos, músculos, piel, huesos y vasos sanguíneos deben ser completamente sólidos, opacos y con masa real.
 * PROHIBIDO estrictamente el aspecto de hologramas, cristal, plástico translúcido, rayos X brillantes, mallas digitales (wireframe) o siluetas neón transparentes.
 * Texturas biológicas reales: humedad superficial, brillo húmedo natural (specular highlights), fibras musculares definidas, capilares visibles, grasa, cartílago y tejidos con imperfecciones orgánicas auténticas.
