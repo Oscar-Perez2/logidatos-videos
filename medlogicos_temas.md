@@ -42,12 +42,12 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 ### Publicados por la tarea automática (desde el 14-dic-2026)
 - 2026-12-14 · 14:00 · Piel · Cómo se forma un grano (poro tapado, bacterias, glóbulos blancos y pus) · medlogicos/videos/MedLogicos_2026-12-14_1400_grano.mp4
 - 2026-12-14 · 20:00 · Respiratorio · Por qué roncas (paladar blando y lengua relajados, vía aérea estrecha que vibra) · medlogicos/videos/MedLogicos_2026-12-14_2000_ronquido.mp4
+- 2026-12-15 · 14:00 · Digestivo · La úlcera estomacal (H. pylori o analgésicos debilitan el moco y el ácido corroe la pared) · medlogicos/videos/MedLogicos_2026-12-15_1400_ulcera.mp4
+- 2026-12-15 · 20:00 · Cardiovascular · Las várices (válvulas de las venas que fallan, la sangre retrocede y estira la vena) · medlogicos/videos/MedLogicos_2026-12-15_2000_varices.mp4
 
 ## Ideas pendientes (usar primero; quitar de aquí al usarlas)
-- Digestivo · La úlcera estomacal (el ácido come la pared del estómago)
 - Digestivo · Hígado sano vs. hígado graso
 - Sangre/Piel · El moretón (capilares rotos; morado → verde → amarillo)
-- Cardiovascular · Las várices (válvulas de las venas que fallan)
 - Musculoesquelético · El cuello por mirar el celular (peso sobre la columna)
 - Musculoesquelético · Qué le hace el tacón alto al pie
 - Musculoesquelético · El juanete (el hueso se desvía con los años)
