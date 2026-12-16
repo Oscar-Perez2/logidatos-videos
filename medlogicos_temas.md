@@ -44,9 +44,10 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 - 2026-12-14 · 20:00 · Respiratorio · Por qué roncas (paladar blando y lengua relajados, vía aérea estrecha que vibra) · medlogicos/videos/MedLogicos_2026-12-14_2000_ronquido.mp4
 - 2026-12-15 · 14:00 · Digestivo · La úlcera estomacal (H. pylori o analgésicos debilitan el moco y el ácido corroe la pared) · medlogicos/videos/MedLogicos_2026-12-15_1400_ulcera.mp4
 - 2026-12-15 · 20:00 · Cardiovascular · Las várices (válvulas de las venas que fallan, la sangre retrocede y estira la vena) · medlogicos/videos/MedLogicos_2026-12-15_2000_varices.mp4
+- 2026-12-16 · 14:00 · Nervioso · El túnel carpiano (tejidos inflamados estrechan el túnel y aplastan el nervio mediano) · medlogicos/videos/MedLogicos_2026-12-16_1400_tunel_carpiano.mp4
+- 2026-12-16 · 20:00 · Digestivo · Hígado sano vs. hígado graso (grasa > 5 % del peso del hígado, se agranda y amarillea; reversible en etapas tempranas) · medlogicos/videos/MedLogicos_2026-12-16_2000_higado_graso.mp4
 
 ## Ideas pendientes (usar primero; quitar de aquí al usarlas)
-- Digestivo · Hígado sano vs. hígado graso
 - Sangre/Piel · El moretón (capilares rotos; morado → verde → amarillo)
 - Musculoesquelético · El cuello por mirar el celular (peso sobre la columna)
 - Musculoesquelético · Qué le hace el tacón alto al pie
@@ -56,7 +57,6 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 - Reproductor · Cómo se mueven los órganos de la mamá en el embarazo
 - Oído · El volumen alto de los audífonos y las células ciliadas del oído
 - Oído · El tapón de cera (y por qué el cotonete lo empuja más adentro)
-- Nervioso · El túnel carpiano (nervio mediano aplastado en la muñeca)
 - Piel · La calvicie (el folículo se encoge)
 - Respiratorio · La sinusitis (senos de la cara llenos de moco)
 - Piel · La ampolla (capas de la piel que se separan)
