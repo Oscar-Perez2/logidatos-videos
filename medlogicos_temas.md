@@ -46,9 +46,10 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 - 2026-12-15 · 20:00 · Cardiovascular · Las várices (válvulas de las venas que fallan, la sangre retrocede y estira la vena) · medlogicos/videos/MedLogicos_2026-12-15_2000_varices.mp4
 - 2026-12-16 · 14:00 · Nervioso · El túnel carpiano (tejidos inflamados estrechan el túnel y aplastan el nervio mediano) · medlogicos/videos/MedLogicos_2026-12-16_1400_tunel_carpiano.mp4
 - 2026-12-16 · 20:00 · Digestivo · Hígado sano vs. hígado graso (grasa > 5 % del peso del hígado, se agranda y amarillea; reversible en etapas tempranas) · medlogicos/videos/MedLogicos_2026-12-16_2000_higado_graso.mp4
+- 2026-12-17 · 14:00 · Sangre/Piel · El moretón (se rompen capilares bajo la piel, la sangre sale a los tejidos; morado → verde → amarillo al degradarse la hemoglobina) · medlogicos/videos/MedLogicos_2026-12-17_1400_moreton.mp4
+- 2026-12-17 · 20:00 · Musculoesquelético · Rodilla sana vs. rodilla con artrosis (el cartílago se desgasta y agrieta, hueso contra hueso y espolones óseos) · medlogicos/videos/MedLogicos_2026-12-17_2000_artrosis_rodilla.mp4
 
 ## Ideas pendientes (usar primero; quitar de aquí al usarlas)
-- Sangre/Piel · El moretón (capilares rotos; morado → verde → amarillo)
 - Musculoesquelético · El cuello por mirar el celular (peso sobre la columna)
 - Musculoesquelético · Qué le hace el tacón alto al pie
 - Musculoesquelético · El juanete (el hueso se desvía con los años)
@@ -60,4 +61,3 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 - Piel · La calvicie (el folículo se encoge)
 - Respiratorio · La sinusitis (senos de la cara llenos de moco)
 - Piel · La ampolla (capas de la piel que se separan)
-- Musculoesquelético · Rodilla sana vs. rodilla con artrosis
