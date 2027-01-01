@@ -1,14 +1,14 @@
 # Cómo se produce y publica cada Reel de MedLogicos
 
-Versión del 1-ene-2027 (NUEVO FORMATO pedido por el usuario: 10 s, plano único continuo, fondo oscuro de estudio clínico, con narración al estilo del video de referencia de la uña encarnada; ver sección 2). Este documento es la fuente de verdad del proceso de MedLogicos y reemplaza cualquier versión o nota anterior, incluido el estilo de fondo azul claro del 14-dic-2026.
+Versión del 1-ene-2027 (NUEVO FORMATO pedido por el usuario: 15 s, plano único continuo, fondo oscuro de estudio clínico, con narración al estilo del video de referencia de la uña encarnada; ver sección 2). Este documento es la fuente de verdad del proceso de MedLogicos y reemplaza cualquier versión o nota anterior, incluido el estilo de fondo azul claro del 14-dic-2026.
 (LogiDatos tiene su propio proceso en `PIPELINE.md` y no se mezcla con este.)
 
 ## Resumen
 - **Frecuencia:** 2 videos al día, **de lunes a viernes**: uno a las **14:00** y otro a las **20:00** (America/Santo_Domingo). Sábado y domingo no se publica.
 - **Redes (Metricool, marca MedLogicos, blogId 8288543):** Facebook (Reel), Instagram (Reel), TikTok y YouTube (Short, canal @MedLogicos, UCesEFKWAp_bhHf0ioJGakXA).
-- **Video:** generado COMPLETO en ElevenLabs con **Gemini Omni Flash 1.2** (`gemini-omni-1.2-flash`), **9:16, 360p, 10 s**, un solo plano continuo, con **narración integrada** en español latino al estilo de la referencia (la genera el propio modelo) y diseño sonoro ambiental de fondo. Después se **escala a 720×1280** con ffmpeg antes de publicar. Nada de música aparte, subtítulos ni edición en código.
+- **Video:** generado COMPLETO en ElevenLabs con **Gemini Omni Flash 1.2** (`gemini-omni-1.2-flash`), **9:16, 360p, 15 s**, un solo plano continuo, con **narración integrada** en español latino al estilo de la referencia (la genera el propio modelo) y diseño sonoro ambiental de fondo. Después se **escala a 720×1280** con ffmpeg antes de publicar. Nada de música aparte, subtítulos ni edición en código.
 - **Prompt:** SIEMPRE con la plantilla de la sección 2 (basada en los dos prompts de ejemplo que dio el usuario el 1-ene-2027). `medlogicos/PROMPT_VIRAL.md` sigue valiendo para la temática y la precisión científica, pero donde choque con este documento (duración, cortes de plano, narración, fondo) manda este documento.
-- **Créditos:** cada video de 10 s en 360p cuesta ~1 436 créditos de ElevenLabs. Los créditos (~121 000) se recargan alrededor del día 1 de cada mes.
+- **Créditos:** cada video de 15 s en 360p cuesta ~2 151 créditos de ElevenLabs (2 videos diarios ≈ 95 000 al mes; el usuario eligió 15 s y 2 al día el 1-ene-2027). Los créditos (~121 000) se recargan alrededor del día 1 de cada mes.
 - **Registro de temas:** `medlogicos_temas.md` (no repetir nunca un tema).
 
 ## 1. Temas (dos por día)
@@ -20,7 +20,7 @@ Versión del 1-ene-2027 (NUEVO FORMATO pedido por el usuario: 10 s, plano único
 ## 2. Prompt de video (formato nuevo, 1-ene-2027)
 
 ### Estilo obligatorio
-- **10 segundos, UN SOLO PLANO CONTINUO** (single shot): nada de cortes; la cámara puede moverse suave (seguir un flujo, inclinarse, acercarse) pero sin cortar.
+- **15 segundos, UN SOLO PLANO CONTINUO** (single shot): nada de cortes; la cámara puede moverse suave (seguir un flujo, inclinarse, acercarse) pero sin cortar.
 - **Macro extremo en corte frontal (cross-section)** de un modelo 3D del cuerpo humano **sólido y vivo**, sobre **fondo oscuro de estudio clínico**.
 - La primera parte muestra la estructura sana y clara (nombrando cada estructura y su material: hueso, cartílago, músculo, órgano…); luego ocurre UNA acción principal, progresiva y muy visible, que termina en el estado final del fenómeno al cierre del plano.
 - Luz de estudio de alto contraste con contraluz (rim light), brillos especulares húmedos, render científico limpio, anatomía sólida NO transparente.
@@ -31,20 +31,20 @@ Versión del 1-ene-2027 (NUEVO FORMATO pedido por el usuario: 10 s, plano único
 Transcripción del video de referencia (uña encarnada, ~20 s):
 > "¡Esta pequeña esquina de tu uña puede convertirse en una pesadilla! Cuando cortas demasiado los bordes, la uña puede crecer y clavarse en tu propia piel. Tu cuerpo reacciona con inflamación, enrojecimiento y dolor. Y si las bacterias entran en la herida, puede aparecer una infección. ¿Alguna vez te ha pasado?"
 
-Reglas de la narración (videos de 10 s):
-- Entre **22 y 27 palabras** en total (cuéntalas): a ese ritmo llenan los 10 s sin atropellarse.
+Reglas de la narración (videos de 15 s):
+- Entre **30 y 38 palabras** en total (cuéntalas): a ese ritmo llenan los 15 s sin atropellarse ni dejar silencios.
 - Estructura: **gancho exclamativo** que señala algo pequeño o cotidiano y promete algo dramático ("¡Este… puede convertirse en…!") → **causa** en palabras simples ("Cuando…") → **lo que pasa o lo que hace tu cuerpo** (si cabe, una enumeración de tres: "inflamación, enrojecimiento y dolor") → **pregunta personal corta** de cierre ("¿Alguna vez te ha pasado?", "¿Te ha pasado?", "¿A ti te pasa?").
 - Siempre en segunda persona (tu uña, tu cuerpo, tu rodilla), palabras cotidianas, datos exactos; la narración describe lo que se ve en ese momento del plano.
 
-Ejemplo con el formato nuevo (rodilla; 27 palabras):
-> "¡Tu rodilla tiene un cojín que se gasta! Con los años, el cartílago se agrieta y se desprende, hasta que queda hueso contra hueso. ¿Te ha pasado?"
+Ejemplo con el formato nuevo (rodilla; 35 palabras):
+> "¡Tu rodilla tiene un cojín que se puede gastar! Con los años y el peso, el cartílago se agrieta y se desprende en pedacitos, hasta que queda hueso contra hueso. ¿Alguna vez te ha pasado?"
 
 ### Plantilla (en inglés; cambia solo lo que está entre < >)
 ```
-Vertical 9:16 format, 1080x1920 resolution, clean educational 3D anatomical simulation, 10 seconds continuous single-shot duration. Extreme macro front cross-section of a solid, living 3D human <estructura> against a dark clinical studio background, clearly showing <estructuras sanas con su color y material>. <Acción principal, progresiva, con verbos visuales, hasta el estado final al cierre del plano; movimiento suave de cámara si ayuda>. High-contrast studio rim lighting, wet specular highlights, clean scientific 3D rendering, solid non-transparent anatomy. Integrated voice-over, energetic and expressive male narrator in neutral Latin American Spanish, conversational viral-explainer tone, fast continuous pace with no dead silences, perfectly synced to the action: "<narración de 22–27 palabras>" Subtle ambient sound design of <sonidos del fenómeno> under the voice. No music with lyrics, no text, no subtitles, no labels, no logos, no watermarks.
+Vertical 9:16 format, 1080x1920 resolution, clean educational 3D anatomical simulation, 15 seconds continuous single-shot duration. Extreme macro front cross-section of a solid, living 3D human <estructura> against a dark clinical studio background, clearly showing <estructuras sanas con su color y material>. <Acción principal, progresiva, con verbos visuales, hasta el estado final al cierre del plano; movimiento suave de cámara si ayuda>. High-contrast studio rim lighting, wet specular highlights, clean scientific 3D rendering, solid non-transparent anatomy. Integrated voice-over, energetic and expressive male narrator in neutral Latin American Spanish, conversational viral-explainer tone, fast continuous pace with no dead silences, perfectly synced to the action: "<narración de 30–38 palabras>" Subtle ambient sound design of <sonidos del fenómeno> under the voice. No music with lyrics, no text, no subtitles, no labels, no logos, no watermarks.
 ```
 
-### Ejemplos del usuario (1-ene-2027) — así debe quedar la parte VISUAL (al final se reemplaza "no voiceover, no speech…" por la línea de narración de la plantilla)
+### Ejemplos del usuario (1-ene-2027) — así debe quedar la parte VISUAL (al final se reemplaza "no voiceover, no speech…" por la línea de narración de la plantilla, y "10 seconds" por "15 seconds")
 ```
 Vertical 9:16 format, 1080x1920 resolution, clean educational 3D anatomical simulation, 10 seconds continuous single-shot duration. Extreme macro front cross-section of a solid, living 3D human knee joint model against a dark clinical studio background, clearly showing the upper femur bone and lower tibia bone smoothly coated with thick, glossy, pearly-white protective cartilage cushions gliding effortlessly over each other as the knee bends gently. As the joint flexes repeatedly under load, the smooth protective cartilage layer gradually thins out, loses its shine, develops fine surface cracks, and steadily flakes away in tiny drifting fragments, eroding until rough, porous bare bone surfaces are exposed directly facing each other by the end of the shot. High-contrast studio rim lighting, wet specular highlights, clean scientific 3D rendering, solid non-transparent anatomy, subtle ambient sound design of smooth gliding shifting to soft dry crackling and delicate surface erosion, no voiceover, no speech, no text, no subtitles, no labels, no watermarks.
 ```
@@ -59,13 +59,13 @@ Reglas:
 - Termina SIEMPRE con la línea de luz/render, la narración entre comillas, el diseño sonoro y "No music with lyrics, no text, no subtitles, no labels, no logos, no watermarks."
 
 ## 3. Generación en ElevenLabs (conector), un video a la vez
-1. `account_get_usage`: créditos disponibles = character_limit − character_count. Si quedan menos de ~1 500, NO generes ese video (ver sección 6).
+1. `account_get_usage`: créditos disponibles = character_limit − character_count. Si quedan menos de ~2 200, NO generes ese video (ver sección 6).
 2. `creative_generate_video` con `model_id = gemini-omni-1.2-flash`, el prompt y `estimate_only = true` (crea el flow y el nodo sin cobrar).
-3. `creative_update_node` en ese flow/nodo con `model_parameters = {"aspect_ratio": "9:16", "resolution": "360p", "duration_secs": 10}` y `label = "MedLogicos – <tema> – <fecha>"`.
-4. `creative_run_flow_nodes` con `estimate_only = true` → debe dar ~1 436 créditos. Si da mucho más (p. ej. > 2 000), revisa los parámetros antes de seguir.
+3. `creative_update_node` en ese flow/nodo con `model_parameters = {"aspect_ratio": "9:16", "resolution": "360p", "duration_secs": 15}` y `label = "MedLogicos – <tema> – <fecha>"`.
+4. `creative_run_flow_nodes` con `estimate_only = true` → debe dar ~2 151 créditos. Si da mucho más (p. ej. > 3 000), revisa los parámetros antes de seguir.
 5. `creative_run_flow_nodes` (sin estimate) UNA sola vez. Nunca repitas la llamada para "reintentar": cobra otra vez.
 6. Espera ~2–3 minutos (sleep) y pide el resultado con `creative_get_generations` (flow_id + generation_id, que es la clave de `credit_costs` en la respuesta); si aún no está "completed", espera otro minuto y vuelve a pedirlo. Si falla, no publiques ese video y avisa.
-7. Descarga el mp4 (`full_res_url`) con curl y verifica con `ffprobe`: 360×640, 9–11 s, con pista de audio.
+7. Descarga el mp4 (`full_res_url`) con curl y verifica con `ffprobe`: 360×640, 14–16 s, con pista de audio.
 
 ## 4. Escalado a 720p y revisión
 ```
