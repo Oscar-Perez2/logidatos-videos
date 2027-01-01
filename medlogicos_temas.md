@@ -50,9 +50,9 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 - 2026-12-17 · 14:00 · Sangre/Piel · El moretón (se rompen capilares bajo la piel, la sangre sale a los tejidos; morado → verde → amarillo al degradarse la hemoglobina) · medlogicos/videos/MedLogicos_2026-12-17_1400_moreton.mp4
 - 2026-12-17 · 20:00 · Musculoesquelético · Rodilla sana vs. rodilla con artrosis (el cartílago se desgasta y agrieta, hueso contra hueso y espolones óseos) · medlogicos/videos/MedLogicos_2026-12-17_2000_artrosis_rodilla.mp4
 - 2027-01-01 · 14:00 · Oído · El tapón de cera (la mandíbula empuja la cera hacia afuera; el cotonete la compacta hacia el tímpano) · medlogicos/videos/MedLogicos_2027-01-01_1400_tapon_cera.mp4
+- 2027-01-01 · 14:50 · Musculoesquelético · El cuello por mirar el celular (la cabeza ~5 kg; inclinada a 60° la columna carga ~27 kg; discos comprimidos y músculos tensos) — primer video con el formato nuevo y la voz de Fernando Martínez · medlogicos/videos/MedLogicos_2027-01-01_1450_cuello_celular.mp4
 
 ## Ideas pendientes (usar primero; quitar de aquí al usarlas)
-- Musculoesquelético · El cuello por mirar el celular (peso sobre la columna)
 - Musculoesquelético · Qué le hace el tacón alto al pie
 - Musculoesquelético · El juanete (el hueso se desvía con los años)
 - Respiratorio · Cómo se forman las flemas en los bronquios con un resfriado
