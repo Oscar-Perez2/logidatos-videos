@@ -23,7 +23,8 @@ Versión del 1-ene-2027, tarde (pedido del usuario tras ver el video del cuello:
 ### Lo que quiere el usuario (manda sobre todo lo demás)
 - **Movimiento todo el tiempo** y **entretenimiento**: nada de tomas quietas ni de un solo plano lento.
 - **Lo que se ve va acorde con lo que se está explicando**: cada frase de la voz tiene su propia escena que muestra exactamente eso, en esos segundos.
-- **Diferentes escenas y situaciones**: se mezclan situaciones cotidianas (una persona haciendo la acción que causa el problema: mirando el celular, comiendo, corriendo, cortándose las uñas…), zooms dramáticos que entran al cuerpo, el mecanismo en anatomía 3D y el resultado o la consecuencia.
+- **Diferentes escenas y situaciones**: se mezclan situaciones cotidianas (la acción que causa el problema: mirar el celular, comer, correr, cortarse las uñas…), zooms dramáticos que entran al cuerpo, el mecanismo en anatomía 3D y el resultado o la consecuencia.
+- **NUNCA personas reales ni ambientes reales** (pedido del usuario el 1-ene-2027 tras ver el video del cuello): quien hace la acción es un **modelo anatómico 3D** (un esqueleto marfil o una figura de sistema muscular rojo con fibras visibles) que se mueve y actúa como una persona. Se valen objetos sueltos de la situación (un sofá, un celular, un plato, unos tenis), pero SIEMPRE sobre el mismo **fondo oscuro de estudio clínico**, sin habitaciones, calles ni paisajes.
 
 ### Narración (estilo del video de referencia)
 Transcripción del video de referencia (uña encarnada, ~20 s):
@@ -43,14 +44,14 @@ Imprime un tramo por frase (p. ej. `0.0-3.2s`, `3.2-5.4s`…), ya con el desfase
 
 ### Estilo visual
 - Animación 3D **hiperrealista y cinematográfica**, muy dinámica: la cámara SIEMPRE se mueve (órbitas rápidas, travellings, push-ins, zooms que atraviesan la piel y entran al cuerpo, seguimiento de lo que fluye o se mueve). Cortes limpios o transiciones rápidas entre escenas.
-- Escenas de **situación cotidiana**: persona adulta realista y genérica en un lugar cotidiano, luz cálida natural; la acción que causa el problema se ve clarísima.
-- Escenas de **anatomía**: órganos, huesos, músculos y tejidos 100 % sólidos y opacos (nada de transparencias, hologramas, rayos X ni wireframe), brillos húmedos, luz de alto contraste con contraluz, fondo oscuro de estudio clínico o el interior del cuerpo.
+- Escenas de **situación cotidiana**: un esqueleto 3D o una figura de sistema muscular actuando como persona (sentado, mirando el celular, comiendo…), con los objetos mínimos de la situación, sobre fondo oscuro de estudio clínico; la acción que causa el problema se ve clarísima. Sin personas reales, caras humanas, piel ni ambientes reales.
+- Escenas de **anatomía**: órganos, huesos, músculos y tejidos 100 % sólidos y opacos (nada de transparencias, hologramas, rayos X ni wireframe), brillos húmedos, luz de alto contraste con contraluz, fondo oscuro de estudio clínico o el interior del cuerpo. Todo el video comparte el mismo fondo oscuro de estudio.
 - Se valen **metáforas visuales** claras y entretenidas cuando ayudan a entender (p. ej. pesas de hierro apilándose sobre la cabeza para mostrar el peso extra), sin números ni letras.
 - Sin voz ni habla en el video, sin texto, subtítulos, etiquetas, logos ni marcas de agua.
 
 ### Plantilla (en inglés; una línea por escena con los tramos de `tiempos_voz.py`)
 ```
-Vertical 9:16 format, 1080x1920 resolution, dynamic cinematic hyperrealistic 3D medical animation, 15 seconds, a fast-paced sequence of <N> distinct scenes joined by clean hard cuts and swift camera transitions; the camera is always moving (fast orbits, tracking shots, push-ins, dramatic zooms diving through the skin into the body). Everyday scenes show a realistic generic adult in a natural, warmly lit setting; anatomy scenes show 100% solid, opaque, non-transparent anatomy with wet specular highlights and high-contrast rim lighting against a dark clinical studio background. Each scene must clearly show exactly the action described, in exactly its time range:
+Vertical 9:16 format, 1080x1920 resolution, dynamic cinematic hyperrealistic 3D medical animation, 15 seconds, a fast-paced sequence of <N> distinct scenes joined by clean hard cuts and swift camera transitions; the camera is always moving (fast orbits, tracking shots, push-ins, dramatic zooms diving through the skin into the body). Every scene takes place against the same dark clinical studio background: no real people, no human faces or skin, no real rooms or outdoor settings. Everyday situations are acted out by a lifelike 3D anatomical figure (<a matte ivory human skeleton / a full-body muscular-system figure with deep red striated muscles>) moving like a person, with only the minimal props needed; anatomy scenes show 100% solid, opaque, non-transparent anatomy with wet specular highlights and high-contrast rim lighting. Each scene must clearly show exactly the action described, in exactly its time range:
 <0.0-a>s: <escena 1: el gancho, lo más llamativo>
 <a-b>s: <escena 2>
 <b-c>s: <escena 3>
@@ -59,18 +60,18 @@ Vertical 9:16 format, 1080x1920 resolution, dynamic cinematic hyperrealistic 3D 
 Subtle ambient sound design of <sonidos de cada escena>, no voiceover, no speech, no music with lyrics, no text, no subtitles, no labels, no logos, no watermarks.
 ```
 
-### Ejemplo completo (cuello y celular)
+### Ejemplo completo (cuello y celular; versión corregida: figura muscular en vez de persona real, todo sobre fondo oscuro)
 Narración: "¡Así castigas tu cuello cada día! Tu cabeza pesa unos cinco kilos, pero al agacharla para mirar el celular, tu columna siente hasta veintisiete. Los discos se comprimen y los músculos se tensan. ¿Te duele el cuello?"
 Tramos de `tiempos_voz.py`: 0.0-3.2 · 3.2-5.4 · 5.4-9.9 · 9.9-13.0 · 13.0-15.0
 ```
-Vertical 9:16 format, 1080x1920 resolution, dynamic cinematic hyperrealistic 3D medical animation, 15 seconds, a fast-paced sequence of 6 distinct scenes joined by clean hard cuts and swift camera transitions; the camera is always moving (fast orbits, tracking shots, push-ins, dramatic zooms diving through the skin into the body). Everyday scenes show a realistic generic adult in a natural, warmly lit setting; anatomy scenes show 100% solid, opaque, non-transparent anatomy with wet specular highlights and high-contrast rim lighting against a dark clinical studio background. Each scene must clearly show exactly the action described, in exactly its time range:
-0.0-3.2s: a young adult hunched on a sofa staring down at a glowing smartphone, the camera swoops fast around him from the front to the side, revealing his head bent sharply forward.
+Vertical 9:16 format, 1080x1920 resolution, dynamic cinematic hyperrealistic 3D medical animation, 15 seconds, a fast-paced sequence of 6 distinct scenes joined by clean hard cuts and swift camera transitions; the camera is always moving (fast orbits, tracking shots, push-ins, dramatic zooms diving through the skin into the body). Every scene takes place against the same dark clinical studio background: no real people, no human faces or skin, no real rooms or outdoor settings. Everyday situations are acted out by a lifelike 3D anatomical figure (<a matte ivory human skeleton / a full-body muscular-system figure with deep red striated muscles>) moving like a person, with only the minimal props needed; anatomy scenes show 100% solid, opaque, non-transparent anatomy with wet specular highlights and high-contrast rim lighting. Each scene must clearly show exactly the action described, in exactly its time range:
+0.0-3.2s: a full-body muscular-system figure sits hunched on a simple grey sofa floating in the dark studio, staring down at a glowing smartphone in its hands, the camera swoops fast around it from the front to the side, revealing its head bent sharply forward.
 3.2-5.4s: hard cut to a solid ivory 3D skull balanced upright on top of the cervical spine, the camera orbits quickly around it as it sits perfectly stacked and light.
 5.4-7.5s: the skull slowly tilts forward and down as if looking at a phone, the neck curve straightening, camera tracking from the side.
 7.5-9.9s: heavy black iron weight plates drop one after another onto the tilted skull with a thud, pressing it down, the cervical spine bowing under the load as the camera pushes in.
 9.9-13.0s: extreme macro inside the neck: a glossy white intervertebral disc squeezed flat between two ivory vertebrae and bulging outward, then a fast pan to deep red striated neck muscles stretching taut and quivering.
-13.0-15.0s: quick pull back to the young adult on the sofa, wincing and rubbing the back of his neck with the phone still in his hand.
-Subtle ambient sound design of a soft living-room hum, heavy metallic thuds, creaking joints and tightening muscle fibers, no voiceover, no speech, no music with lyrics, no text, no subtitles, no labels, no logos, no watermarks.
+13.0-15.0s: quick pull back to the muscular figure on the sofa, the back of its neck glowing deep red with strain as it rubs it with one hand, the phone still in the other.
+Subtle ambient sound design of a low studio hum, heavy metallic thuds, creaking joints and tightening muscle fibers, no voiceover, no speech, no music with lyrics, no text, no subtitles, no labels, no logos, no watermarks.
 ```
 
 ## 3. Generación en ElevenLabs (conector), un Reel a la vez
@@ -90,7 +91,7 @@ Un solo comando: escala el video a 720×1280, baja el sonido ambiental al 20 %, 
 ffmpeg -y -i video_360p.mp4 -i voz.mp3 -filter_complex "[0:v]scale=720:1280:flags=lanczos[v];[0:a]volume=0.2[amb];[1:a]adelay=300:all=1,apad[vo];[amb][vo]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" -map "[v]" -map "[a]" -shortest -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart MedLogicos_AAAA-MM-DD_HHMM_tema.mp4
 ```
 - Verifica con ffprobe que salga 720×1280, ~15 s y con audio.
-- Revisa un cuadro por escena (en el centro de cada tramo) y algunos más: que haya varias escenas distintas y movimiento, que cada escena muestre lo que dice la voz en ese momento, anatomía sólida (no transparente), sin texto, etiquetas, logos ni marcas de agua, y nada anatómicamente absurdo durante varios segundos. Si el video generado trae voz o habla aunque se pidió sin voz, no lo publiques. Si sale mal, no publiques ese Reel y avisa (no regeneres sin permiso del usuario).
+- Revisa un cuadro por escena (en el centro de cada tramo) y algunos más: que haya varias escenas distintas y movimiento, que NO aparezcan personas reales (caras, piel) ni ambientes reales (solo figura anatómica + objetos sobre fondo oscuro), que cada escena muestre lo que dice la voz en ese momento, anatomía sólida (no transparente), sin texto, etiquetas, logos ni marcas de agua, y nada anatómicamente absurdo durante varios segundos. Si el video generado trae voz o habla aunque se pidió sin voz, no lo publiques. Si sale mal, no publiques ese Reel y avisa (no regeneres sin permiso del usuario).
 
 ## 5. Publicación
 - Rama `videos`: copia el mp4 de 720p a `medlogicos/videos/`, agrega una línea en la sección "Publicados por la tarea automática" de `medlogicos_temas.md` (fecha · hora · sistema · tema · archivo) y quítalo de la lista de ideas si estaba ahí; commit y push. Como en el repo hay una rama y una etiqueta llamadas `videos`, sube con `git -c push.negotiate=true push origin refs/heads/videos:refs/heads/videos`.
