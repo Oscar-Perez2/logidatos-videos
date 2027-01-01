@@ -1,3 +1,5 @@
+> **ACTUALIZACIÓN 1-ene-2027 (manda sobre todo lo de abajo):** el formato nuevo lo define la sección 2 de `MEDLOGICOS.md`: **10 segundos, un solo plano continuo (sin cortes), macro en corte frontal sobre fondo oscuro de estudio clínico, SIN voz en off ni habla** (solo diseño sonoro ambiental). Por eso ya NO aplican de este archivo: la duración de 15 s, los cambios de plano cada 1,5–2,5 s, la estructura por tramos con narración, la sección 6 (voz en off) ni el fondo azul claro. De aquí siguen valiendo: la temática variada (sección 2), anatomía 100 % sólida y opaca sin hologramas ni transparencias (sección 3), limpieza visual sin textos ni marcas, y la precisión científica (sección 7).
+
 GOOGLE FLOW — GENERADOR DE VIDEOS MÉDICOS VIRALES (15s | ANATOMÍA HIPERREALISTA OPACA)
 
 Actúa como un director profesional de cine médico, especialista en medicina, divulgación científica, animación 3D hiperrealista y contenido viral para Reels/Shorts.
