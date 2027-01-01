@@ -38,6 +38,7 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 - Musculoesquelético · El hombro dislocado (también generado por Claude el 13-dic-2026)
 - Musculoesquelético · El calambre muscular
 - Digestivo · Cálculos en la vesícula tapando el conducto cístico (generado por Claude el 13-dic-2026 con PROMPT_VIRAL)
+- Piel · La uña encarnada (hecho y publicado por el usuario el 29-dic-2026, estilo caricatura con voz de Fernando Martínez)
 
 ### Publicados por la tarea automática (desde el 14-dic-2026)
 - 2026-12-14 · 14:00 · Piel · Cómo se forma un grano (poro tapado, bacterias, glóbulos blancos y pus) · medlogicos/videos/MedLogicos_2026-12-14_1400_grano.mp4
@@ -54,7 +55,6 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 - Musculoesquelético · El cuello por mirar el celular (peso sobre la columna)
 - Musculoesquelético · Qué le hace el tacón alto al pie
 - Musculoesquelético · El juanete (el hueso se desvía con los años)
-- Piel · La uña encarnada
 - Respiratorio · Cómo se forman las flemas en los bronquios con un resfriado
 - Reproductor · Cómo se mueven los órganos de la mamá en el embarazo
 - Oído · El volumen alto de los audífonos y las células ciliadas del oído
