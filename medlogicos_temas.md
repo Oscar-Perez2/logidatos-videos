@@ -51,7 +51,7 @@ Agrega una línea por video: fecha · hora · sistema · tema · archivo.
 - 2026-12-17 · 20:00 · Musculoesquelético · Rodilla sana vs. rodilla con artrosis (el cartílago se desgasta y agrieta, hueso contra hueso y espolones óseos) · medlogicos/videos/MedLogicos_2026-12-17_2000_artrosis_rodilla.mp4
 - 2027-01-01 · 14:00 · Oído · El tapón de cera (la mandíbula empuja la cera hacia afuera; el cotonete la compacta hacia el tímpano) · medlogicos/videos/MedLogicos_2027-01-01_1400_tapon_cera.mp4
 - 2027-01-01 · 14:50 · Musculoesquelético · El cuello por mirar el celular (la cabeza ~5 kg; inclinada a 60° la columna carga ~27 kg; discos comprimidos y músculos tensos) — plano único con voz de Fernando; al usuario NO le gustó (sin movimiento ni escenas) → se pasó al formato de varias escenas · medlogicos/videos/MedLogicos_2027-01-01_1450_cuello_celular.mp4
-- 2027-01-01 · 20:00 · Musculoesquelético · El cuello por mirar el celular, REHECHO a pedido del usuario con el formato de varias escenas sincronizadas con la voz de Fernando · medlogicos/videos/MedLogicos_2027-01-01_2000_cuello_celular_escenas.mp4
+- 2027-01-01 · 20:00 · Musculoesquelético · El cuello por mirar el celular, REHECHO a pedido del usuario con varias escenas sincronizadas con la voz de Fernando y una figura muscular sobre fondo oscuro (sin personas ni ambientes reales) · medlogicos/videos/MedLogicos_2027-01-01_2000_cuello_celular_figura.mp4
 
 ## Ideas pendientes (usar primero; quitar de aquí al usarlas)
 - Musculoesquelético · Qué le hace el tacón alto al pie
