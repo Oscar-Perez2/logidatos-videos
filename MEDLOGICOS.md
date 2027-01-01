@@ -1,13 +1,13 @@
 # Cómo se produce y publica cada Reel de MedLogicos
 
-Versión del 1-ene-2027 (NUEVO FORMATO pedido por el usuario: 10 s, plano único continuo, fondo oscuro de estudio clínico, SIN voz en off). Este documento es la fuente de verdad del proceso de MedLogicos y reemplaza cualquier versión o nota anterior, incluido el estilo de fondo azul claro del 14-dic-2026.
+Versión del 1-ene-2027 (NUEVO FORMATO pedido por el usuario: 10 s, plano único continuo, fondo oscuro de estudio clínico, con narración al estilo del video de referencia de la uña encarnada; ver sección 2). Este documento es la fuente de verdad del proceso de MedLogicos y reemplaza cualquier versión o nota anterior, incluido el estilo de fondo azul claro del 14-dic-2026.
 (LogiDatos tiene su propio proceso en `PIPELINE.md` y no se mezcla con este.)
 
 ## Resumen
 - **Frecuencia:** 2 videos al día, **de lunes a viernes**: uno a las **14:00** y otro a las **20:00** (America/Santo_Domingo). Sábado y domingo no se publica.
 - **Redes (Metricool, marca MedLogicos, blogId 8288543):** Facebook (Reel), Instagram (Reel), TikTok y YouTube (Short, canal @MedLogicos, UCesEFKWAp_bhHf0ioJGakXA).
-- **Video:** generado COMPLETO en ElevenLabs con **Gemini Omni Flash 1.2** (`gemini-omni-1.2-flash`), **9:16, 360p, 10 s**, un solo plano continuo, **sin voz en off** (solo diseño sonoro ambiental que genera el propio modelo). Después se **escala a 720×1280** con ffmpeg antes de publicar. Nada de música aparte, subtítulos ni edición en código.
-- **Prompt:** SIEMPRE con la plantilla de la sección 2 (basada en los dos prompts de ejemplo que dio el usuario el 1-ene-2027). `medlogicos/PROMPT_VIRAL.md` sigue valiendo para la temática y la precisión científica, pero donde choque con este documento (duración, cortes de plano, voz en off, fondo) manda este documento.
+- **Video:** generado COMPLETO en ElevenLabs con **Gemini Omni Flash 1.2** (`gemini-omni-1.2-flash`), **9:16, 360p, 10 s**, un solo plano continuo, con **narración integrada** en español latino al estilo de la referencia (la genera el propio modelo) y diseño sonoro ambiental de fondo. Después se **escala a 720×1280** con ffmpeg antes de publicar. Nada de música aparte, subtítulos ni edición en código.
+- **Prompt:** SIEMPRE con la plantilla de la sección 2 (basada en los dos prompts de ejemplo que dio el usuario el 1-ene-2027). `medlogicos/PROMPT_VIRAL.md` sigue valiendo para la temática y la precisión científica, pero donde choque con este documento (duración, cortes de plano, narración, fondo) manda este documento.
 - **Créditos:** cada video de 10 s en 360p cuesta ~1 436 créditos de ElevenLabs. Los créditos (~121 000) se recargan alrededor del día 1 de cada mes.
 - **Registro de temas:** `medlogicos_temas.md` (no repetir nunca un tema).
 
@@ -24,15 +24,27 @@ Versión del 1-ene-2027 (NUEVO FORMATO pedido por el usuario: 10 s, plano único
 - **Macro extremo en corte frontal (cross-section)** de un modelo 3D del cuerpo humano **sólido y vivo**, sobre **fondo oscuro de estudio clínico**.
 - La primera parte muestra la estructura sana y clara (nombrando cada estructura y su material: hueso, cartílago, músculo, órgano…); luego ocurre UNA acción principal, progresiva y muy visible, que termina en el estado final del fenómeno al cierre del plano.
 - Luz de estudio de alto contraste con contraluz (rim light), brillos especulares húmedos, render científico limpio, anatomía sólida NO transparente.
-- **Sin voz en off ni habla.** Solo diseño sonoro ambiental sutil que acompaña la acción (deslizar, crujir, latir, aire, fluido…).
+- **Narración integrada** (pedido del usuario el 1-ene-2027, con un video de referencia de la uña encarnada): voz masculina enérgica y expresiva, español latinoamericano neutro, tono de explicador viral, hablando de TÚ, ritmo rápido y continuo sin silencios muertos (~2,7 palabras por segundo), sincronizada con la acción. Debajo, diseño sonoro ambiental sutil (deslizar, crujir, latir, aire, fluido…). Sin música con letra.
 - Sin texto, subtítulos, etiquetas ni marcas de agua.
+
+### Narración (estilo de la referencia)
+Transcripción del video de referencia (uña encarnada, ~20 s):
+> "¡Esta pequeña esquina de tu uña puede convertirse en una pesadilla! Cuando cortas demasiado los bordes, la uña puede crecer y clavarse en tu propia piel. Tu cuerpo reacciona con inflamación, enrojecimiento y dolor. Y si las bacterias entran en la herida, puede aparecer una infección. ¿Alguna vez te ha pasado?"
+
+Reglas de la narración (videos de 10 s):
+- Entre **22 y 27 palabras** en total (cuéntalas): a ese ritmo llenan los 10 s sin atropellarse.
+- Estructura: **gancho exclamativo** que señala algo pequeño o cotidiano y promete algo dramático ("¡Este… puede convertirse en…!") → **causa** en palabras simples ("Cuando…") → **lo que pasa o lo que hace tu cuerpo** (si cabe, una enumeración de tres: "inflamación, enrojecimiento y dolor") → **pregunta personal corta** de cierre ("¿Alguna vez te ha pasado?", "¿Te ha pasado?", "¿A ti te pasa?").
+- Siempre en segunda persona (tu uña, tu cuerpo, tu rodilla), palabras cotidianas, datos exactos; la narración describe lo que se ve en ese momento del plano.
+
+Ejemplo con el formato nuevo (rodilla; 27 palabras):
+> "¡Tu rodilla tiene un cojín que se gasta! Con los años, el cartílago se agrieta y se desprende, hasta que queda hueso contra hueso. ¿Te ha pasado?"
 
 ### Plantilla (en inglés; cambia solo lo que está entre < >)
 ```
-Vertical 9:16 format, 1080x1920 resolution, clean educational 3D anatomical simulation, 10 seconds continuous single-shot duration. Extreme macro front cross-section of a solid, living 3D human <estructura> against a dark clinical studio background, clearly showing <estructuras sanas con su color y material>. <Acción principal, progresiva, con verbos visuales, hasta el estado final al cierre del plano; movimiento suave de cámara si ayuda>. High-contrast studio rim lighting, wet specular highlights, clean scientific 3D rendering, solid non-transparent anatomy, subtle ambient sound design of <sonidos del fenómeno>, no voiceover, no speech, no text, no subtitles, no labels, no watermarks.
+Vertical 9:16 format, 1080x1920 resolution, clean educational 3D anatomical simulation, 10 seconds continuous single-shot duration. Extreme macro front cross-section of a solid, living 3D human <estructura> against a dark clinical studio background, clearly showing <estructuras sanas con su color y material>. <Acción principal, progresiva, con verbos visuales, hasta el estado final al cierre del plano; movimiento suave de cámara si ayuda>. High-contrast studio rim lighting, wet specular highlights, clean scientific 3D rendering, solid non-transparent anatomy. Integrated voice-over, energetic and expressive male narrator in neutral Latin American Spanish, conversational viral-explainer tone, fast continuous pace with no dead silences, perfectly synced to the action: "<narración de 22–27 palabras>" Subtle ambient sound design of <sonidos del fenómeno> under the voice. No music with lyrics, no text, no subtitles, no labels, no logos, no watermarks.
 ```
 
-### Ejemplos del usuario (1-ene-2027) — así deben quedar
+### Ejemplos del usuario (1-ene-2027) — así debe quedar la parte VISUAL (al final se reemplaza "no voiceover, no speech…" por la línea de narración de la plantilla)
 ```
 Vertical 9:16 format, 1080x1920 resolution, clean educational 3D anatomical simulation, 10 seconds continuous single-shot duration. Extreme macro front cross-section of a solid, living 3D human knee joint model against a dark clinical studio background, clearly showing the upper femur bone and lower tibia bone smoothly coated with thick, glossy, pearly-white protective cartilage cushions gliding effortlessly over each other as the knee bends gently. As the joint flexes repeatedly under load, the smooth protective cartilage layer gradually thins out, loses its shine, develops fine surface cracks, and steadily flakes away in tiny drifting fragments, eroding until rough, porous bare bone surfaces are exposed directly facing each other by the end of the shot. High-contrast studio rim lighting, wet specular highlights, clean scientific 3D rendering, solid non-transparent anatomy, subtle ambient sound design of smooth gliding shifting to soft dry crackling and delicate surface erosion, no voiceover, no speech, no text, no subtitles, no labels, no watermarks.
 ```
@@ -44,7 +56,7 @@ Vertical 9:16 format, 1080x1920 resolution, clean educational 3D anatomical simu
 Reglas:
 - Describe con claridad la acción principal (lo que se desgasta, se sale, se rompe o se tapa debe VERSE) y que todo pase DENTRO de la estructura, con lógica anatómica (nada saliendo por donde no corresponde).
 - Un solo fenómeno por video, un solo plano.
-- Termina SIEMPRE con la línea de luz/render/sonido y "no voiceover, no speech, no text, no subtitles, no labels, no watermarks".
+- Termina SIEMPRE con la línea de luz/render, la narración entre comillas, el diseño sonoro y "No music with lyrics, no text, no subtitles, no labels, no logos, no watermarks."
 
 ## 3. Generación en ElevenLabs (conector), un video a la vez
 1. `account_get_usage`: créditos disponibles = character_limit − character_count. Si quedan menos de ~1 500, NO generes ese video (ver sección 6).
@@ -60,7 +72,7 @@ Reglas:
 ffmpeg -y -i entrada_360p.mp4 -vf "scale=720:1280:flags=lanczos" -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart MedLogicos_AAAA-MM-DD_HHMM_tema.mp4
 ```
 - Verifica con ffprobe que salga 720×1280 y con audio.
-- Extrae 6–8 cuadros repartidos por el video y míralos: corte frontal macro sobre fondo oscuro de estudio, anatomía sólida (no transparente), un solo plano continuo, que se vea la acción del tema de principio a fin, sin texto, etiquetas, logos ni marcas de agua, nada anatómicamente absurdo durante varios segundos. Si sale mal, no publiques ese video y avisa (no regeneres sin permiso del usuario).
+- Extrae 6–8 cuadros repartidos por el video y míralos: corte frontal macro sobre fondo oscuro de estudio, anatomía sólida (no transparente), un solo plano continuo, que se vea la acción del tema de principio a fin, sin texto, etiquetas, logos ni marcas de agua, nada anatómicamente absurdo durante varios segundos. Comprueba que el audio tenga voz (p. ej. `ffmpeg -i video.mp4 -af silencedetect=noise=-35dB:d=1 -f null -` no debe mostrar silencios largos). Si sale mal, no publiques ese video y avisa (no regeneres sin permiso del usuario).
 
 ## 5. Publicación
 - Rama `videos`: copia el mp4 de 720p a `medlogicos/videos/`, agrega una línea en la sección "Publicados por la tarea automática" de `medlogicos_temas.md` (fecha · hora · sistema · tema · archivo) y quítalo de la lista de ideas si estaba ahí; commit y push. Como en el repo hay una rama y una etiqueta llamadas `videos`, sube con `git -c push.negotiate=true push origin refs/heads/videos:refs/heads/videos`.
@@ -71,7 +83,7 @@ ffmpeg -y -i entrada_360p.mp4 -vf "scale=720:1280:flags=lanczos" -c:v libx264 -p
   - `instagramData` = {type "REEL", showReelOnFeed true, isAiGenerated true}
   - `tiktokData` = {privacyOption "PUBLIC_TO_EVERYONE", title = el mismo título, isAigc true}
   - `youtubeData` = {title = el mismo título (máx. 100 caracteres, sin hashtags), type "short", privacy "public", madeForKids false, category "EDUCATION", tags = 4–6 palabras clave del tema, isAiGeneratedContent true}
-  - `text` = caption con este estilo (ejemplo real). Como el video ya no tiene voz, el caption es el que explica el fenómeno:
+  - `text` = caption con este estilo (ejemplo real). El caption amplía lo que cuenta la narración:
 
 ```
 Respirar parece algo automático... hasta que tus propias vías aéreas se cierran por completo. 🫁⚠️ Durante una crisis asmática, los bronquios se contraen, se inflaman y se llenan de moco espeso al mismo tiempo, convirtiendo cada respiro en una lucha desesperada por oxígeno. ¿Sufres de asma o conoces a alguien que siempre deba llevar su inhalador a mano?
