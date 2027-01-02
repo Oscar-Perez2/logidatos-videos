@@ -4,18 +4,18 @@ Versión del 1-ene-2027, tarde (pedido del usuario tras ver el video del cuello:
 (LogiDatos tiene su propio proceso en `PIPELINE.md` y no se mezcla con este.)
 
 ## Resumen
-- **Frecuencia:** 2 videos al día, **de lunes a viernes**: uno a las **14:00** y otro a las **20:00** (America/Santo_Domingo). Sábado y domingo no se publica.
+- **Frecuencia:** **1 video al día, de lunes a viernes, a las 20:00** (America/Santo_Domingo). Sábado y domingo no se publica.
 - **Redes (Metricool, marca MedLogicos, blogId 8288543):** Facebook (Reel), Instagram (Reel), TikTok y YouTube (Short, canal @MedLogicos, UCesEFKWAp_bhHf0ioJGakXA).
 - **Narración:** se genera PRIMERO en ElevenLabs con texto a voz (`eleven_v4`, voz **"Fernando Martínez - Rapid, Persuasive"**, `voice_id = dlGxemPxFMTY7iXagmOj`, la misma del video de referencia de la uña encarnada; NUNCA la voz clonada "Em"). Con `medlogicos/tiempos_voz.py` se sacan los segundos exactos de cada frase.
-- **Video:** generado en ElevenLabs con **Gemini Omni Flash 1.2** (`gemini-omni-1.2-flash`), **9:16, 360p, 15 s**, **sin voz** (solo diseño sonoro), con **una escena distinta por cada frase de la narración**, en esos mismos segundos. Después se mezcla la voz con el video y se **escala a 720×1280** con ffmpeg (sección 4). Nada de música aparte ni subtítulos.
+- **Video:** generado en ElevenLabs con **Gemini Omni Flash 1.2** (`gemini-omni-1.2-flash`), **9:16, 720p REAL, 15 s** (el usuario lo pidió el 1-ene-2027 porque el 360p agrandado se veía borroso), **sin voz** (solo diseño sonoro), con **una escena distinta por cada frase de la narración**, en esos mismos segundos. Después se mezcla la voz con el video y se **escala a 720×1280** con ffmpeg (sección 4). Nada de música aparte ni subtítulos.
 - **Prompt:** SIEMPRE con la plantilla de la sección 2. `medlogicos/PROMPT_VIRAL.md` sigue valiendo para la temática, la anatomía sólida y la precisión científica; donde choque con este documento, manda este documento.
-- **Créditos:** cada Reel cuesta ~2 350 créditos de ElevenLabs (video de 15 s en 360p ~2 151 + narración ~200). 2 videos diarios ≈ 103 000 al mes; el usuario eligió 15 s y 2 al día el 1-ene-2027. Los créditos (~121 000) se recargan alrededor del día 1 de cada mes.
+- **Créditos:** cada Reel cuesta ~6 530 créditos de ElevenLabs (video de 15 s en 720p ~6 327 + narración ~200). La recarga mensual (~121 000, alrededor del día 1) alcanza para ~18 Reels: el usuario eligió el 1-ene-2027 "720p, 1 al día de 15 s" sabiendo que los últimos días hábiles de cada mes quedan sin video.
 - **Registro de temas:** `medlogicos_temas.md` (no repetir nunca un tema).
 
-## 1. Temas (dos por día)
+## 1. Temas (uno por día)
 - Un fenómeno del cuerpo humano, enfermedad o lesión común contado como "lo que pasa DENTRO de tu cuerpo", que se pueda contar con situaciones cotidianas y un cambio visual dramático (se rompe, se inflama, se tapa, se sale, se llena, se contrae, se deforma).
 - No repetir nada de `medlogicos_temas.md` (ni el mismo fenómeno con otra cámara). Hay una lista de ideas pendientes al final de ese archivo: úsalas primero, en el orden que convenga.
-- Los dos videos del día deben ser de **sistemas del cuerpo distintos**, y el primero distinto al último video publicado.
+- Cada video debe ser de un **sistema del cuerpo distinto** al del último video publicado.
 - Verificar los datos con búsqueda web en fuentes médicas confiables (MedlinePlus, Mayo Clinic, Cleveland Clinic, NHS, OMS, CDC, revistas). Nada inventado, alarmista o falso; nada de dosis ni tratamientos.
 
 ## 2. Narración y prompt de video
@@ -75,20 +75,20 @@ Subtle ambient sound design of a low studio hum, heavy metallic thuds, creaking 
 ```
 
 ## 3. Generación en ElevenLabs (conector), un Reel a la vez
-1. `account_get_usage`: créditos disponibles = character_limit − character_count. Si quedan menos de ~2 400, NO generes ese Reel (ver sección 6).
+1. `account_get_usage`: créditos disponibles = character_limit − character_count. Si quedan menos de ~6 600, NO generes el Reel (ver sección 6).
 2. **Narración primero:** `creative_generate_speech` con `model_id = eleven_v4`, `voice_id = dlGxemPxFMTY7iXagmOj` (voz "Fernando Martínez", nunca "Em"), `generations_count = 1` y `prompt` = la narración en texto plano. Cuesta ~180–220 créditos y no necesita estimate. UNA sola vez (no repetir para reintentar).
 3. Espera ~15 s y pide el resultado con `creative_get_generations` (flow_id + la clave de `credit_costs`); descarga el mp3 (`full_res_url`). Debe durar ≤ 14,5 s (si dura entre 14,5 y 16 s, acelérala en la mezcla con `atempo` = duración/14,5, máximo 1,10, y divide los tiempos entre ese factor; si dura más, no sigas con ese Reel y avisa). Saca los tramos con `tiempos_voz.py` (sección 2).
 4. Escribe el prompt de video con la plantilla y esos tramos. `creative_generate_video` con `model_id = gemini-omni-1.2-flash`, el prompt y `estimate_only = true` (crea el flow y el nodo sin cobrar).
-5. `creative_update_node` en ese flow/nodo con `model_parameters = {"aspect_ratio": "9:16", "resolution": "360p", "duration_secs": 15}` y `label = "MedLogicos – <tema> – <fecha>"`.
-6. `creative_run_flow_nodes` con `estimate_only = true` → debe dar ~2 151 créditos. Si da mucho más (p. ej. > 3 000), revisa los parámetros antes de seguir.
+5. `creative_update_node` en ese flow/nodo con `model_parameters = {"aspect_ratio": "9:16", "resolution": "720p", "duration_secs": 15}` y `label = "MedLogicos – <tema> – <fecha>"`.
+6. `creative_run_flow_nodes` con `estimate_only = true` → debe dar ~6 327 créditos. Si da mucho más (p. ej. > 7 000), revisa los parámetros antes de seguir.
 7. `creative_run_flow_nodes` (sin estimate) UNA sola vez. Nunca repitas la llamada para "reintentar": cobra otra vez.
 8. Espera ~2–3 minutos (sleep) y pide el resultado con `creative_get_generations` (flow_id + la clave de `credit_costs`); si aún no está "completed", espera otro minuto y vuelve a pedirlo. Si falla, no publiques ese Reel y avisa.
-9. Descarga el mp4 (`full_res_url`) con curl y verifica con `ffprobe`: 360×640, 14–16 s, con pista de audio (sonido ambiental).
+9. Descarga el mp4 (`full_res_url`) con curl y verifica con `ffprobe`: 720×1280, 14–16 s, con pista de audio (sonido ambiental).
 
-## 4. Mezcla de la voz, escalado a 720p y revisión
-Un solo comando: escala el video a 720×1280, baja el sonido ambiental al 20 %, pone la voz desde 0,3 s y normaliza el volumen para redes (si hace falta acelerar la voz, agrega `atempo=X,` justo antes de `adelay`):
+## 4. Mezcla de la voz y revisión
+Un solo comando (el video ya viene en 720×1280; el `scale` solo lo asegura): baja el sonido ambiental al 20 %, pone la voz desde 0,3 s y normaliza el volumen para redes (si hace falta acelerar la voz, agrega `atempo=X,` justo antes de `adelay`):
 ```
-ffmpeg -y -i video_360p.mp4 -i voz.mp3 -filter_complex "[0:v]scale=720:1280:flags=lanczos[v];[0:a]volume=0.2[amb];[1:a]adelay=300:all=1,apad[vo];[amb][vo]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" -map "[v]" -map "[a]" -shortest -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart MedLogicos_AAAA-MM-DD_HHMM_tema.mp4
+ffmpeg -y -i video_720p.mp4 -i voz.mp3 -filter_complex "[0:v]scale=720:1280:flags=lanczos[v];[0:a]volume=0.2[amb];[1:a]adelay=300:all=1,apad[vo];[amb][vo]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" -map "[v]" -map "[a]" -shortest -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart MedLogicos_AAAA-MM-DD_HHMM_tema.mp4
 ```
 - Verifica con ffprobe que salga 720×1280, ~15 s y con audio.
 - Revisa un cuadro por escena (en el centro de cada tramo) y algunos más: que haya varias escenas distintas y movimiento, que NO aparezcan personas reales (caras, piel) ni ambientes reales (solo figura anatómica + objetos sobre fondo azul), que el fondo sea azul y no negro, que cada escena muestre lo que dice la voz en ese momento, anatomía sólida (no transparente), sin texto, etiquetas, logos ni marcas de agua, y nada anatómicamente absurdo durante varios segundos. Si el video generado trae voz o habla aunque se pidió sin voz, no lo publiques. Si sale mal, no publiques ese Reel y avisa (no regeneres sin permiso del usuario).
@@ -96,7 +96,7 @@ ffmpeg -y -i video_360p.mp4 -i voz.mp3 -filter_complex "[0:v]scale=720:1280:flag
 ## 5. Publicación
 - Rama `videos`: copia el mp4 de 720p a `medlogicos/videos/`, agrega una línea en la sección "Publicados por la tarea automática" de `medlogicos_temas.md` (fecha · hora · sistema · tema · archivo) y quítalo de la lista de ideas si estaba ahí; commit y push. Como en el repo hay una rama y una etiqueta llamadas `videos`, sube con `git -c push.negotiate=true push origin refs/heads/videos:refs/heads/videos`.
 - Enlace público: `https://raw.githubusercontent.com/Oscar-Perez2/logidatos-videos/videos/medlogicos/videos/<archivo>.mp4`
-- Metricool `createScheduledPost`, UNA llamada por video: `blogId 8288543`, `autoPublish true`, `media` = enlace anterior, fecha = hoy a las 14:00 (primer video) o a las 20:00 (segundo video), America/Santo_Domingo. Antes, `getScheduledPosts` del día: si ya hay algo programado a esa hora, usa la siguiente hora libre.
+- Metricool `createScheduledPost`, UNA llamada por video: `blogId 8288543`, `autoPublish true`, `media` = enlace anterior, fecha = hoy a las 20:00, America/Santo_Domingo. Antes, `getScheduledPosts` del día: si ya hay algo programado a esa hora, usa la siguiente hora libre.
   - `providers` = facebook, instagram, tiktok, youtube.
   - `facebookData` = {type "REEL", title = gancho corto con 1–2 emojis}
   - `instagramData` = {type "REEL", showReelOnFeed true, isAiGenerated true}
@@ -113,8 +113,8 @@ Respirar parece algo automático... hasta que tus propias vías aéreas se cierr
 - El contenido es animación generada con IA: se declara como tal en Instagram, TikTok y YouTube (isAiGenerated / isAigc / isAiGeneratedContent = true).
 
 ## 6. Sin créditos suficientes
-- Si al empezar no alcanza para ningún video, no generes nada. Mira el archivo `medlogicos/sin_creditos.txt`: si ya contiene el mes actual (AAAA-MM), termina en silencio; si no, escribe en él el mes actual (commit y push) y envía un aviso corto: "Se acabaron los créditos de ElevenLabs de este mes; los videos de MedLogicos se reanudan cuando se recarguen".
-- Si alcanza para uno solo, haz y programa solo el de las 20:00 y dilo en el aviso.
+- Si al empezar no alcanza para el Reel (~6 600 créditos), no generes nada. Mira el archivo `medlogicos/sin_creditos.txt`: si ya contiene el mes actual (AAAA-MM), termina en silencio; si no, escribe en él el mes actual (commit y push) y envía un aviso corto: "Se acabaron los créditos de ElevenLabs de este mes; los videos de MedLogicos se reanudan cuando se recarguen".
+- (Ya no aplica: ahora se hace un solo Reel al día, a las 20:00.)
 
 ## 7. Aviso al usuario
 Al terminar, un mensaje en español con, por cada video: tema, sistema del cuerpo, título, hora de publicación, redes, el `plannerUrl` de Metricool, **el caption de Facebook completo listo para copiar (el `text` del post, con sus hashtags, y el título de Facebook)** y **el enlace directo al mp4** (`https://raw.githubusercontent.com/Oscar-Perez2/logidatos-videos/videos/medlogicos/videos/<archivo>.mp4`); al final, los créditos de ElevenLabs que quedan.
